@@ -14,13 +14,13 @@ header:
 
 <p>Comunione, cresima e battesimo sono giornate in cui conta tanto la cerimonia quanto la festa che segue. Con un po’ di organizzazione il pranzo diventa un bel ricordo per tutta la famiglia, bambini compresi. Ecco da dove partire.</p>
 <h2>Prenota appena hai la data</h2>
-<p>Le date vicine alle celebrazioni religiose sono quelle più richieste: appena la parrocchia comunica il giorno, contatta la location e chiedi la disponibilità. Più aspetti, meno scelta hai.</p>
+<p>Le date vicine alle celebrazioni religiose sono quelle più richieste: appena la parrocchia comunica il giorno, contatta la location e chiedi <strong>la disponibilità</strong>. Più aspetti, meno scelta hai.</p>
 <h2>Fai la lista degli invitati prima del resto</h2>
-<p>Il numero di ospiti decide sala, menu e budget. Separa adulti e bambini: i menu e i costi possono essere diversi, e chiedere un prezzo per ciascuna categoria evita sorprese.</p>
+<p>Il numero di ospiti decide sala, menu e budget. <strong>Separa adulti e bambini</strong>: i menu e i costi possono essere diversi, e chiedere un prezzo per ciascuna categoria evita sorprese.</p>
 <h2>Pensa ai bambini</h2>
 <p>Una festa con tanti piccoli ospiti funziona meglio se c’è qualcosa da fare: giochi, animazione, spazi aperti dove correre in sicurezza. Alla villa trovi <a href="{{ '/animazione-musica/' | relative_url }}">animazione e musica</a> e uno <a href="{{ '/spazio-esterno/' | relative_url }}">spazio esterno</a> immerso nel verde.</p>
 <h2>Menu per grandi e piccoli</h2>
-<p>Con una <a href="{{ '/cucina-interna/' | relative_url }}">cucina interna</a> puoi concordare un menu che accontenti sia i nonni sia i più piccoli, con opzioni per allergie e intolleranze. Chiedi sempre cosa è compreso.</p>
+<p>Con una <a href="{{ '/cucina-interna/' | relative_url }}">cucina interna</a> puoi concordare un menu che accontenti sia i nonni sia i più piccoli, con opzioni per <strong>allergie e intolleranze</strong>. Chiedi sempre cosa è compreso.</p>
 <h2>Orari, torta e dettagli</h2>
 <ul>
 <li>Concorda l’orario di arrivo tenendo conto della cerimonia in chiesa.</li>
@@ -29,7 +29,7 @@ header:
 <li>Fissa il momento della torta e delle foto di gruppo, quando i bambini sono ancora riposati.</li>
 </ul>
 <h2>Il budget</h2>
-<p>Chiedi un preventivo scritto con il costo per adulto e per bambino e l’elenco dei servizi inclusi. Così puoi confrontare davvero le proposte e non solo i prezzi finali.</p>
+<p>Chiedi un <strong>preventivo scritto</strong> con il <strong>costo per adulto e per bambino</strong> e l’elenco dei servizi inclusi. Così puoi confrontare davvero le proposte e non solo i prezzi finali.</p>
 <h2>A Villa Tre Colli</h2>
 <p>Organizziamo feste di <a href="{{ '/battesimo-comunione-cresima/' | relative_url }}">battesimo, comunione e cresima</a> a Monterotondo, a pochi minuti da Roma, con servizio completo dal ricevimento al <a href="{{ '/catering-banqueting/' | relative_url }}">catering</a>.</p>
 <p>Leggi anche: <a href="{{ '/blog/guide/festa-18-anni-compleanni-a-tema-idee-consigli/' | relative_url }}">Festa di 18 anni e compleanni a tema</a>.</p>

@@ -12,9 +12,9 @@ header:
   teaser_alt: "Quanto costa un matrimonio: budget reale e consigli (Roma nord)"
 ---
 
-<p>Sposarsi costa più di quanto si immagina il giorno della proposta. Secondo il Rapporto sul Settore Nuziale 2026 di Matrimonio.com, basato su oltre 3.100 coppie sposate nel 2025, in Italia si spendono in media 25.970 euro, il 9% in più dell’anno precedente. Per un matrimonio con circa 100 invitati si arriva a circa 238 euro a persona, e tre coppie su dieci superano i 30.000 euro.</p>
+<p>Sposarsi costa più di quanto si immagina il giorno della proposta. Secondo il Rapporto sul Settore Nuziale 2026 di Matrimonio.com, basato su oltre 3.100 coppie sposate nel 2025, in Italia si spendono in media <strong>25.970 euro</strong>, il 9% in più dell’anno precedente. Per un matrimonio con circa 100 invitati si arriva a <strong>circa 238 euro a persona</strong>, e tre coppie su dieci superano i 30.000 euro.</p>
 <h2>Dove va a finire il budget</h2>
-<p>La voce più pesante è il ricevimento: tra location e pranzo o cena assorbe in genere più della metà del totale. Per il solo catering, le guide di settore indicano per i matrimoni una forbice che parte da circa 90 euro a persona e può superare i 150, a seconda di menu e servizio. Le stime di Federconsumatori per il 2026, che includono tutti i servizi per 100 invitati, vanno da circa 48.000 a oltre 118.000 euro: la distanza dipende quasi interamente dallo stile che scegli.</p>
+<p>La voce più pesante è il ricevimento: tra location e pranzo o cena assorbe in genere <strong>più della metà del totale</strong>. Per il solo catering, le guide di settore indicano per i matrimoni una forbice che parte da <strong>circa 90 euro a persona</strong> e può superare i 150, a seconda di menu e servizio. Le stime di Federconsumatori per il 2026, che includono tutti i servizi per 100 invitati, vanno da circa 48.000 a oltre 118.000 euro: la distanza dipende quasi interamente dallo stile che scegli.</p>
 <h2>Sei modi concreti per tenere i costi sotto controllo</h2>
 <ul>
 <li><strong>Parti dal numero di invitati.</strong> Ogni ospite in più pesa mediamente 238 euro: dieci invitati in meno significano circa 2.380 euro risparmiati.</li>

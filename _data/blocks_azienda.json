@@ -3,7 +3,7 @@
     "id": "chi",
     "nome": "Chi siamo",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"chi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Chi siamo</p><h2 class=\"gc-h2\">Villa Tre Colli, a Monterotondo</h2><p class=\"gc-lead\">Una villa elegante su una collina verdeggiante, alle porte di Roma, per matrimoni, cerimonie ed eventi di ogni genere.</p><p>Dal battesimo alla comunione, dai compleanni alle feste a tema, dal meeting alla cena di lavoro: qualsiasi evento vogliate rendere speciale, qui potete farlo, a due passi dalla capitale.</p><p>Via Guerrazzi, 103 · 00015 Monterotondo (Roma)</p></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"chi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Chi siamo</p><h2 class=\"gc-h2\">Villa Tre Colli, a Monterotondo</h2><p class=\"gc-lead\">Una villa elegante su una collina verdeggiante, alle porte di Roma, per matrimoni, cerimonie ed eventi di ogni genere.</p><p>Dal battesimo alla comunione, dai compleanni alle feste a tema, dal meeting alla cena di lavoro: qualsiasi evento vogliate rendere speciale, qui potete farlo, a due passi dalla capitale.</p><h2 class=\"gc-h2\">Dove siamo</h2><p>Via Guerrazzi, 103 · 00015 Monterotondo (Roma)</p></div></section></div>"
   },
   {
     "id": "principi",

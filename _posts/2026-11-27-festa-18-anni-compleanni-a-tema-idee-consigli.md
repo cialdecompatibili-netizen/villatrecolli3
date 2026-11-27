@@ -14,18 +14,18 @@ header:
 
 <p>Il diciottesimo è una di quelle feste che si ricordano per sempre; un compleanno a tema, per grandi o piccoli, può diventare l’evento dell’anno. La differenza la fanno la scelta del luogo e qualche decisione presa per tempo.</p>
 <h2>Scegli il tema (e rispettalo nei dettagli)</h2>
-<p>Un tema chiaro guida tutto: allestimento, musica, dress code, torta. Anni 2000, cinema, estate, bianco e oro: l’importante è che il festeggiato lo senta suo. Chiedi alla location se può occuparsi dell’allestimento.</p>
+<p>Un <strong>tema chiaro</strong> guida tutto: allestimento, musica, dress code, torta. Anni 2000, cinema, estate, bianco e oro: l’importante è che il festeggiato lo senta suo. Chiedi alla location se può occuparsi dell’allestimento.</p>
 <h2>La musica fa la serata</h2>
-<p>Per un diciottesimo scegli DJ o musica dal vivo in base ai gusti degli invitati. Alla villa il servizio di <a href="{{ '/animazione-musica/' | relative_url }}">animazione e musica</a> aiuta a costruire la scaletta della festa, dall’arrivo degli ospiti al taglio della torta.</p>
+<p>Per un diciottesimo scegli <strong>DJ o musica dal vivo</strong> in base ai gusti degli invitati. Alla villa il servizio di <a href="{{ '/animazione-musica/' | relative_url }}">animazione e musica</a> aiuta a costruire la scaletta della festa, dall’arrivo degli ospiti al taglio della torta.</p>
 <h2>Spazi all’aperto per muoversi liberi</h2>
 <p>Un giardino o un’area esterna rende la festa più leggera: aperitivo, foto, giochi e chiacchiere si distribuiscono meglio. A Villa Tre Colli c’è lo <a href="{{ '/spazio-esterno/' | relative_url }}">spazio esterno</a> immerso nel verde, oltre alle <a href="{{ '/le-sale/' | relative_url }}">sale</a> per la parte più raccolta.</p>
 <h2>Cena servita o buffet?</h2>
-<p>Dipende dal clima della serata: la cena seduta dà ordine e occasione per i discorsi, il buffet più libertà. Con la <a href="{{ '/cucina-interna/' | relative_url }}">cucina interna</a> si può costruire un menu su misura.</p>
+<p>Dipende dal clima della serata: la <strong>cena seduta</strong> dà ordine e occasione per i discorsi, il <strong>buffet più libertà</strong>. Con la <a href="{{ '/cucina-interna/' | relative_url }}">cucina interna</a> si può costruire un menu su misura.</p>
 <h2>Compleanni dei più piccoli</h2>
 <p>Per i bambini conta il divertimento: giochi all’aperto, animazione, un tema che li appassioni e una torta scenografica. Scopri le nostre <a href="{{ '/compleanni-feste-a-tema/' | relative_url }}">feste di compleanno e feste a tema</a>.</p>
 <h2>Cosa chiedere nel preventivo</h2>
 <ul>
-<li>Costo per persona e durata della festa.</li>
+<li><strong>Costo per persona e durata della festa</strong>.</li>
 <li>Cosa comprende (allestimento, musica, servizio, torta).</li>
 <li>Orari di inizio e fine, e regole sulla musica.</li>
 <li>Numero minimo e massimo di invitati.</li>
