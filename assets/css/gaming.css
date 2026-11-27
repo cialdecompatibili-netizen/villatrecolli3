@@ -98,20 +98,3 @@
 .vt-grid>.vt-card:nth-last-child(2):nth-child(3n+1),.vt-grid>.vt-card:last-child:nth-child(3n+2){grid-column:auto}
 @media(max-width:900px){.vt-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.vt-grid{grid-template-columns:1fr}.vt-card{min-height:200px}}
-
-/* Nota di Riccardo: fascia foto con invito a contattarlo. Prefisso .vt-note */
-.vt-note{position:relative;overflow:hidden;isolation:isolate;margin:clamp(1.5rem,4vw,3rem) 0;padding:clamp(3rem,8vw,6rem) 0;background:#1b1a17;color:#fff}
-.vt-note-bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;transition:transform 1.2s ease}
-.vt-note::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(14,12,10,.88) 0%,rgba(14,12,10,.7) 45%,rgba(14,12,10,.25) 100%);transition:opacity .6s}
-.vt-note:hover .vt-note-bg{transform:scale(1.05)}
-.vt-note-in{max-width:34rem}
-.vt-note-mono{display:grid;place-items:center;width:64px;height:64px;margin-bottom:1.4rem;border-radius:50%;border:2px solid #fff;font:700 1.7rem var(--gc-head)}
-.vt-note-h{margin:0 0 .9rem;font-family:var(--gc-head);font-weight:700;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-.02em;color:#fff}
-.vt-note-p{margin:0 0 1.8rem;font-size:1.1rem;line-height:1.65;color:rgba(255,255,255,.88)}
-.vt-note-act{display:flex;flex-wrap:wrap;gap:.8rem}
-.vt-pillbtn{display:inline-flex;align-items:center;min-height:50px;padding:.8rem 2rem;border-radius:999px;border:2px solid #fff;color:#fff;text-decoration:none;font:600 1rem var(--gc-sans);transition:background .2s,color .2s}
-.vt-pillbtn-f{background:#fff;color:#14110d}
-.vt-pillbtn:hover{background:var(--gc-acc);border-color:var(--gc-acc);color:#fff}
-.vt-pillbtn:focus-visible{outline:3px solid #fff;outline-offset:3px}
-@media(max-width:700px){.vt-note::before{background:rgba(14,12,10,.78)}}
-@media(prefers-reduced-motion:reduce){.vt-note-bg{transition:none}.vt-note:hover .vt-note-bg{transform:none}}
