@@ -4,7 +4,6 @@ title: "Servizi"
 permalink: /servizi/
 ref: servizi
 author_profile: true
-toc: false
 seo_description: "Servizi inclusi, catering e banqueting, animazione e musica a Villa Tre Colli, Monterotondo (Roma)."
 ---
 
