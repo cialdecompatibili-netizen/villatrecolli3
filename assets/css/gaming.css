@@ -81,3 +81,20 @@
 @media(max-width:900px){.gc-hero-in,.gc-2c,.gc-det{grid-template-columns:1fr}.gc-grid,.gc-plat{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.gc-grid,.gc-plat{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.gc *{transition:none!important}}
+
+/* HOME stile sito originale (Avada): hero a tutta larghezza, titoli centrati, card foto con overlay. Prefisso .vt- */
+.vt-hero{display:block;width:100%;line-height:0}.vt-hero img{width:100%;height:auto;max-height:72vh;object-fit:cover;display:block}
+.vt-sec{padding:clamp(2rem,5vw,3.5rem) 0;background:#fff}.vt-intro{padding-bottom:1rem}
+.vt-h2{font-family:var(--gc-head);font-weight:400;font-size:clamp(1.9rem,4vw,3rem);line-height:1.15;text-align:center;margin:0 0 1.4rem;color:var(--gc-ink)}.vt-h2 b{font-weight:700}
+.vt-p{max-width:900px;margin:0 auto 1.4rem;text-align:center;font-size:1.08rem;line-height:1.75;color:var(--gc-mut)}
+.vt-btn{display:inline-block;padding:.85rem 2rem;background:var(--gc-ink);color:#fff;text-decoration:none;font:600 .85rem var(--gc-sans);letter-spacing:.08em;text-transform:uppercase;border-radius:2px;border:2px solid var(--gc-ink);transition:background .2s,color .2s}.vt-btn:hover{background:#fff;color:var(--gc-ink)}
+.vt-video{max-width:600px;margin:2rem auto 0;aspect-ratio:5/3}.vt-video iframe{width:100%;height:100%;border:0}
+.vt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.vt-card{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7rem;min-height:260px;padding:1.5rem;text-align:center;text-decoration:none;color:#fff;background-color:#222;background-size:cover;background-position:center;overflow:hidden;isolation:isolate;transition:transform .3s}
+.vt-card::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.42);z-index:-1;transition:background .3s}
+.vt-card:hover{transform:scale(1.02)}.vt-card:hover::before{background:rgba(0,0,0,.25)}
+.vt-t{font-family:var(--gc-head);font-weight:700;font-size:clamp(1.3rem,2.2vw,1.9rem);line-height:1.15;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.vt-m{font:600 .78rem var(--gc-sans);letter-spacing:.14em;text-transform:uppercase;border-bottom:2px solid #fff;padding-bottom:2px}
+.vt-grid>.vt-card:nth-last-child(2):nth-child(3n+1),.vt-grid>.vt-card:last-child:nth-child(3n+2){grid-column:auto}
+@media(max-width:900px){.vt-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.vt-grid{grid-template-columns:1fr}.vt-card{min-height:200px}}
