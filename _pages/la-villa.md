@@ -3,7 +3,7 @@ layout: single
 title: "La Villa"
 permalink: /la-villa/
 ref: la-villa
-author_profile: false
+author_profile: true
 toc: false
 seo_description: "Villa Tre Colli a Monterotondo, alle porte di Roma: una villa elegante sulla collina per matrimoni, cerimonie ed eventi."
 ---

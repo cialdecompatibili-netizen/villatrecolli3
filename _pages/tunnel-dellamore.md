@@ -3,7 +3,7 @@ layout: single
 title: "Il Tunnel dell'Amore"
 permalink: /tunnel-dellamore/
 ref: tunnel-dellamore
-author_profile: false
+author_profile: true
 toc: false
 seo_description: "Il Tunnel dell’amore, un gioiello per il Vostro matrimonio, che rende unica Villa Tre Colli in tutta Roma"
 ---

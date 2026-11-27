@@ -3,7 +3,7 @@ layout: single
 title: "Compleanni e Feste a Tema"
 permalink: /compleanni-feste-a-tema/
 ref: compleanni-feste-a-tema
-author_profile: false
+author_profile: true
 toc: false
 seo_description: "Compleanni e feste a tema: Villa Tre Colli, la miglior location per i Vostri eventi, feste private, compleanni e feste a tema, per grandi e per bambini"
 ---

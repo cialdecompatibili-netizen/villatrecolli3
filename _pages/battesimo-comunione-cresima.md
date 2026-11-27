@@ -3,7 +3,7 @@ layout: single
 title: "Battesimo, Comunione e Cresima"
 permalink: /battesimo-comunione-cresima/
 ref: battesimo-comunione-cresima
-author_profile: false
+author_profile: true
 toc: false
 seo_description: "Villa Tre Colli, una villa per battesimi, comunioni e cresime alle porte di Roma, a Monterotondo"
 ---

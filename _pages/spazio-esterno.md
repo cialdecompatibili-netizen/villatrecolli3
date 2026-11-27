@@ -3,7 +3,7 @@ layout: single
 title: "Lo Spazio Esterno"
 permalink: /spazio-esterno/
 ref: spazio-esterno
-author_profile: false
+author_profile: true
 toc: false
 seo_description: "Lo spazio esterno di Villa Tre Colli, una piscina tra giardini e terrazze, per una tra le cornici più belle di Roma"
 ---

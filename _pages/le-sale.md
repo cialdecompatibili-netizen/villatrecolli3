@@ -3,7 +3,7 @@ layout: single
 title: "Le Sale"
 permalink: /le-sale/
 ref: le-sale
-author_profile: false
+author_profile: true
 toc: false
 seo_description: "Le Sale per matrimoni, feste ed eventi di Villa Tre Colli"
 ---

@@ -3,7 +3,7 @@ layout: single
 title: "Matrimonio a Villa Tre Colli"
 permalink: /matrimonio/
 ref: matrimonio
-author_profile: false
+author_profile: true
 toc: false
 seo_description: "Un matrimonio a Villa Tre Colli, una location meravigliosa a due passi da Roma, nella splendida campagna di Monterotondo"
 ---

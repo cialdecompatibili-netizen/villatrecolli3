@@ -3,7 +3,7 @@ layout: single
 title: "Meeting Aziendali"
 permalink: /meeting-aziendali/
 ref: meeting-aziendali
-author_profile: false
+author_profile: true
 toc: false
 seo_description: "Villa Tre Colli, location per meeting ed eventi aziendali vicino Roma, a Monterotondo"
 ---

@@ -1,4 +1,4 @@
-﻿# =====================================================================================
+# =====================================================================================
 # _config.yml  -  UNICO PUNTO DA CAMBIARE PER CLONARE IL TEMPLATE SU UN NUOVO SITO
 # (mistraltemplate1, vedi CLAUDE.md e PROGETTO_TEMPLATE.md)
 #
@@ -42,9 +42,9 @@ search: true
 
 # SEO globale
 author:
-  name: "Nome autore"
+  name: "Riccardo"
   avatar: "/assets/images/autore-segnaposto.svg"
-  bio: "Scrivi qui una breve presentazione dell'autore o del sito: chi sei, di cosa ti occupi e come contattarti."
+  bio: "Sono Riccardo, il proprietario di Villa Tre Colli a Monterotondo (Roma). Ti aiuto a organizzare matrimoni, cerimonie e feste: scrivimi o chiamami per un preventivo."
   links:
     - label: "Contatti"
       icon: "fas fa-fw fa-envelope"

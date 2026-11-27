@@ -3,7 +3,7 @@ layout: single
 title: "Catering e Banqueting"
 permalink: /catering-banqueting/
 ref: catering-banqueting
-author_profile: false
+author_profile: true
 toc: false
 seo_description: "Villa Tre Colli, una location per matrimoni ed eventi con il miglior servizio di Catering & Banqueting di Roma e provincia"
 ---
