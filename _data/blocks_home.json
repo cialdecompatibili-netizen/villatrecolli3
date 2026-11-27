@@ -15,7 +15,7 @@
         "id": "riccardo",
         "nome": "Riccardo",
         "enabled": true,
-        "html": "<div class=\"gc\"><section class=\"vt-sec vt-pillsec\"><div class=\"gc-wrap\"><a class=\"vt-pill\" href=\"__BASEURL__/contatti/\"><img class=\"vt-pill-img\" src=\"__BASEURL__/assets/images/autore-segnaposto.svg\" alt=\"Riccardo\" width=\"84\" height=\"84\"><span class=\"vt-pill-b\"><span class=\"vt-pill-n\">Riccardo</span><span class=\"vt-pill-t\">Sono Riccardo, il proprietario di Villa Tre Colli a Monterotondo (Roma). Ti aiuto a organizzare matrimoni, cerimonie e feste: scrivimi o chiamami per un preventivo.</span></span><span class=\"vt-pill-c\">Contatti</span></a></div></section></div>"
+        "html": "<div class=\"gc\"><section class=\"vt-note\" id=\"riccardo\"><div class=\"vt-note-bg\" style=\"background-image:url(__BASEURL__/assets/images/home/card-sale-hd.jpg)\"></div><div class=\"gc-wrap\"><div class=\"vt-note-in\"><span class=\"vt-note-mono\" aria-hidden=\"true\">R</span><h2 class=\"vt-note-h\">Raccontami il tuo evento</h2><p class=\"vt-note-p\">Sono Riccardo, il proprietario di Villa Tre Colli a Monterotondo. Matrimoni, cerimonie e feste: scrivimi o chiamami per un preventivo.</p><div class=\"vt-note-act\"><a class=\"vt-pillbtn vt-pillbtn-f\" href=\"tel:+393338495178\">Chiamami</a><a class=\"vt-pillbtn\" href=\"__BASEURL__/contatti/\">Scrivimi</a></div></div></div></section></div>"
     },
     {
         "id": "contesto",

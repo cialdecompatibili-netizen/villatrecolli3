@@ -99,14 +99,19 @@
 @media(max-width:900px){.vt-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.vt-grid{grid-template-columns:1fr}.vt-card{min-height:200px}}
 
-/* Box pillola Riccardo (richiama la barra destra) */
-.vt-pillsec{padding:1rem 0 2rem}
-.vt-pill{display:flex;align-items:center;gap:1.4rem;max-width:900px;margin:0 auto;padding:1.1rem 1.6rem 1.1rem 1.1rem;background:var(--gc-acc-s);border:1px solid var(--gc-line);border-radius:999px;text-decoration:none;color:var(--gc-ink);box-shadow:0 2px 10px rgba(0,0,0,.05);transition:transform .25s,box-shadow .25s,border-color .25s}
-.vt-pill:hover{transform:translateY(-4px) scale(1.01);box-shadow:0 14px 30px rgba(0,0,0,.14);border-color:var(--gc-acc)}
-.vt-pill-img{flex:none;width:84px;height:84px;border-radius:50%;object-fit:cover;background:#fff;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.15)}
-.vt-pill-b{display:flex;flex-direction:column;gap:.25rem;flex:1;min-width:0}
-.vt-pill-n{font-family:var(--gc-head);font-weight:700;font-size:1.25rem}
-.vt-pill-t{font-size:.95rem;line-height:1.5;color:var(--gc-mut)}
-.vt-pill-c{flex:none;padding:.7rem 1.4rem;border-radius:999px;background:var(--gc-ink);color:#fff;font:600 .8rem var(--gc-sans);letter-spacing:.08em;text-transform:uppercase;border:2px solid var(--gc-ink);transition:background .2s,color .2s}
-.vt-pill:hover .vt-pill-c{background:#fff;color:var(--gc-ink)}
-@media(max-width:700px){.vt-pill{flex-direction:column;text-align:center;border-radius:28px;padding:1.4rem}}
+/* Nota di Riccardo: fascia foto con invito a contattarlo. Prefisso .vt-note */
+.vt-note{position:relative;overflow:hidden;isolation:isolate;margin:clamp(1.5rem,4vw,3rem) 0;padding:clamp(3rem,8vw,6rem) 0;background:#1b1a17;color:#fff}
+.vt-note-bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;transition:transform 1.2s ease}
+.vt-note::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(14,12,10,.88) 0%,rgba(14,12,10,.7) 45%,rgba(14,12,10,.25) 100%);transition:opacity .6s}
+.vt-note:hover .vt-note-bg{transform:scale(1.05)}
+.vt-note-in{max-width:34rem}
+.vt-note-mono{display:grid;place-items:center;width:64px;height:64px;margin-bottom:1.4rem;border-radius:50%;border:2px solid #fff;font:700 1.7rem var(--gc-head)}
+.vt-note-h{margin:0 0 .9rem;font-family:var(--gc-head);font-weight:700;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-.02em;color:#fff}
+.vt-note-p{margin:0 0 1.8rem;font-size:1.1rem;line-height:1.65;color:rgba(255,255,255,.88)}
+.vt-note-act{display:flex;flex-wrap:wrap;gap:.8rem}
+.vt-pillbtn{display:inline-flex;align-items:center;min-height:50px;padding:.8rem 2rem;border-radius:999px;border:2px solid #fff;color:#fff;text-decoration:none;font:600 1rem var(--gc-sans);transition:background .2s,color .2s}
+.vt-pillbtn-f{background:#fff;color:#14110d}
+.vt-pillbtn:hover{background:var(--gc-acc);border-color:var(--gc-acc);color:#fff}
+.vt-pillbtn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:700px){.vt-note::before{background:rgba(14,12,10,.78)}}
+@media(prefers-reduced-motion:reduce){.vt-note-bg{transition:none}.vt-note:hover .vt-note-bg{transform:none}}
