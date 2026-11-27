@@ -43,7 +43,7 @@ search: true
 # SEO globale
 author:
   name: "Riccardo"
-  avatar: "/assets/images/autore-segnaposto.svg"
+  avatar: "/assets/images/riccardo.jpg"
   bio: "Sono Riccardo, il proprietario di Villa Tre Colli a Monterotondo (Roma). Ti aiuto a organizzare matrimoni, cerimonie e feste: scrivimi o chiamami per un preventivo."
   links:
     - label: "Contatti"
