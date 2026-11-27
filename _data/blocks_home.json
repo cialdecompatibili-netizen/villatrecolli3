@@ -12,6 +12,12 @@
         "html": "<div class=\"gc\"><section class=\"vt-sec vt-intro\"><div class=\"gc-wrap\"><h1 class=\"vt-h2\">Benvenuti a <b>Villa Tre Colli</b></h1><p class=\"vt-p\">Alle porte di Roma, nella prosperosa e ridente cittadina di Monterotondo, considerata da molti una tra le maggiori realtà storiche dal grande rilievo artistico e culturale, nei pressi della capitale, sorge immersa in un eden di serenità e natura, circondata da uno splendido paesaggio collinare, Villa Tre Colli.</p><p style=\"text-align:center\"><a class=\"vt-btn\" href=\"__BASEURL__/la-villa/\">Leggi tutto</a></p><div class=\"vt-video\"><iframe title=\"Villa Tre Colli\" src=\"https://www.youtube.com/embed/8NfyUCqPVxY\" loading=\"lazy\" allowfullscreen allow=\"fullscreen\"></iframe></div></div></section></div>"
     },
     {
+        "id": "riccardo",
+        "nome": "Riccardo",
+        "enabled": true,
+        "html": "<div class=\"gc\"><section class=\"vt-sec vt-pillsec\"><div class=\"gc-wrap\"><a class=\"vt-pill\" href=\"__BASEURL__/contatti/\"><img class=\"vt-pill-img\" src=\"__BASEURL__/assets/images/autore-segnaposto.svg\" alt=\"Riccardo\" width=\"84\" height=\"84\"><span class=\"vt-pill-b\"><span class=\"vt-pill-n\">Riccardo</span><span class=\"vt-pill-t\">Sono Riccardo, il proprietario di Villa Tre Colli a Monterotondo (Roma). Ti aiuto a organizzare matrimoni, cerimonie e feste: scrivimi o chiamami per un preventivo.</span></span><span class=\"vt-pill-c\">Contatti</span></a></div></section></div>"
+    },
+    {
         "id": "contesto",
         "nome": "La Villa",
         "enabled": true,
