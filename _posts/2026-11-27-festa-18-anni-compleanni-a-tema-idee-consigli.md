@@ -7,9 +7,10 @@ ref: festa-18-anni-compleanni-a-tema-idee-consigli
 excerpt: "Dal tema alla musica, dalla torta agli spazi all’aperto: come organizzare una festa di 18 anni o un compleanno che nessuno dimentica."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-festa-18-anni-compleanni.jpg"
+  teaser_alt: "Festa di 18 anni e compleanni a tema: idee e consigli"
 ---
-
-<img src="{{ '/assets/images/blog/blog-festa-18-anni-compleanni.jpg' | relative_url }}" alt="Festa di 18 anni e compleanni a tema: idee e consigli" style="width:100%;height:auto;border-radius:6px;margin-bottom:1.2rem">
 
 <p>Il diciottesimo è una di quelle feste che si ricordano per sempre; un compleanno a tema, per grandi o piccoli, può diventare l’evento dell’anno. La differenza la fanno la scelta del luogo e qualche decisione presa per tempo.</p>
 <h2>Scegli il tema (e rispettalo nei dettagli)</h2>

@@ -7,9 +7,10 @@ ref: festa-comunione-cresima-battesimo-come-organizzarla
 excerpt: "Quando prenotare, come gestire invitati, menu per grandi e piccoli, animazione e budget: la guida per una festa serena."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-festa-comunione-cresima-battesimo.jpg"
+  teaser_alt: "Festa di comunione, cresima o battesimo: come organizzarla"
 ---
-
-<img src="{{ '/assets/images/blog/blog-festa-comunione-cresima-battesimo.jpg' | relative_url }}" alt="Festa di comunione, cresima o battesimo: come organizzarla" style="width:100%;height:auto;border-radius:6px;margin-bottom:1.2rem">
 
 <p>Comunione, cresima e battesimo sono giornate in cui conta tanto la cerimonia quanto la festa che segue. Con un po’ di organizzazione il pranzo diventa un bel ricordo per tutta la famiglia, bambini compresi. Ecco da dove partire.</p>
 <h2>Prenota appena hai la data</h2>

@@ -7,9 +7,10 @@ ref: le-5-location
 excerpt: "Una classifica delle migliori ville per eventi nel territorio di Monterotondo, a due passi da Roma."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/le-5-location-monterotondo.jpg"
+  teaser_alt: "Le 5 location più belle per eventi a Monterotondo"
 ---
-
-<img src="{{ '/assets/images/blog/le-5-location-monterotondo.jpg' | relative_url }}" alt="Le 5 location più belle per eventi a Monterotondo" style="width:100%;height:auto;border-radius:6px;margin-bottom:1.2rem">
 
 Monterotondo, con il suo fascino storico e i suoi paesaggi incantevoli, è il luogo ideale per organizzare eventi memorabili. Che si tratti di matrimoni, feste private o eventi aziendali, questa cittadina offre una varietà di location che possono soddisfare ogni esigenza. Ecco una panoramica delle cinque migliori location per eventi a Monterotondo.
 

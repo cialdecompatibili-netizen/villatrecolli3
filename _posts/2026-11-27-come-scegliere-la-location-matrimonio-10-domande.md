@@ -7,9 +7,10 @@ ref: come-scegliere-la-location-matrimonio-10-domande
 excerpt: "Prima di prenotare un sopralluogo, ecco le 10 domande che ti evitano brutte sorprese: capienza, maltempo, servizi inclusi, orari e preventivo."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-scegliere-location-matrimonio.jpg"
+  teaser_alt: "Come scegliere la location per il matrimonio: 10 domande"
 ---
-
-<img src="{{ '/assets/images/blog/blog-scegliere-location-matrimonio.jpg' | relative_url }}" alt="Come scegliere la location per il matrimonio: 10 domande" style="width:100%;height:auto;border-radius:6px;margin-bottom:1.2rem">
 
 <p>La location è la scelta che condiziona tutte le altre: budget, numero di invitati, stile, perfino la data. Prima di dire sì a un sopralluogo (e soprattutto a una caparra) ecco le dieci domande che conviene fare a qualunque struttura.</p>
 <h2>1. Quanti invitati ci stanno davvero comodi?</h2>

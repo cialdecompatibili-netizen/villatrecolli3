@@ -7,9 +7,10 @@ ref: quanto-costa-un-matrimonio-budget-roma-nord
 excerpt: "Quanto costa davvero sposarsi? Cifre aggiornate, come si divide il budget e sei consigli per tenere i costi sotto controllo."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-quanto-costa-matrimonio.jpg"
+  teaser_alt: "Quanto costa un matrimonio: budget reale e consigli (Roma nord)"
 ---
-
-<img src="{{ '/assets/images/blog/blog-quanto-costa-matrimonio.jpg' | relative_url }}" alt="Quanto costa un matrimonio: budget reale e consigli (Roma nord)" style="width:100%;height:auto;border-radius:6px;margin-bottom:1.2rem">
 
 <p>Sposarsi costa più di quanto si immagina il giorno della proposta. Secondo il Rapporto sul Settore Nuziale 2026 di Matrimonio.com, basato su oltre 3.100 coppie sposate nel 2025, in Italia si spendono in media 25.970 euro, il 9% in più dell’anno precedente. Per un matrimonio con circa 100 invitati si arriva a circa 238 euro a persona, e tre coppie su dieci superano i 30.000 euro.</p>
 <h2>Dove va a finire il budget</h2>
