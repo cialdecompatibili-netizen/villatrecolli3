@@ -8,6 +8,8 @@ toc: false
 seo_description: "Villa Tre Colli, una location per matrimoni ed eventi con il miglior servizio di Catering & Banqueting di Roma e provincia"
 ---
 
+{% include pagina-foto.html top="catering.jpg" %}
+
 Un matrimonio o un evento in generale, non possono considerarsi tali senza un ottimo servizio di Catering & Banqueting. Villa Tre Colli è in grado di soddisfare anche questa necessità, grazie all’eccellenza del proprio Catering & Banqueting partener di fiducia, ovvero la “Pepe Catering & Banqueting”.
 
 Premettendo che sarete liberi di scegliere il servizio di Catering & Banqueting che più preferirete, ci permettiamo di consigliarVi come soluzione ideale, la scelta del nostro fedelissimo catering partner.
@@ -53,3 +55,5 @@ Da non dimenticare che scegliendo la nostra formula avrete una serie di servizi 
 E’ dunque da tenere bene in considerazione che il nostro non è semplicemente un servizio di catering, ma anche banqueting, quindi non soltanto preparazione del cibo, ma anche allestimento della sala, cura dei dettagli e messa a disposizione del personale di servizio.
 
 [Scrivici per date e preventivo]({{ '/contatti/' | relative_url }}){: .btn .btn--primary}
+
+{% include pagina-foto.html gal="494136555-2704394273080496-7322322242449.jpg" %}

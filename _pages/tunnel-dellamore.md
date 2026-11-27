@@ -8,6 +8,8 @@ toc: false
 seo_description: "Il Tunnel dell’amore, un gioiello per il Vostro matrimonio, che rende unica Villa Tre Colli in tutta Roma"
 ---
 
+{% include pagina-foto.html top="479251685-2631911450328779-6419799193491.jpg" %}
+
 Il tunnel dell’amore è una struttura ideata e realizzata appositamente per gli sposi, un’esclusiva tutta di Villa Tre Colli.
 
 Un viale interamente ricoperto da piante e fiori, un luogo fiabesco, nel quale scattare più foto, significherà catturare per sempre attimi indimenticabili, ricchi di intimità e dolcezza.
@@ -21,3 +23,5 @@ E’ ormai una tradizione consolidata a Villa Tre Colli, far percorrere interame
 Giungere alla fine del tunnel servirà da buon auspicio per la vita che la nuova coppia avrà davanti a sé.
 
 [Scrivici per date e preventivo]({{ '/contatti/' | relative_url }}){: .btn .btn--primary}
+
+{% include pagina-foto.html gal="480198543-2635394163313841-7477218362186.jpg" %}

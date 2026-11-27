@@ -8,6 +8,8 @@ toc: false
 seo_description: "Villa Tre Colli a Monterotondo, alle porte di Roma: una villa elegante sulla collina per matrimoni, cerimonie ed eventi."
 ---
 
+{% include pagina-foto.html top="477447275-2631911530328771-4250267049258.jpg" %}
+
 Alle porte di Roma, nella prosperosa e ridente cittadina di Monterotondo, considerata da molti una tra le maggiori realtà storiche dal grande rilievo artistico e culturale, nei pressi della capitale, sorge immersa in un eden di serenità e natura, circondata da uno splendido paesaggio collinare, Villa Tre Colli.
 
 Maestosa ed elegante, la nostra villa, adagiata su una verdeggiante collina, baciata dal sole sino all’imbrunire, come una regina domina dall’alto l’intera vallata sulla quale si affaccia.
@@ -23,3 +25,5 @@ Villa Tre Colli non è soltanto una villa per matrimoni, ma rappresenta anche un
 Qualsiasi evento vogliate rendere speciale ed indimenticabile, qui da noi, con noi, potrete farlo.
 
 [Scrivici per date e preventivo]({{ '/contatti/' | relative_url }}){: .btn .btn--primary}
+
+{% include pagina-foto.html gal="506761845-9753675204742994-6720137305750.jpg,506849494-9753675234742991-9197460533639.jpg,477310562-2631911166995474-1283758038195.jpg" %}

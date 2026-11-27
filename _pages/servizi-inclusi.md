@@ -8,6 +8,8 @@ toc: false
 seo_description: "Scopri i servizi inclusi offerti da Villa Tre Colli. La location per i tuoi eventi a Monterotondo, Roma"
 ---
 
+{% include pagina-foto.html top="villa-tre-colli-roma.jpg" %}
+
 Villa Tre Colli, per ogni tipo di evento che dovrete celebrare, garantirà una serie di servizi inclusi nel pacchetto che verrà concordato direttamente con il responsabile.
 
 I servizi inclusi riguardano:
@@ -23,3 +25,5 @@ La nostra struttura mette inoltre a disposizione rete Wi-Fi gratuita, per essere
 Oltre a questo saranno disponibili altri strumenti, come microfoni, impianti di amplificazione, proiettore digitale, TV e lettore DVD.
 
 [Scrivici per date e preventivo]({{ '/contatti/' | relative_url }}){: .btn .btn--primary}
+
+{% include pagina-foto.html gal="486220226-2666297070223550-7286773552908.jpg" %}

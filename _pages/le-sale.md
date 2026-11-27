@@ -8,6 +8,8 @@ toc: false
 seo_description: "Le Sale per matrimoni, feste ed eventi di Villa Tre Colli"
 ---
 
+{% include pagina-foto.html top="tavolo.jpg" %}
+
 Qualunque evento vogliate realizzare, Villa Tre Colli è pronta ad accogliervi e ad ospitarvi grazie alle su due sale: “La Sala Grande” e “La Sala Piccola”.
 
 Entrambe curatissime nei minimi dettagli, le nostre due sale, comunicanti tra loro, si differenziano come si evince anche dal nome per capienza e dimensioni, ma soprattutto per le diverse funzioni alle quali sono state adibite.
@@ -43,3 +45,5 @@ Entrambe le sale sono totalmente climatizzate, sia d’inverno che d’estate, i
 Un’altra nota da sottolineare, è che le sale sono dotate di un sistema autonomo per l’alimentazione di energia elettrica, un fattore molto importante, che impedirà ad eventuali mancamenti di corrente, se pur rarissimi, di rovinare le vostre feste.
 
 [Scrivici per date e preventivo]({{ '/contatti/' | relative_url }}){: .btn .btn--primary}
+
+{% include pagina-foto.html gal="495654578-2716124255240831-3603234743885.jpg" %}

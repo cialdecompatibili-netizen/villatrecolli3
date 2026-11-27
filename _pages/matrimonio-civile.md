@@ -8,6 +8,8 @@ toc: false
 seo_description: "Un Matrimonio Civile a Villa Tre Colli. La location ideale per il Vostro Rito Civile Ufficiale a due passi da Roma, a Monterotondo"
 ---
 
+{% include pagina-foto.html top="486220226-2666297070223550-7286773552908.jpg" %}
+
 Villa Tre Colli, una location unica dove celebrare il proprio matrimonio civile a due passi da Roma.
 
 Da qualche tempo a questa parte si registra con maggior frequenza nel nostro Paese, la volontà di molte coppie di sancire la loro unione con il matrimonio civile, un uso ed un costume che sta prendendo piede e che negli ultimi anni è sempre più in voga per i più svariati motivi e necessità.
@@ -25,3 +27,5 @@ Il tutto sarà seguito dal giusto accompagnamento musicale, che farà da colonna
 Con alle spalle la splendida piscina ed il curatissimo manto erboso dal verde vivace a fare da sfondo, il vostro evento sembrerà essere stato strappato da una di quelle di scene, che solo nei grandi film di Hollywood si possono vedere. Con la nostra professionalità ed i nostri consigli tutto sarà perfetto.
 
 [Scrivici per date e preventivo]({{ '/contatti/' | relative_url }}){: .btn .btn--primary}
+
+{% include pagina-foto.html gal="matrimonio-civile-home.jpg" %}

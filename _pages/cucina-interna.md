@@ -8,6 +8,8 @@ toc: false
 seo_description: "Villa Tre Colli, una location vicino Roma per matrimoni ed eventi con cucina interna per il miglior servizio catering e banqueting di sempre"
 ---
 
+{% include pagina-foto.html top="cucina-interna.jpg" %}
+
 Villa Tre Colli, una villa per matrimoni, cerimonie ed eventi con una cucina interna in grado offrirvi piatti dal gusto e dai profumi indimenticabili.
 
 Qualsiasi matrimonio, cerimonia od evento non possono considerarsi completamente riusciti se il menù non è all’altezza della situazione. È scontato quindi dire che per la buona riuscita dell’evento la preparazione delle portate gioca un ruolo a dir poco fondamentale e che sicuramente non è di certo una bella cosa che gli invitati rimangano insoddisfatti della qualità dei piatti serviti.

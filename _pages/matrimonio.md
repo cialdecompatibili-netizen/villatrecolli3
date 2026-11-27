@@ -8,6 +8,8 @@ toc: false
 seo_description: "Un matrimonio a Villa Tre Colli, una location meravigliosa a due passi da Roma, nella splendida campagna di Monterotondo"
 ---
 
+{% include pagina-foto.html top="480378654-2635388993314358-6863031252597.jpg" %}
+
 Realizzate il sogno della vostra vita a Villa Tre Colli, la giusta location per il vostro matrimonio a due passi da Roma, nella città di Monterotondo.
 
 Ricca di fascino ed eleganza, Villa Tre Colli, è un paradiso sulla terra, dove, grazie alla magia del luogo e alla nostra professionalità, potrete rendere indimenticabile il vostro giorno più importante, scrivendo una delle pagine più memorabili della vostra vita, coronando finalmente il vostro sogno d’amore con il calore e l’affetto delle persone a voi più care.
@@ -27,3 +29,5 @@ Organizzare nei minimi dettagli il vostro matrimonio sarà per noi un onore. Tut
 La struttura rimarrà inoltre a vostra completa disposizione in esclusiva per l’intera durata dell’evento.
 
 [Scrivici per date e preventivo]({{ '/contatti/' | relative_url }}){: .btn .btn--primary}
+
+{% include pagina-foto.html gal="480268121-2634771646709426-3833008680700.jpg" %}

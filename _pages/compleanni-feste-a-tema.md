@@ -8,6 +8,8 @@ toc: false
 seo_description: "Compleanni e feste a tema: Villa Tre Colli, la miglior location per i Vostri eventi, feste private, compleanni e feste a tema, per grandi e per bambini"
 ---
 
+{% include pagina-foto.html top="sala-rosa.jpg" %}
+
 Come per le cerimonie, Villa Tre Colli è una location sensazionale anche per organizzare feste d’ogni genere, feste private, feste a tema e compleanni, sia per grandi che per piccini.
 
 Scegliere di festeggiare un compleanno a Villa Tre Colli è un’ottima soluzione per molti aspetti. Tanto per citarne uno, potrete sicuramente invitare un gran numero di persone, senza porvi alcun problema di spazio e senza la preoccupazione che la vostra abitazione venga messa sottosopra, cosa che spesso succede quando si organizzano feste in casa propria.
@@ -27,3 +29,5 @@ Feste private e festa a tema sono le benvenute nella nostra struttura. Il nostro
 Artisti, cantanti e gruppi musicali confermati ormai da tempo nel campo della musica per matrimoni e cerimonie ed alcuni tra i più coinvolgenti DJ per eventi e feste a Roma. Anche in questo caso la nostra professionalità sarà al vostro servizio, garantendovi il buon esito dell’evento.
 
 [Scrivici per date e preventivo]({{ '/contatti/' | relative_url }}){: .btn .btn--primary}
+
+{% include pagina-foto.html gal="504885294-2744204625766127-5484321502614.jpg" %}

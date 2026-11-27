@@ -8,6 +8,8 @@ toc: false
 seo_description: "Villa Tre Colli, location per meeting ed eventi aziendali vicino Roma, a Monterotondo"
 ---
 
+{% include pagina-foto.html top="tavolo.jpg" %}
+
 A Monterotondo, a due passi da Roma, c’è Villa Tre Colli, un’eccellente struttura, che rappresenta senza ombra di dubbio la location ideale per i vostri eventi aziendali, che siano delle semplici cene di lavoro o dei veri e propri meeting.
 
 La vicinanza da Roma e la facilità con la quale è possibile raggiungere Monterotondo, collegata a dir poco in modo eccellente alla capitale, sia dal punto di vista delle infrastrutture, che per i mezzi pubblici di collegamento, sono il punto di forza, che rende la nostra villa la soluzione più giusta su cui puntare per organizzare questo genere di eventi.
