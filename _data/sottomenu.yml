@@ -31,3 +31,40 @@
 # Per levare una tendina: cancella il blocco, la voce torna un link normale.
 # Documentazione del funzionamento: commento in testa a _includes/masthead.html.
 # =====================================================================================
+
+La villa:
+  - title: "La villa"
+    url: /la-villa/
+  - title: "Le sale"
+    url: /le-sale/
+  - title: "Spazio esterno"
+    url: /spazio-esterno/
+  - title: "Il tunnel dell'amore"
+    url: /tunnel-dellamore/
+  - title: "Cucina interna"
+    url: /cucina-interna/
+  - title: "Chi siamo"
+    url: /chi-siamo/
+
+Eventi:
+  - title: "Matrimonio"
+    url: /matrimonio/
+  - title: "Matrimonio civile"
+    url: /matrimonio-civile/
+  - title: "Battesimo, comunione e cresima"
+    url: /battesimo-comunione-cresima/
+  - title: "Compleanni e feste a tema"
+    url: /compleanni-feste-a-tema/
+  - title: "Meeting aziendali"
+    url: /meeting-aziendali/
+
+Servizi:
+  - title: "Tutti i servizi"
+    url: /servizi/
+  - title: "Servizi inclusi"
+    url: /servizi-inclusi/
+  - title: "Catering e banqueting"
+    url: /catering-banqueting/
+  - title: "Animazione e musica"
+    url: /animazione-musica/
+

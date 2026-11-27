@@ -1,4 +1,4 @@
-# =====================================================================================
+﻿# =====================================================================================
 # _config.yml  -  UNICO PUNTO DA CAMBIARE PER CLONARE IL TEMPLATE SU UN NUOVO SITO
 # (mistraltemplate1, vedi CLAUDE.md e PROGETTO_TEMPLATE.md)
 #
@@ -20,7 +20,7 @@
 # languages = elenco lingue attive: sono i nomi delle cartelle (it alla radice, en in /en/).
 locale: "it"
 default_lang: it
-languages: [it, en]
+languages: [it]
 
 # --- IDENTITA' DEL SITO (da cambiare per ogni clone) -----------------------------------
 # NOME SITO (menu in alto, footer, SEO): AUTOMATICO, calcolato da _includes/site-name.html.
@@ -32,7 +32,7 @@ related_posts: 3
 # per_page = elementi per pagina in TUTTE le liste (admin e sito: blog, negozio, pagina categoria). Si cambia da admin > Impostazioni.
 # Il sito impagina con assets/js/paginazione.js (attributo data-per). Valori dell'admin: 10, 20, 50, 100, 200, 500.
 per_page: 20
-email: ""
+email: "info@villatrecolli.com"
 description: "Villa per matrimoni, cerimonie ed eventi a Monterotondo, alle porte di Roma"
 
 # --- TEMA (Minimal Mistakes, caricato da remoto) ----------------------------------------
@@ -185,7 +185,7 @@ cms_homepage:
 #   Vuoto + whatsapp_demo:true  = bottoni visibili ma inerti (solo per demo ai clienti)
 #   Vuoto + whatsapp_demo:false = bottoni nascosti (DEFAULT del template)
 # Chi lo usa: _includes/footer/custom.html (bottone fluttuante), servizio-cta.html, _pages/contatti.md
-whatsapp: ""
+whatsapp: "393338495178"
 whatsapp_demo: false
 # contact_endpoint: indirizzo del servizio (worker) che inoltra il modulo contatti. Vuoto = il modulo non appare.
 contact_endpoint: "https://contatti-form.evabomboniere.workers.dev"

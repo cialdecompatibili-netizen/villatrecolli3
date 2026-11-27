@@ -10,13 +10,13 @@
 main:
   - title: "Home"
     url: /
+  - title: "La villa"
+    url: /la-villa/
+  - title: "Eventi"
+    url: /matrimonio/
   - title: "Servizi"
     url: /servizi/
   - title: "Blog"
     url: /blog/
-  - title: "Shop"
-    url: /negozio/
-  - title: "Chi siamo"
-    url: /chi-siamo/
   - title: "Contatti"
     url: /contatti/

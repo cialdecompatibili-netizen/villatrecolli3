@@ -3,12 +3,12 @@
     "id": "chi",
     "nome": "Chi siamo",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"chi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Chi siamo</p><h2 class=\"gc-h2\">Titolo della presentazione</h2><p class=\"gc-lead\">Chi siete, cosa fate e per chi.</p><p>Un paragrafo in più su come lavorate.</p></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"chi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Chi siamo</p><h2 class=\"gc-h2\">Villa Tre Colli, a Monterotondo</h2><p class=\"gc-lead\">Una villa elegante su una collina verdeggiante, alle porte di Roma, per matrimoni, cerimonie ed eventi di ogni genere.</p><p>Dal battesimo alla comunione, dai compleanni alle feste a tema, dal meeting alla cena di lavoro: qualsiasi evento vogliate rendere speciale, qui potete farlo, a due passi dalla capitale.</p><p>Via Guerrazzi, 103 · 00015 Monterotondo (Roma)</p></div></section></div>"
   },
   {
     "id": "principi",
     "nome": "Principi",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"principi\"><div class=\"gc-wrap\"><h2 class=\"gc-h2\">Come ci comportiamo</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><span class=\"n\">1</span><b>Primo principio</b><p>Descrizione breve.</p></div><div class=\"gc-pl\"><span class=\"n\">2</span><b>Secondo principio</b><p>Descrizione breve.</p></div><div class=\"gc-pl\"><span class=\"n\">3</span><b>Terzo principio</b><p>Descrizione breve.</p></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"principi\"><div class=\"gc-wrap\"><h2 class=\"gc-h2\">Cosa trovate da noi</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><span class=\"n\">1</span><b>La villa solo per voi</b><p>La struttura resta a vostra disposizione in esclusiva per l'intera durata dell'evento.</p></div><div class=\"gc-pl\"><span class=\"n\">2</span><b>Servizi inclusi</b><p>Pulizia della sala, posteggiatore privato, Wi-Fi gratuito, microfoni e impianti.</p></div><div class=\"gc-pl\"><span class=\"n\">3</span><b>Cucina e partner di fiducia</b><p>Cucina interna e catering e banqueting consigliato, con libertà di scelta.</p></div></div></div></section></div>"
   }
 ]
