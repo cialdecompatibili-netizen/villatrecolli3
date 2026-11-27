@@ -12,11 +12,11 @@ seo_description: "Lo spazio esterno di Villa Tre Colli, una piscina tra giardini
 
 Villa Tre Colli attorno a sé, gode di un ampio spazio esterno costituito da diversi elementi ottimamente connessi l’uno con l’altro, in modo tale da creare un unico e grande spazio funzionale all’aperto ricco di comfort.
 
-Arrivando a Villa Tre Colli, sarete subito accolti da un sontuoso viale d’ingresso, dal quale percorrendolo, comincerete man mano ad intravedere la nostra splendida villa. Giunti su in cima troverete un ampio piazzale, degno di essere il giusto palcoscenico per l’arrivo di una sposa o dei festeggiati.
+Arrivando a Villa Tre Colli, sarete subito accolti da un **sontuoso viale d’ingresso**, dal quale percorrendolo, comincerete man mano ad intravedere la nostra splendida villa. Giunti su in cima troverete un **ampio piazzale**, degno di essere il giusto palcoscenico per l’arrivo di una sposa o dei festeggiati.
 
-Da qui, proprio attorno alla villa, si alterneranno con la giusta armonia differenti elementi, cominciando dalla nostra stupenda piscina, limpida di giorno ed illuminata la sera, che, bella come un gioiello prezioso, fa da ornamento alla nostra incantevole villa.
+Da qui, proprio attorno alla villa, si alterneranno con la giusta armonia differenti elementi, cominciando dalla nostra **stupenda piscina**, limpida di giorno ed illuminata la sera, che, bella come un gioiello prezioso, fa da ornamento alla nostra incantevole villa.
 
-Esplorando ancora con occhi curiosi come quelli di un fanciullo, noterete le nostre terrazze esterne, che ampie ed eleganti circondano la villa articolandosi su due diversi livelli e dalle quali potrete gustare i migliori buffet godendo di viste incredibili e per ultimo, ma non certo per la sua bellezza, il nostro curatissimo giardino all’inglese, che situato sul retro della struttura si estende dalla piscina fino alla terrazza più distante, chiudendo così la splendida cornice che circonda la villa.
+Esplorando ancora con occhi curiosi come quelli di un fanciullo, noterete le nostre **terrazze esterne**, che ampie ed eleganti circondano la villa articolandosi su due diversi livelli e dalle quali potrete gustare i migliori buffet godendo di viste incredibili e per ultimo, ma non certo per la sua bellezza, il nostro curatissimo **giardino all’inglese**, che situato sul retro della struttura si estende dalla piscina fino alla terrazza più distante, chiudendo così la splendida cornice che circonda la villa.
 
 Aiuole ricche di colori vibranti, una natura incontaminata ed un verde curato, vi ospiteranno nella nostra magnifica villa.
 

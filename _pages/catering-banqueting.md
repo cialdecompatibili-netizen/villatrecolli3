@@ -10,7 +10,7 @@ seo_description: "Villa Tre Colli, una location per matrimoni ed eventi con il m
 
 {% include pagina-foto.html top="catering.jpg" %}
 
-Un matrimonio o un evento in generale, non possono considerarsi tali senza un ottimo servizio di Catering & Banqueting. Villa Tre Colli è in grado di soddisfare anche questa necessità, grazie all’eccellenza del proprio Catering & Banqueting partener di fiducia, ovvero la “Pepe Catering & Banqueting”.
+Un matrimonio o un evento in generale, non possono considerarsi tali senza un ottimo servizio di Catering & Banqueting. Villa Tre Colli è in grado di soddisfare anche questa necessità, grazie all’eccellenza del proprio Catering & Banqueting partener di fiducia, ovvero la “**Pepe Catering & Banqueting**”.
 
 Premettendo che sarete liberi di scegliere il servizio di Catering & Banqueting che più preferirete, ci permettiamo di consigliarVi come soluzione ideale, la scelta del nostro fedelissimo catering partner.
 
@@ -26,7 +26,7 @@ Non saranno un semplice pranzo o una semplice cena, piuttosto sarà una vera e p
 
 Una vera e propria delizia per il palato, ma non solo, oltre al sapore infatti, curando l’estetica, daremo un aspetto magnifico alle nostre portate, d’altronde si sa anche l’occhio vuole la sua parte. Tutto ciò tenendo sempre alti gli standard di qualità delle nostre pietanze.
 
-I menù potranno essere studiati e preparati in modo mirato al fine di soddisfare le più svariate esigenze. Piatti per vegetariani e vegani, per chi segue diete specifiche o per chi ha problemi di celiachia, allergia o intolleranza.
+I menù potranno essere studiati e preparati in modo mirato al fine di soddisfare le più svariate esigenze. **Piatti per vegetariani e vegani**, per chi segue diete specifiche o per chi ha problemi di celiachia, allergia o intolleranza.
 
 In abbinamento alla scelta del menù, potrete inoltre scegliere e perfezionare l’allestimento della sala e degli esterni nel modo che più preferirete, seguiti con accuratezza dal nostro affidabile Catering & Banqueting Partner, che interpreterà al meglio le vostre esigenze ed i vostri gusti, rendendo reali i vostri sogni.
 
@@ -42,7 +42,7 @@ Il nostro Partner infatti, conosce ormai a memoria la nostra Villa, sa come muov
 
 Non sarà lo stesso per un catering esterno, che si ritroverà in un ambiente nuovo, in cui dovrà lavorare per la prima volta e nel quale impiegherà giustamente del tempo per ambientarsi e prendere le adeguate misure. Tutto questo ovviamente a discapito della fluidità e della qualità dell’evento.
 
-Dando anche un’occhiata a quelle che sono le spese, scegliendo questa nostra unica formula è possibile andare incontro ad un notevole risparmio economico, strettamente connesso a questo nostro rapporto di collaborazione, cosa molto difficile nel caso venga preferito un servizio di catering esterno.
+Dando anche un’occhiata a quelle che sono le spese, scegliendo questa nostra unica formula è possibile andare incontro ad un **notevole risparmio economico**, strettamente connesso a questo nostro rapporto di collaborazione, cosa molto difficile nel caso venga preferito un servizio di catering esterno.
 
 Un altro importantissimo aspetto di questo binomio perfetto è l’estrema semplicità e flessibilità con le quali potrete organizzare il vostro evento. Ci saremo noi a fare da tramite e molto spesso l’organizzazione verrà da sé, senza troppi ostacoli, proprio grazie a quei meccanismi automatici che si sono instaurati nel corso del tempo.
 
@@ -50,9 +50,9 @@ Cambiare un dettaglio in corso d’opera o prendere una decisione in tempi stret
 
 Tutti questi aspetti ovviamente non saranno gli stessi selezionando un servizio catering & banqueting esterno.
 
-Da non dimenticare che scegliendo la nostra formula avrete una serie di servizi compresi nei nostri pacchetti, come il tovagliato, i fantasmini, le bibite ed il servizio.
+Da non dimenticare che scegliendo la nostra formula avrete una serie di servizi compresi nei nostri pacchetti, come il **tovagliato, i fantasmini, le bibite ed il servizio**.
 
-E’ dunque da tenere bene in considerazione che il nostro non è semplicemente un servizio di catering, ma anche banqueting, quindi non soltanto preparazione del cibo, ma anche allestimento della sala, cura dei dettagli e messa a disposizione del personale di servizio.
+E’ dunque da tenere bene in considerazione che il nostro non è semplicemente un servizio di catering, ma anche banqueting, quindi **non soltanto preparazione del cibo**, ma anche allestimento della sala, cura dei dettagli e messa a disposizione del personale di servizio.
 
 [Scrivici per date e preventivo]({{ '/contatti/' | relative_url }}){: .btn .btn--primary}
 

@@ -16,7 +16,7 @@ Entrambe curatissime nei minimi dettagli, le nostre due sale, comunicanti tra lo
 
 ## La Sala Grande
 
-Spaziosa e luminosa, con una forma pressoché regolare, la Sala Grande, grazie alla sua ampiezza, è in grado di ospitare un massimo di 250 persone e qualsiasi genere di evento desideriate celebrare.
+Spaziosa e luminosa, con una forma pressoché regolare, la Sala Grande, grazie alla sua ampiezza, è in grado di ospitare **un massimo di 250 persone** e qualsiasi genere di evento desideriate celebrare.
 
 E’ la sala che farà da scena alla vostra memorabile festa.
 
@@ -32,7 +32,7 @@ Normalmente viene utilizzata come postazione di lavoro per lo staff d’animazio
 
 Un aspetto questo utilissimo, soprattutto per i più piccini, che una volta annoiati e stufi di stare composti nella Sala Grande con i propri genitori, potranno trovare sfogo in quella più piccola, in totale sicurezza sotto il vigile sguardo del team d’animazione.
 
-La Sala Piccola svolge un altro importantissimo compito, ovvero funge anche da “piano B”. Infatti, nel caso dobbiate celebrare il vostro evento e capiti che il tempo non vi assista o non rispetti le previsioni, nella Sala Piccola ad esempio sarà possibile allestire l’intero buffet, evitando così di gettare al vento tutto il lavoro svolto con tanto amore e dedizione nei giorni precedenti.
+**La Sala Piccola svolge un altro importantissimo compito**, ovvero funge anche da **“piano B”**. Infatti, nel caso dobbiate celebrare il vostro evento e capiti che il tempo non vi assista o non rispetti le previsioni, nella Sala Piccola ad esempio sarà possibile allestire l’intero buffet, evitando così di gettare al vento tutto il lavoro svolto con tanto amore e dedizione nei giorni precedenti.
 
 Questo è soltanto un piccolo esempio a dimostrazione di quanto possa essere utile la nostra sala più piccola, che sarà comunque possibile adattare in funzione di qualsiasi altra particolare esigenza abbiate.
 
@@ -40,9 +40,9 @@ Possiamo quasi certamente dire che le nostre due sale, molto diverse tra loro og
 
 E’ proprio grazie alle loro diverse peculiarità, che le due sale assieme si completano, dando vita così ad un legame indissolubile, grazie al quale riescono ad ospitare ogni evento in modo impeccabile.
 
-Entrambe le sale sono totalmente climatizzate, sia d’inverno che d’estate, ideate e studiate per accogliere gli invitati nel migliore dei modi, in un clima confortevole come pochi.
+Entrambe le sale sono **totalmente climatizzate**, sia d’inverno che d’estate, ideate e studiate per accogliere gli invitati nel migliore dei modi, in un clima confortevole come pochi.
 
-Un’altra nota da sottolineare, è che le sale sono dotate di un sistema autonomo per l’alimentazione di energia elettrica, un fattore molto importante, che impedirà ad eventuali mancamenti di corrente, se pur rarissimi, di rovinare le vostre feste.
+Un’altra nota da sottolineare, è che le sale sono dotate di un **sistema autonomo per l’alimentazione di energia elettrica**, un fattore molto importante, che impedirà ad eventuali mancamenti di corrente, se pur rarissimi, di rovinare le vostre feste.
 
 [Scrivici per date e preventivo]({{ '/contatti/' | relative_url }}){: .btn .btn--primary}
 
