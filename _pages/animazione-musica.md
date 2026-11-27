@@ -4,7 +4,6 @@ title: "Animazione e Musica"
 permalink: /animazione-musica/
 ref: animazione-musica
 author_profile: true
-toc: false
 seo_description: "L’animazione e la musica di Villa Tre Colli, per matrimoni, cerimonie, feste ed eventi a Monterotondo, Roma"
 ---
 
@@ -12,9 +11,11 @@ seo_description: "L’animazione e la musica di Villa Tre Colli, per matrimoni, 
 
 A Villa Tre Colli calcoliamo tutto nei minimi dettagli, ma proprio tutto. Per rendere perfetto un matrimonio o qualsiasi altro evento, bisogna prendere in considerazione due fattori molto importanti, la musica, ovvero l’artista o il gruppo musicale che segnerà le note della vostra festa e l’animazione, un elemento spesso sottovalutato, in quanto l’attenzione ricade su altri aspetti comprensibilmente ritenuti ben più importanti.
 
+## Perché affidarvi a noi
+
 Proprio per questo ci siamo noi di Villa Tre Colli, che vantando dalla nostra anni di collaborazione con figure professionali affermate in entrambi i settori, siamo in grado di sorvolare il problema offrendovi il massimo. Ovviamente resterà sempre a Voi la scelta di contattare figure esterne oppure di delegare noi di Villa Tre Colli a prendere contatto con i nostri collaboratori. Ma analizziamo meglio i vantaggi che avrete nel caso lasciaste a noi il compito di curare questi due aspetti.
 
-**Animazione per matrimoni, cerimonie ed eventi tra le migliori di Roma**
+## Animazione per matrimoni, cerimonie ed eventi tra le migliori di Roma
 
 L’animazione in ogni genere di cerimonia od evento è fondamentale. I più piccoli spesso dopo un po’ sono difficili da gestire e da tenere a bada, d’altronde chi può biasimarli.
 
@@ -28,7 +29,7 @@ Penseremo a tutto noi e voi eviterete di dover contattare personale esterno, pot
 
 Insomma un servizio per i più piccini, che rende felici e contenti anche i grandi.
 
-**Musica per matrimoni e cerimonie, Dj per eventi e feste. Il meglio di Roma, solo a Villa Tre Colli**
+## Musica per matrimoni e cerimonie, Dj per eventi e feste
 
 L’accompagnamento musicale di un evento, che sia un matrimonio, un compleanno, una festa a tema o altra cerimonia è a dir poco importante. La musica farà da base alla festa e l’artista che sceglierete avrà il compito di suonare le giuste note, facendo in modo che ogni istante del vostro evento, sarà in futuro un ricordo meraviglioso.
 

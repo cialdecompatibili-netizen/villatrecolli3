@@ -4,7 +4,6 @@ title: "Le Sale"
 permalink: /le-sale/
 ref: le-sale
 author_profile: true
-toc: false
 seo_description: "Le Sale per matrimoni, feste ed eventi di Villa Tre Colli"
 ---
 
@@ -39,6 +38,8 @@ Questo è soltanto un piccolo esempio a dimostrazione di quanto possa essere uti
 Possiamo quasi certamente dire che le nostre due sale, molto diverse tra loro ognuna per le proprie caratteristiche e per le proprie funzionalità, sono strettamente legate l’una all’altra e che molto probabilmente non sarebbero le stesse l’una in mancanza dell’altra.
 
 E’ proprio grazie alle loro diverse peculiarità, che le due sale assieme si completano, dando vita così ad un legame indissolubile, grazie al quale riescono ad ospitare ogni evento in modo impeccabile.
+
+## Comfort e sicurezza
 
 Entrambe le sale sono **totalmente climatizzate**, sia d’inverno che d’estate, ideate e studiate per accogliere gli invitati nel migliore dei modi, in un clima confortevole come pochi.
 

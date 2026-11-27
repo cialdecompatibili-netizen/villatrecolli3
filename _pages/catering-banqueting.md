@@ -4,7 +4,6 @@ title: "Catering e Banqueting"
 permalink: /catering-banqueting/
 ref: catering-banqueting
 author_profile: true
-toc: false
 seo_description: "Villa Tre Colli, una location per matrimoni ed eventi con il miglior servizio di Catering & Banqueting di Roma e provincia"
 ---
 
@@ -49,6 +48,8 @@ Un altro importantissimo aspetto di questo binomio perfetto è l’estrema sempl
 Cambiare un dettaglio in corso d’opera o prendere una decisione in tempi stretti non sarà poi così difficile, in quanto avvertendo l’uno avvertirete anche l’altro essendo sempre in stretto contatto. Potrete inoltre decidere di prenotare il nostro Catering Partner anche con poco anticipo, essendo la nostra una collaborazione per l’appunto a diretto contatto.
 
 Tutti questi aspetti ovviamente non saranno gli stessi selezionando un servizio catering & banqueting esterno.
+
+## Servizi compresi nei pacchetti
 
 Da non dimenticare che scegliendo la nostra formula avrete una serie di servizi compresi nei nostri pacchetti, come il **tovagliato, i fantasmini, le bibite ed il servizio**.
 

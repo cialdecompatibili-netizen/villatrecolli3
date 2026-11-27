@@ -4,7 +4,6 @@ title: "Battesimo, Comunione e Cresima"
 permalink: /battesimo-comunione-cresima/
 ref: battesimo-comunione-cresima
 author_profile: true
-toc: false
 seo_description: "Villa Tre Colli, una villa per battesimi, comunioni e cresime alle porte di Roma, a Monterotondo"
 ---
 
@@ -12,11 +11,17 @@ seo_description: "Villa Tre Colli, una villa per battesimi, comunioni e cresime 
 
 Oltre che per organizzare matrimoni, Villa Tre Colli è un’ottima location per festeggiare eventi come **battesimi, comunioni, cresime** o ricorrenze.
 
+## Una festa per grandi e piccini
+
 Adulti e bambini potranno celebrare questi eventi importanti, trascorrendo una giornata in piena spensieratezza ed in totale tranquillità con amici e parenti.
+
+## Sicurezza e spazi all’aperto
 
 I più piccoli saranno a pieno contatto con la natura, liberi di muoversi a proprio piacimento, giocando e correndo a perdi fiato nei nostri grandi spazi esterni.
 
 Tutto questo **in totale sicurezza**, senza la minima preoccupazione da parte dei più grandi, che potranno godersi dal loro canto, una meravigliosa giornata di festa, banchettando e colloquiando animatamente.
+
+## Catering ed esclusività
 
 Nel caso lo vogliate, potrete affidarvi all’esperienza del nostro fidatissimo **catering partner**, una realtà confermata da tempo nel mondo del catering per matrimoni e cerimonie a Roma, che, curando ogni minimo dettaglio e presentando piatti prelibati studiati per tutte le età, accentuerà la qualità del vostro evento.
 
