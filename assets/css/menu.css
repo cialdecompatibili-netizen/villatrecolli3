@@ -214,3 +214,8 @@ a.nv__dd-item.active, a.nv__dd-item.active:visited, a.nv__dd-item.active:hover {
 .nv__wa:hover,.nv__ico-tel:hover{color:var(--t-accent,#b08d57);transform:none}
 .nv__ico-tel svg,.nv__wa svg{width:16px;height:16px;display:block}
 .nv__contact .nv__tel{margin-left:.15rem}
+
+/* Menu aperto: il pannello occupa tutta la larghezza sotto telefono, carrello e hamburger */
+@media(max-width:899.98px){.nv .nv__inner .nv__panel{grid-column:1/-1;grid-row:3;width:100%;max-width:none;margin:0;justify-self:stretch}.nv .nv__inner .nv__panel .nv__list{width:100%}}
+.nv--compact .nv__inner .nv__panel{grid-column:1/-1;grid-row:3;width:100%;max-width:none;margin:0;justify-self:stretch}
+.nv--compact .nv__inner .nv__panel .nv__list{width:100%}
