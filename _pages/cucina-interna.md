@@ -6,8 +6,6 @@ ref: cucina-interna
 author_profile: true
 seo_description: "Villa Tre Colli ha una cucina interna professionale per un servizio di catering e banqueting su misura per matrimoni ed eventi vicino Roma."
 seo_title: "Cucina interna e catering"
-redirect_from:
-  - /la-cucina-interna/
 ---
 
 {% include pagina-foto.html top="cucina-interna.jpg" %}

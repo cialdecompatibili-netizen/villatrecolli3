@@ -6,8 +6,6 @@ ref: battesimo-comunione-cresima
 author_profile: true
 seo_description: "Villa Tre Colli, villa per battesimi, comunioni e cresime alle porte di Roma, a Monterotondo: spazi per adulti e bambini, catering e animazione."
 seo_title: "Battesimo, comunione e cresima a Roma"
-redirect_from:
-  - /battesimo-comunione-e-cresima-a-villa-tre-colli/
 ---
 
 {% include pagina-foto.html top="495654578-2716124255240831-3603234743885.jpg" %}

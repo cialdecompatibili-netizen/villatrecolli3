@@ -6,8 +6,6 @@ ref: le-sale
 author_profile: true
 seo_description: "Le sale di Villa Tre Colli: fino a 250 ospiti nella Sala Grande, sale comunicanti e climatizzate per matrimoni, feste ed eventi a Monterotondo (Roma)."
 seo_title: "Le sale per matrimoni e feste"
-redirect_from:
-  - /le-sale-di-villa-tre-colli/
 ---
 
 {% include pagina-foto.html top="tavolo.jpg" %}

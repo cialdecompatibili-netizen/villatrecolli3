@@ -6,8 +6,6 @@ ref: catering-banqueting
 author_profile: true
 seo_description: "Catering e banqueting a Villa Tre Colli: menu su misura per matrimoni, cerimonie ed eventi a Monterotondo e provincia di Roma. Chiedi un preventivo."
 seo_title: "Catering e banqueting a Roma"
-redirect_from:
-  - /catering-e-banqueting/
 ---
 
 {% include pagina-foto.html top="catering.jpg" %}

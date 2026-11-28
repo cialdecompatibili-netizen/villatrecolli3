@@ -6,8 +6,6 @@ ref: animazione-musica
 author_profile: true
 seo_description: "Animazione e musica a Villa Tre Colli per matrimoni, cerimonie, feste ed eventi a Monterotondo, Roma: DJ, musica dal vivo e intrattenimento."
 seo_title: "Animazione e musica per eventi"
-redirect_from:
-  - /animazione-e-musica/
 ---
 
 {% include pagina-foto.html top="sala-rosa.jpg" %}

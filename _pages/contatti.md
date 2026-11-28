@@ -5,8 +5,6 @@ title: "Contatti"
 permalink: /contatti/
 seo_title: "Contatti e preventivo"
 seo_description: "Contatta Villa Tre Colli a Monterotondo (Roma): chiama il 333 849 5178 o scrivi su WhatsApp per un preventivo per matrimonio, festa o evento."
-redirect_from:
-  - /contactwp/
 ---
 
 {%- comment -%}

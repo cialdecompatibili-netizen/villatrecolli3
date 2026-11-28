@@ -6,8 +6,6 @@ ref: spazio-esterno
 author_profile: true
 seo_description: "Lo spazio esterno di Villa Tre Colli: giardini, terrazze e una piscina in una delle cornici pi"
 seo_title: "Spazio esterno con piscina e giardino"
-redirect_from:
-  - /lo-spazio-esterno/
 ---
 
 {% include pagina-foto.html top="504885294-2744204625766127-5484321502614.jpg" %}

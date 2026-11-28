@@ -6,7 +6,5 @@ permalink: /blog/guide/
 categoria: "Guide"
 author_profile: false
 classes: wide
-redirect_from:
-  - /classifiche/
 ---
 {% include lista-categoria.html cat=page.categoria %}
