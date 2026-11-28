@@ -7,6 +7,9 @@ ref: confronto-ville-eventi-monterotondo
 excerpt: "Stai valutando più ville per eventi a Monterotondo? Ecco i criteri per confrontarle con calma: spazi, servizi inclusi, parcheggio, maltempo e preventivo."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-confronto-ville-monterotondo.webp"
+  teaser_alt: "Ville per eventi a Monterotondo: come confrontarle"
 seo_title: "Ville per eventi a Monterotondo: come confrontarle - Villa Tre Colli ®"
 seo_title_exact: true
 seo_description: "Villa Conti, Villa Valentini e le altre ville per eventi a Monterotondo: i criteri per confrontarle e scegliere quella giusta per matrimonio o festa."

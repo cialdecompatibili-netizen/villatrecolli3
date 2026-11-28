@@ -7,6 +7,9 @@ ref: wedding-venue-near-rome-what-to-ask
 excerpt: "Dreaming of a wedding near Rome without the city traffic? Here is what to check about a countryside villa: views, parking, what is included and the best season."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-wedding-venue-near-rome.webp"
+  teaser_alt: "Wedding venue near Rome"
 seo_title: "Wedding venue near Rome: what to know before you book - Villa Tre Colli ®"
 seo_title_exact: true
 seo_description: "Looking for a wedding venue near Rome? What to check before you book a countryside villa: location, views, parking, included services and when to visit."

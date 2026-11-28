@@ -7,6 +7,9 @@ ref: posti-affittare-feste-monterotondo-roma-nord
 excerpt: "Cerchi un posto da affittare per una festa vicino a te? Cosa controllare prima di prenotare: distanza, spazi, servizi inclusi, parcheggio e preventivo."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-posti-feste-monterotondo.webp"
+  teaser_alt: "Posti da affittare per feste a Monterotondo e Roma nord"
 seo_title: "Posti da affittare per feste a Monterotondo e Roma nord - Villa Tre Colli ®"
 seo_title_exact: true
 seo_description: "Posti da affittare per feste vicino a te: come scegliere la location giusta a Monterotondo e Roma nord. Spazi, servizi inclusi, parcheggio e preventivo."

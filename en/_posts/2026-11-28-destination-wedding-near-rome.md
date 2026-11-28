@@ -7,6 +7,9 @@ ref: destination-wedding-near-rome
 excerpt: "Planning a destination wedding in Italy from another country? Practical steps for choosing a villa near Rome, organising the day and booking with confidence."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-destination-wedding-rome.webp"
+  teaser_alt: "Destination wedding near Rome"
 seo_title: "Destination wedding near Rome: how to plan it from abroad - Villa Tre Colli ®"
 seo_title_exact: true
 seo_description: "Planning a destination wedding near Rome from abroad? How to choose a villa, what to ask, and how to organise the ceremony, dinner and party in one place."

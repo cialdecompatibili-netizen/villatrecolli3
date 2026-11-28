@@ -7,6 +7,9 @@ ref: villa-rental-near-rome-events-abroad
 excerpt: "Looking to rent a villa in or near Rome for a party, birthday or family celebration? What to check, what to ask and how to book from abroad."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-villa-rental-near-rome.webp"
+  teaser_alt: "Villa rental near Rome for events"
 seo_title: "Villa rental near Rome for events and parties - Villa Tre Colli ®"
 seo_title_exact: true
 seo_description: "Villa to rent near Rome for private events, parties and celebrations. What to check before booking from abroad: location, services included, parking and quote."

@@ -7,6 +7,9 @@ ref: villa-eventi-monterotondo
 excerpt: "Stai cercando una villa a Monterotondo per un matrimonio, una festa o una cerimonia? Cosa offre una villa sulle colline alle porte di Roma e come prenotare."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-villa-eventi-monterotondo.webp"
+  teaser_alt: "Villa per eventi a Monterotondo"
 seo_title: "Villa per eventi a Monterotondo: matrimoni e feste - Villa Tre Colli ®"
 seo_title_exact: true
 seo_description: "Villa per eventi a Monterotondo, alle porte di Roma: matrimoni, battesimi, comunioni, compleanni e meeting. Servizi inclusi, spazi e preventivo."
