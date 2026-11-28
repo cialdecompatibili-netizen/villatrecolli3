@@ -1,4 +1,4 @@
-# PIANO BLOG (Villa Tre Colli) - stato al 28/11/2026
+﻿# PIANO BLOG (Villa Tre Colli) - stato al 28/11/2026
 
 Regola: articoli IT rispondono a domande fatte in italiano, articoli EN a domande fatte in inglese. Non sono traduzioni.
 Posizione di ogni articolo = priorita' (trend + probabilita' di richiesta preventivo). Il box preventivo si inserisce da solo.
