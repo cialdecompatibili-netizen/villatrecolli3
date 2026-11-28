@@ -102,12 +102,12 @@
 /* ===== CTA BLOG: box "Richiedi preventivo" negli articoli =====
    Struttura: _includes/cta-blog.html. Testi: _data/cta_blog.yml.
    Colori: SOLO variabili del tema (--gc-acc accento, --gc-acc-s sfondo tenue, --gc-ink testo): niente hex qui. */
-.cta-blog{box-sizing:border-box;max-width:none;margin:1.4em 0;padding:.8em 1.1em;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5em 1.2em;background:var(--gc-acc-s);border:1px solid var(--gc-acc);border-left-width:4px;border-radius:10px;position:relative;clear:both}
+.cta-blog{box-sizing:border-box;max-width:none;margin:1.4em 0;padding:.8em 1.1em;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5em 1.2em;background:#fff8c6;border:1px solid #ecdf8f;border-radius:6px;position:relative;clear:both}
 .cta-blog p{margin:0}
 .cta-blog__label,.cta-blog__text{display:none}
-.cta-blog__title{font-size:1.02rem;line-height:1.3;font-weight:700;color:var(--gc-ink)}
+.cta-blog__title{font-size:1.02rem;line-height:1.3;font-weight:700;color:#3b3412}
 .cta-blog__actions{display:flex;flex-wrap:wrap;gap:.4em 1em;align-items:center}
 .cta-blog .btn{padding:.45em 1em;font-size:.88rem}
-.cta-blog__link{color:var(--gc-ink);font-weight:600;font-size:.88rem;text-decoration:none;border-bottom:1px solid var(--gc-acc);white-space:nowrap}
-.cta-blog__link:hover{color:var(--gc-acc)}
+.cta-blog__link{color:#3b3412;font-weight:600;font-size:.88rem;text-decoration:none;border-bottom:1px solid #b8a23a;white-space:nowrap}
+.cta-blog__link:hover{color:#8a6d00}
 /* ===== fine CTA BLOG ===== */
