@@ -1,0 +1,51 @@
+{%- comment -%}
+DATI STRUTTURATI GOOGLE (JSON-LD). Incluso da seo.html, quindi su ogni pagina e in ogni lingua.
+- Sempre: LocalBusiness (Villa Tre Colli: nome, indirizzo, telefono, email, immagine). I dati reali stanno in _config.yml (campo schema:) cosi' si cambiano in un posto solo.
+- Articoli del blog: in piu' BlogPosting (titolo, immagine, data, editore). Si riconoscono dal permalink /blog/ o /en/blog/ e dalla data.
+- NON inserire valutazioni (aggregateRating), orari o coordinate se non sono veri e visibili sul sito: Google puo' penalizzare dati inventati.
+- Controllo: https://search.google.com/test/rich-results (incolla l'URL) e https://validator.schema.org
+Variabili usate da seo.html: seo_title, seo_description, seo_image, seo_url, seo_lang.
+{%- endcomment -%}
+{%- assign sc = site.schema -%}
+{%- assign sc_img = seo_image | default: site.og_image | absolute_url -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "additionalType": "https://schema.org/EventVenue",
+      "@id": {{ '/#villa' | absolute_url | jsonify }},
+      "name": {{ sc.name | default: "Villa Tre Colli" | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "url": {{ '/' | absolute_url | jsonify }},
+      "image": {{ '/assets/images/og-villa.jpg' | absolute_url | jsonify }},
+      "telephone": {{ sc.telephone | jsonify }},
+      "email": {{ site.email | jsonify }},
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": {{ sc.street | jsonify }},
+        "postalCode": {{ sc.postal_code | jsonify }},
+        "addressLocality": {{ sc.city | jsonify }},
+        "addressRegion": {{ sc.region | jsonify }},
+        "addressCountry": "IT"
+      },
+      "areaServed": [ "Monterotondo", "Roma", "Lazio" ]
+    }
+    {%- if page.url contains '/blog/' and page.date and page.layout == 'single' and page.collection == 'posts' %},
+    {
+      "@type": "BlogPosting",
+      "headline": {{ page.title | jsonify }},
+      "description": {{ seo_description | strip_html | strip_newlines | truncate: 300 | jsonify }},
+      "image": {{ sc_img | jsonify }},
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
+      "inLanguage": {{ seo_lang | default: "it" | jsonify }},
+      "mainEntityOfPage": {{ seo_url | jsonify }},
+      "author": { "@type": "Organization", "name": {{ sc.name | default: "Villa Tre Colli" | jsonify }} },
+      "publisher": { "@id": {{ '/#villa' | absolute_url | jsonify }} }
+    }
+    {%- endif %}
+  ]
+}
+</script>

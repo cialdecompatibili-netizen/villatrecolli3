@@ -35,6 +35,14 @@ per_page: 20
 email: "info@villatrecolli.com"
 description: "Villa per matrimoni, cerimonie ed eventi a Monterotondo, alle porte di Roma"
 og_image: "/assets/images/og-villa.jpg"
+# DATI STRUTTURATI GOOGLE (_includes/schema-ld.html): dati reali dell'attivita'. Cambiali solo se cambiano sul sito.
+schema:
+  name: "Villa Tre Colli"
+  telephone: "+39 333 849 5178"
+  street: "Via Guerrazzi, 103"
+  postal_code: "00015"
+  city: "Monterotondo"
+  region: "RM"
 
 # --- TEMA (Minimal Mistakes, caricato da remoto) ----------------------------------------
 # I COLORI veri del sito NON stanno qui ma in _data/tema.json (accento, menu, testo).
