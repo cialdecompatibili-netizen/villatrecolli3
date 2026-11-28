@@ -73,6 +73,7 @@ exclude:
   - docs
   - automation
   - CLAUDE.md
+  - AGENTS.md
   - PROGETTO_TEMPLATE.md
   - README.md
 
@@ -114,7 +115,6 @@ plugins:
   - jekyll-feed
   - jemoji
   - jekyll-include-cache
-  - jekyll-redirect-from
 
 footer:
   links: []
