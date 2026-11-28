@@ -190,5 +190,6 @@ a.nv__dd-item.active, a.nv__dd-item.active:visited, a.nv__dd-item.active:hover {
 }
 .nv__tel{display:inline-flex;align-items:center;gap:.4rem;margin-left:auto;margin-right:.9rem;font-weight:600;font-size:.95rem;white-space:nowrap;text-decoration:none;color:var(--t-accent,#b08d57)}
 .nv__tel:hover{text-decoration:underline}
-@media(max-width:767px){.nv__tel{margin-left:auto;margin-right:.6rem;font-size:.85rem}}
-@media(max-width:400px){.nv__tel span{display:none}.nv__tel svg{width:22px;height:22px}}
+/* Mobile: telefono sotto il nome, a sinistra; carrello e hamburger a destra */
+@media(max-width:899.98px){.nv__inner{display:grid;grid-template-columns:1fr auto auto;column-gap:.25rem;align-items:center}.nv__brand{grid-column:1;grid-row:1;padding:.35rem 0 0}.nv__tel{grid-column:1;grid-row:2;margin:0 0 .35rem;font-size:.85rem;justify-self:start}.nv__cart{grid-column:2;grid-row:1/3;margin-left:0}.nv__toggle{grid-column:3;grid-row:1/3;margin-left:0}.nv__panel{grid-column:1/-1;grid-row:3}}
+.nv--compact .nv__inner{display:grid;grid-template-columns:1fr auto auto;column-gap:.25rem;align-items:center}.nv--compact .nv__brand{grid-column:1;grid-row:1;padding:.35rem 0 0}.nv--compact .nv__tel{grid-column:1;grid-row:2;margin:0 0 .35rem;font-size:.85rem;justify-self:start}.nv--compact .nv__cart{grid-column:2;grid-row:1/3}.nv--compact .nv__toggle{grid-column:3;grid-row:1/3}.nv--compact .nv__panel{grid-column:1/-1;grid-row:3}
