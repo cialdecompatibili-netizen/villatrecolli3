@@ -5,6 +5,8 @@ layout: single
 permalink: /categoria/
 author_profile: false
 classes: wide
+noindex: true
+sitemap: false
 ---
 {%- assign posts_l = site.posts | where: "lang", page.lang -%}
 
