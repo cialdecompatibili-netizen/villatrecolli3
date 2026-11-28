@@ -108,7 +108,7 @@ a.nv__dd-item.active, a.nv__dd-item.active:visited, a.nv__dd-item.active:hover {
 
 /* Brand luxury */
 .nv__brand{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-weight:600;font-size:1.15rem;letter-spacing:.12em;text-transform:uppercase}
-.nv__logo{border-radius:7px;box-shadow:0 0 0 1px rgba(176,141,87,.35)}
+.nv__logo{border-radius:0;box-shadow:none;border:0}
 /* Selettore lingua */
 .lang-switch{display:flex;gap:1rem;justify-content:center;padding:1rem 0;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
 .lang-switch a{text-decoration:none;opacity:.7}.lang-switch a:hover{opacity:1}.lang-switch__cur{font-weight:700}
@@ -188,3 +188,7 @@ a.nv__dd-item.active, a.nv__dd-item.active:visited, a.nv__dd-item.active:hover {
   .nv__tools { padding-left: .35em; gap: .35em; }
   .nv__tools .search__toggle, .nv__cart { font-size: 1em; padding: .5em .55em; }
 }
+.nv__tel{display:inline-flex;align-items:center;gap:.4rem;margin-left:auto;margin-right:.9rem;font-weight:600;font-size:.95rem;white-space:nowrap;text-decoration:none;color:var(--t-accent,#b08d57)}
+.nv__tel:hover{text-decoration:underline}
+@media(max-width:767px){.nv__tel{margin-left:auto;margin-right:.6rem;font-size:.85rem}}
+@media(max-width:400px){.nv__tel span{display:none}.nv__tel svg{width:22px;height:22px}}
