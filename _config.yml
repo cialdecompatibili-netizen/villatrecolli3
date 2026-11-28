@@ -49,6 +49,15 @@ author:
     - label: "Contatti"
       icon: "fas fa-fw fa-envelope"
       url: "/contatti/"
+    - label: "+39 333 849 5178"
+      icon: "fas fa-fw fa-phone"
+      url: "tel:+393338495178"
+    - label: "WhatsApp"
+      icon: "fab fa-fw fa-whatsapp"
+      url: "https://wa.me/393338495178"
+    - label: "Facebook"
+      icon: "fab fa-fw fa-facebook"
+      url: "#"
 
 social:
   links: []
