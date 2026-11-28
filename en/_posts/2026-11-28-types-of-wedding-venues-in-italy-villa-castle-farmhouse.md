@@ -7,6 +7,9 @@ ref: types-wedding-venues-italy
 excerpt: "Villa, castle, farmhouse or hotel? A simple guide to the main types of wedding venues in Italy and how to choose the right one."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-types-wedding-venues-italy.webp"
+  teaser_alt: "Types of wedding venues in Italy: villa, castle, farmhouse or hotel?"
 seo_title: "Wedding venues in Italy: villa, castle, hotel - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Villa, castle, farmhouse or hotel? A simple guide to the main types of wedding venues in Italy and how to choose the right one."

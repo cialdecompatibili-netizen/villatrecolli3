@@ -7,6 +7,9 @@ ref: meeting-aziendali-team-building
 excerpt: "Come scegliere una location per meeting aziendali, convegni e team building: sala, pranzo, parcheggio e attività all’aperto."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-meeting-aziendali-team-building.webp"
+  teaser_alt: "Meeting aziendali, convegni e team building fuori città: come scegliere la location"
 seo_title: "Meeting aziendali e team building in villa - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Come scegliere una location per meeting aziendali, convegni e team building: sala, pranzo, parcheggio e attività all’aperto."

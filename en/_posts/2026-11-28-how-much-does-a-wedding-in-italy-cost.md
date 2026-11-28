@@ -7,6 +7,9 @@ ref: cost-wedding-italy
 excerpt: "What does a wedding in Italy really cost? Average budget, what drives the price and how to keep costs under control near Rome."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-cost-wedding-italy.webp"
+  teaser_alt: "How much does a wedding in Italy cost? A realistic budget guide"
 seo_title: "How much does a wedding in Italy cost? - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "What does a wedding in Italy really cost? Average budget, what drives the price and how to keep costs under control near Rome."

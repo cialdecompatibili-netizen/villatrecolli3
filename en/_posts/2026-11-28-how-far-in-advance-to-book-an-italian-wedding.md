@@ -7,6 +7,9 @@ ref: book-italian-wedding-advance
 excerpt: "When should you book your wedding venue in Italy? Recommended timelines, busiest dates and what to do if your wedding is only months away."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-book-italian-wedding-advance.webp"
+  teaser_alt: "How far in advance should you book a wedding in Italy?"
 seo_title: "How far ahead to book a wedding in Italy - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "When should you book your wedding venue in Italy? Recommended timelines, busiest dates and what to do if your wedding is only months away."

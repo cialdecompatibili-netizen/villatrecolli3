@@ -7,6 +7,9 @@ ref: matrimonio-civile-roma
 excerpt: "Matrimonio civile a Roma e dintorni: pubblicazioni, documenti, tempi e come scegliere dove celebrare il rito, anche in una villa fuori città."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-matrimonio-civile-roma.webp"
+  teaser_alt: "Matrimonio civile a Roma: documenti, pubblicazioni e dove celebrarlo"
 seo_title: "Matrimonio civile a Roma: documenti e location - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Matrimonio civile a Roma e dintorni: pubblicazioni, documenti, tempi e come scegliere dove celebrare il rito, anche in una villa fuori città."

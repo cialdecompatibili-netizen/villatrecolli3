@@ -7,6 +7,9 @@ ref: carnevale-bambini-villa
 excerpt: "Come organizzare una festa di Carnevale per bambini in villa: giochi, costumi, merenda, animazione e cosa chiedere prima di prenotare."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-carnevale-bambini-villa.webp"
+  teaser_alt: "Festa di Carnevale per bambini in villa: idee, giochi e organizzazione"
 seo_title: "Festa di Carnevale per bambini in villa - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Come organizzare una festa di Carnevale per bambini in villa: giochi, costumi, merenda, animazione e cosa chiedere prima di prenotare."

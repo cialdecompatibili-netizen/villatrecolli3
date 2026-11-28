@@ -7,6 +7,9 @@ ref: wedding-planner-italy
 excerpt: "Is a wedding planner worth it for a wedding in Italy? What planners do, what venues already handle and how to decide."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-wedding-planner-italy.webp"
+  teaser_alt: "Do you need a wedding planner in Italy? What they do and when it helps"
 seo_title: "Do you need a wedding planner in Italy? - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Is a wedding planner worth it for a wedding in Italy? What planners do, what venues already handle and how to decide."

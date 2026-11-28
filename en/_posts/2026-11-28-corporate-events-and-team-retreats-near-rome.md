@@ -7,6 +7,9 @@ ref: corporate-events-near-rome
 excerpt: "How to choose a venue for a corporate event or team retreat near Rome: meeting space, catering, parking and activities."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-corporate-events-near-rome.webp"
+  teaser_alt: "Corporate events and team retreats near Rome: choosing the venue"
 seo_title: "Corporate events and retreats near Rome - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "How to choose a venue for a corporate event or team retreat near Rome: meeting space, catering, parking and activities."

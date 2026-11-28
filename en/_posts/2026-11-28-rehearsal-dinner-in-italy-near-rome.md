@@ -7,6 +7,9 @@ ref: rehearsal-dinner-italy
 excerpt: "How to plan a rehearsal dinner in Italy: who to invite, venue ideas, menu and timing for the night before a wedding near Rome."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-rehearsal-dinner-italy.webp"
+  teaser_alt: "Rehearsal dinner in Italy: ideas and how to plan it near Rome"
 seo_title: "Rehearsal dinner in Italy near Rome - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "How to plan a rehearsal dinner in Italy: who to invite, venue ideas, menu and timing for the night before a wedding near Rome."

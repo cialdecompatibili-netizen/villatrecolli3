@@ -7,6 +7,9 @@ ref: guest-logistics-italy-wedding
 excerpt: "Hosting guests from abroad for a wedding near Rome: where they can stay, how to arrange transfers and what to put on the wedding website."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-guest-logistics-italy-wedding.webp"
+  teaser_alt: "Guest accommodation and transfers for a wedding near Rome"
 seo_title: "Guest accommodation and transfers near Rome - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Hosting guests from abroad for a wedding near Rome: where they can stay, how to arrange transfers and what to put on the wedding website."

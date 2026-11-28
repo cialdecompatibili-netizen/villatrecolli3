@@ -7,6 +7,9 @@ ref: family-reunion-italy
 excerpt: "Planning a family reunion in Italy: venue, menu, activities and logistics for a big group, with tips for a villa near Rome."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-family-reunion-italy.webp"
+  teaser_alt: "Family reunion in Italy: hosting a big gathering near Rome"
 seo_title: "Family reunion in Italy near Rome - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Planning a family reunion in Italy: venue, menu, activities and logistics for a big group, with tips for a villa near Rome."

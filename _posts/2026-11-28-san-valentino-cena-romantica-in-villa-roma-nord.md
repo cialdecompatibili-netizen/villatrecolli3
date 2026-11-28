@@ -7,6 +7,9 @@ ref: san-valentino-cena
 excerpt: "Idee per San Valentino a Roma nord: cena romantica in villa, serata tra amici o festa di coppia. Cosa chiedere e come prenotare."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-san-valentino-cena.webp"
+  teaser_alt: "San Valentino a Roma nord: cena romantica o festa in villa"
 seo_title: "San Valentino: cena romantica in villa - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Idee per San Valentino a Roma nord: cena romantica in villa, serata tra amici o festa di coppia. Cosa chiedere e come prenotare."

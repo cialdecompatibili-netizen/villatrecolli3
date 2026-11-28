@@ -7,6 +7,9 @@ ref: small-wedding-elopement-italy
 excerpt: "Planning an intimate wedding or elopement in Italy: how many guests, what to book and why a villa near Rome is a simple solution."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-small-wedding-elopement-italy.webp"
+  teaser_alt: "Small wedding or elopement in Italy: how to plan an intimate celebration"
 seo_title: "Small wedding or elopement in Italy - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Planning an intimate wedding or elopement in Italy: how many guests, what to book and why a villa near Rome is a simple solution."

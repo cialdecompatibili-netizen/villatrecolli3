@@ -7,6 +7,9 @@ ref: pranzo-natale-villa
 excerpt: "Famiglia numerosa e cucina troppo piccola? Come organizzare il pranzo di Natale in villa: spazi, menu, bambini e cosa chiedere prima di prenotare."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-pranzo-natale-villa.webp"
+  teaser_alt: "Pranzo di Natale in villa: come organizzarlo per una famiglia numerosa"
 seo_title: "Pranzo di Natale in villa per famiglie numerose - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Famiglia numerosa e cucina troppo piccola? Come organizzare il pranzo di Natale in villa: spazi, menu, bambini e cosa chiedere prima di prenotare."

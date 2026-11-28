@@ -7,6 +7,9 @@ ref: documents-marry-italy
 excerpt: "Marrying in Italy as a foreign couple: the kinds of documents usually needed, how to check requirements for your country and when to start."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-documents-marry-italy.webp"
+  teaser_alt: "Documents needed to get married in Italy: a simple checklist"
 seo_title: "Documents needed to get married in Italy - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Marrying in Italy as a foreign couple: the kinds of documents usually needed, how to check requirements for your country and when to start."

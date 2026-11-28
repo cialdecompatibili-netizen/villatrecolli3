@@ -7,6 +7,9 @@ ref: baby-shower-gender-reveal
 excerpt: "Baby shower, gender reveal o festa di benvenuto al bebè: idee, giochi, menu e come scegliere la villa giusta."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-baby-shower-gender-reveal.webp"
+  teaser_alt: "Baby shower, gender reveal e festa per la nascita: idee per organizzarli"
 seo_title: "Baby shower e gender reveal in villa - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Baby shower, gender reveal o festa di benvenuto al bebè: idee, giochi, menu e come scegliere la villa giusta."

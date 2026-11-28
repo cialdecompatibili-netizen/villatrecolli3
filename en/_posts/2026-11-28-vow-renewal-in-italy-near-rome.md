@@ -7,6 +7,9 @@ ref: vow-renewal-italy
 excerpt: "Planning a vow renewal in Italy: what it is, how it differs from a legal wedding, guest ideas and how to plan one near Rome."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-vow-renewal-italy.webp"
+  teaser_alt: "Vow renewal in Italy: how to plan a ceremony near Rome"
 seo_title: "Vow renewal in Italy near Rome - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Planning a vow renewal in Italy: what it is, how it differs from a legal wedding, guest ideas and how to plan one near Rome."

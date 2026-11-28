@@ -7,6 +7,9 @@ ref: quando-prenotare-location
 excerpt: "Quanto tempo prima conviene prenotare la location per il matrimonio? Tempi consigliati, date più richieste e cosa fare se hai poco tempo."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-quando-prenotare-location.webp"
+  teaser_alt: "Quanto tempo prima prenotare la location del matrimonio"
 seo_title: "Quanto tempo prima prenotare la location nozze - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Quanto tempo prima conviene prenotare la location per il matrimonio? Tempi consigliati, date più richieste e cosa fare se hai poco tempo."

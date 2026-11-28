@@ -7,6 +7,9 @@ ref: best-time-wedding-italy
 excerpt: "When is the best time to marry in Italy? Pros and cons of each season, weather, crowds and prices, with tips for weddings near Rome."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-best-time-wedding-italy.webp"
+  teaser_alt: "Best time of year for a wedding in Italy: month by month"
 seo_title: "Best time of year for a wedding in Italy - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "When is the best time to marry in Italy? Pros and cons of each season, weather, crowds and prices, with tips for weddings near Rome."

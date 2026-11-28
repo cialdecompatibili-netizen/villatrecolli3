@@ -7,6 +7,9 @@ ref: festa-della-mamma
 excerpt: "Festa della mamma in villa: pranzo di famiglia, bambini, menu e idee per una giornata speciale. Si festeggia la seconda domenica di maggio."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-festa-della-mamma.webp"
+  teaser_alt: "Festa della mamma: pranzo in villa e idee per una giornata speciale"
 seo_title: "Festa della mamma: pranzo in villa - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Festa della mamma in villa: pranzo di famiglia, bambini, menu e idee per una giornata speciale. Si festeggia la seconda domenica di maggio."

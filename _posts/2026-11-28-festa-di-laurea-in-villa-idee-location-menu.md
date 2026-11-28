@@ -7,6 +7,9 @@ ref: festa-di-laurea
 excerpt: "Come organizzare una festa di laurea in villa: invitati, menu, brindisi, musica e consigli per una giornata da ricordare."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-festa-di-laurea.webp"
+  teaser_alt: "Festa di laurea in villa: idee, menu e organizzazione"
 seo_title: "Festa di laurea in villa: idee e menu - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Come organizzare una festa di laurea in villa: invitati, menu, brindisi, musica e consigli per una giornata da ricordare."

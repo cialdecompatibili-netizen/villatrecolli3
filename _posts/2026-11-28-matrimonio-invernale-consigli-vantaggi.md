@@ -7,6 +7,9 @@ ref: matrimonio-invernale
 excerpt: "Sposarsi d’inverno: più disponibilità di date, atmosfera speciale e costi più contenuti. I consigli per organizzare un matrimonio invernale."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-matrimonio-invernale.webp"
+  teaser_alt: "Matrimonio d’inverno: vantaggi e consigli per organizzarlo"
 seo_title: "Matrimonio d’inverno: vantaggi e consigli - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Sposarsi d’inverno: più disponibilità di date, atmosfera speciale e costi più contenuti. I consigli per organizzare un matrimonio invernale."

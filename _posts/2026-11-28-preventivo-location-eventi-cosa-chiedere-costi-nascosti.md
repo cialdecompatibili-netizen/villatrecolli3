@@ -7,6 +7,9 @@ ref: preventivo-location
 excerpt: "Come leggere il preventivo di una location per eventi: cosa deve includere, quali voci aggiuntive controllare e le domande da fare prima di firmare."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-preventivo-location.webp"
+  teaser_alt: "Preventivo per una location: cosa chiedere e quali costi nascosti evitare"
 seo_title: "Preventivo location eventi: cosa chiedere - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Come leggere il preventivo di una location per eventi: cosa deve includere, quali voci aggiuntive controllare e le domande da fare prima di firmare."

@@ -7,6 +7,9 @@ ref: wedding-catering-italy
 excerpt: "What is served at an Italian wedding? Typical courses, how long the meal lasts, how to handle dietary needs and what to ask your caterer."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-wedding-catering-italy.webp"
+  teaser_alt: "Wedding catering in Italy: menus, courses and what to expect"
 seo_title: "Wedding catering in Italy: menus and courses - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "What is served at an Italian wedding? Typical courses, how long the meal lasts, how to handle dietary needs and what to ask your caterer."

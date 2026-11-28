@@ -7,6 +7,9 @@ ref: engagement-party-italy
 excerpt: "Planning an engagement party in Italy: guest list, venue ideas, food, and how a villa near Rome makes it simple."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-engagement-party-italy.webp"
+  teaser_alt: "Engagement party in Italy: how to plan one near Rome"
 seo_title: "Engagement party in Italy near Rome - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Planning an engagement party in Italy: guest list, venue ideas, food, and how a villa near Rome makes it simple."

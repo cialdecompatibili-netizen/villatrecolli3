@@ -7,6 +7,9 @@ ref: animazione-bambini-eventi
 excerpt: "Come intrattenere i bambini a matrimoni, battesimi e feste: idee di giochi, spazi dedicati e quando conviene un’animatrice."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-animazione-bambini-eventi.webp"
+  teaser_alt: "Animazione per bambini a matrimoni e feste: idee per farli divertire"
 seo_title: "Animazione per bambini a matrimoni e feste - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Come intrattenere i bambini a matrimoni, battesimi e feste: idee di giochi, spazi dedicati e quando conviene un’animatrice."

@@ -7,6 +7,9 @@ ref: anniversario-matrimonio
 excerpt: "Come festeggiare un anniversario di matrimonio: nozze d’argento, d’oro o rinnovo delle promesse. Idee per location, menu e serata."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-anniversario-matrimonio.webp"
+  teaser_alt: "Anniversario di matrimonio: come festeggiare le nozze d’argento e d’oro"
 seo_title: "Anniversario di matrimonio: festa in villa - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Come festeggiare un anniversario di matrimonio: nozze d’argento, d’oro o rinnovo delle promesse. Idee per location, menu e serata."

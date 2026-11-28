@@ -7,6 +7,9 @@ ref: christmas-party-near-rome
 excerpt: "Booking a Christmas party or Christmas lunch near Rome: what to ask, how to plan for groups, and why to book early."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-christmas-party-near-rome.webp"
+  teaser_alt: "Christmas party or Christmas lunch near Rome: how to book"
 seo_title: "Christmas party and lunch near Rome - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Booking a Christmas party or Christmas lunch near Rome: what to ask, how to plan for groups, and why to book early."

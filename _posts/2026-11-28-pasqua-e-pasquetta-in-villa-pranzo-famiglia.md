@@ -7,6 +7,9 @@ ref: pasqua-pasquetta-villa
 excerpt: "Pranzo di Pasqua o Pasquetta in villa: perché conviene, cosa chiedere, come gestire bambini e gruppi numerosi. Nel 2027 Pasqua cade il 28 marzo."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-pasqua-pasquetta-villa.webp"
+  teaser_alt: "Pasqua e Pasquetta in villa: pranzo di famiglia o con gli amici"
 seo_title: "Pasqua e Pasquetta in villa: pranzo e festa - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Pranzo di Pasqua o Pasquetta in villa: perché conviene, cosa chiedere, come gestire bambini e gruppi numerosi. Nel 2027 Pasqua cade il 28 marzo."

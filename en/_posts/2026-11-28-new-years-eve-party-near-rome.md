@@ -7,6 +7,9 @@ ref: new-years-eve-near-rome
 excerpt: "Planning a New Year’s Eve party near Rome: villa options, what to ask, menu ideas and how to book with friends or family."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-new-years-eve-near-rome.webp"
+  teaser_alt: "New Year’s Eve near Rome: how to plan a party in a villa"
 seo_title: "New Year’s Eve party near Rome in a villa - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Planning a New Year’s Eve party near Rome: villa options, what to ask, menu ideas and how to book with friends or family."

@@ -7,6 +7,9 @@ ref: periodo-migliore-sposarsi
 excerpt: "Quando sposarsi? Pro e contro di ogni stagione, mesi più richiesti, date più economiche e come scegliere in base a clima, invitati e budget."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-periodo-migliore-sposarsi.webp"
+  teaser_alt: "Qual è il periodo migliore per sposarsi? Mesi, date e costi"
 seo_title: "Periodo migliore per sposarsi: mesi e date - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Quando sposarsi? Pro e contro di ogni stagione, mesi più richiesti, date più economiche e come scegliere in base a clima, invitati e budget."

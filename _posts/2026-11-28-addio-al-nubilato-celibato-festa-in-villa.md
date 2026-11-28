@@ -7,6 +7,9 @@ ref: addio-nubilato-celibato
 excerpt: "Stai cercando dove festeggiare l'addio al nubilato o al celibato a Monterotondo, vicino a Roma? Una villa con sala per 250 persone, terrazze, giardino e cucina interna."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-addio-nubilato-celibato.webp"
+  teaser_alt: "Dove festeggiare l'addio al nubilato e al celibato a Monterotondo"
 seo_title: "Addio al nubilato a Monterotondo: festa in villa vicino a Roma"
 seo_title_exact: true
 seo_description: "Stai cercando una casa vicino a Roma, a Monterotondo, per l'addio al nubilato o al celibato? Scegli Villa Tre Colli: location ideale con terrazze, giardino e cucina interna."

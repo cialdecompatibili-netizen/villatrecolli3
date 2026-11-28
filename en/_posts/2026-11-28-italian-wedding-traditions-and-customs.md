@@ -7,6 +7,9 @@ ref: italian-wedding-traditions
 excerpt: "Italian wedding traditions: confetti, favors, the long meal, toasts and the cake. What to expect and how to include customs in your own day."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-italian-wedding-traditions.webp"
+  teaser_alt: "Italian wedding traditions and customs: what to expect"
 seo_title: "Italian wedding traditions and customs - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Italian wedding traditions: confetti, favors, the long meal, toasts and the cake. What to expect and how to include customs in your own day."

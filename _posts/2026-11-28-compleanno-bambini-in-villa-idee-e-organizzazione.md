@@ -7,6 +7,9 @@ ref: compleanno-bambini-villa
 excerpt: "Festa di compleanno per bambini in villa: giochi, animazione, torta e consigli per organizzarla senza stress."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-compleanno-bambini-villa.webp"
+  teaser_alt: "Compleanno bambini in villa: idee, giochi e organizzazione"
 seo_title: "Compleanno bambini in villa: idee e giochi - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Festa di compleanno per bambini in villa: giochi, animazione, torta e consigli per organizzarla senza stress."

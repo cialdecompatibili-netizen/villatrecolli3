@@ -7,6 +7,9 @@ ref: bridal-baby-shower-italy
 excerpt: "Hosting a bridal shower or baby shower in Italy: venue ideas, food, activities and how a villa near Rome makes it easy."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-bridal-baby-shower-italy.webp"
+  teaser_alt: "Bridal shower or baby shower in Italy: ideas for a villa near Rome"
 seo_title: "Bridal shower and baby shower in Italy - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Hosting a bridal shower or baby shower in Italy: venue ideas, food, activities and how a villa near Rome makes it easy."

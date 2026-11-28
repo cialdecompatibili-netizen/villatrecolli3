@@ -7,6 +7,9 @@ ref: birthday-party-near-rome
 excerpt: "Planning a birthday party near Rome: why a villa works for international groups, menu ideas, music and what to ask before booking."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-en-birthday-party-near-rome.webp"
+  teaser_alt: "Birthday party near Rome: a villa for friends and family from abroad"
 seo_title: "Birthday party near Rome in a villa - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Planning a birthday party near Rome: why a villa works for international groups, menu ideas, music and what to ask before booking."

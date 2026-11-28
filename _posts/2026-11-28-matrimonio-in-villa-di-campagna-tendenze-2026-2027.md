@@ -7,6 +7,9 @@ ref: matrimonio-villa-tendenze
 excerpt: "Ville di campagna e dimore storiche sono le location più scelte dagli sposi. Tendenze 2026-2027, perché piacciono e come sceglierne una."
 categories:
   - Guide
+header:
+  teaser: "/assets/images/blog/blog-matrimonio-villa-tendenze.webp"
+  teaser_alt: "Matrimonio in villa di campagna: le tendenze 2026-2027"
 seo_title: "Matrimonio in villa di campagna: tendenze 2026-2027 - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Ville di campagna e dimore storiche sono le location più scelte dagli sposi. Tendenze 2026-2027, perché piacciono e come sceglierne una."
