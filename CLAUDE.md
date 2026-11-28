@@ -87,6 +87,7 @@ Lezioni dalla migrazione "pelletteria" -> "pelletteria2" (24/10/2026)
 - Indirizzi: articolo = /blog/<categoria>/<titolo>/ (EN: /en/blog/...), categoria = /blog/<categoria>/, categoria `blog` = /blog/<titolo>/.
 - Dopo ogni nuovo articolo o nuova categoria lancia `python automation/permalink_articoli.py --apply`: scrive il permalink nel front matter, crea i redirect dai vecchi indirizzi e le pagine categoria mancanti (_pages/cat-*.md, en/category-*.md). Idempotente.
 - Nomi EN delle categorie: _data/i18n/en/categorie.json (stesso ordine di _data/categorie.json).
+- Blog IT e EN con contenuti PROPRI (non traduzioni): gli articoli in italiano (`_posts/`) rispondono a domande che gli utenti fanno in italiano; quelli in inglese (`en/_posts/`) rispondono a domande che gli utenti fanno in inglese. Non devono essere per forza gli stessi articoli: ogni lingua ha i suoi temi, titoli e `ref` (il `ref` comune serve solo se due articoli sono davvero la stessa pagina).
 - Liste: _includes/lista-categoria.html (blog e categorie), link categoria: _includes/page__taxonomy.html, barra laterale: post-sidebar.html.
 - Gli articoli `2026-10-26-*-prova` / `*-test` sono di prova: cancellali (e i loro redirect/ e le categorie Guide/Novità se non servono).
 
