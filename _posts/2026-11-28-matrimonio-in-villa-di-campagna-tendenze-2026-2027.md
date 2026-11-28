@@ -2,11 +2,11 @@
 layout: single
 title: "Matrimonio in villa di campagna: le tendenze 2026-2027"
 date: 2026-11-28
-permalink: /blog/guide/matrimonio-in-villa-di-campagna-tendenze-2026-2027/
+permalink: /blog/matrimoni/matrimonio-in-villa-di-campagna-tendenze-2026-2027/
 ref: matrimonio-villa-tendenze
 excerpt: "Ville di campagna e dimore storiche sono le location più scelte dagli sposi. Tendenze 2026-2027, perché piacciono e come sceglierne una."
 categories:
-  - Guide
+  - Matrimoni
 header:
   teaser: "/assets/images/blog/blog-matrimonio-villa-tendenze.webp"
   teaser_alt: "Matrimonio in villa di campagna: le tendenze 2026-2027"

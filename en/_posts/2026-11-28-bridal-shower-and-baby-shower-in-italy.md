@@ -2,11 +2,11 @@
 layout: single
 title: "Bridal shower or baby shower in Italy: ideas for a villa near Rome"
 date: 2026-11-28
-permalink: /en/blog/guide/bridal-shower-and-baby-shower-in-italy/
+permalink: /en/blog/parties/bridal-shower-and-baby-shower-in-italy/
 ref: bridal-baby-shower-italy
 excerpt: "Hosting a bridal shower or baby shower in Italy: venue ideas, food, activities and how a villa near Rome makes it easy."
 categories:
-  - Guide
+  - Parties
 header:
   teaser: "/assets/images/blog/blog-en-bridal-baby-shower-italy.webp"
   teaser_alt: "Bridal shower or baby shower in Italy: ideas for a villa near Rome"

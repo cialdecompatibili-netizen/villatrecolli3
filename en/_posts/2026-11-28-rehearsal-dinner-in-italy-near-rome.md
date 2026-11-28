@@ -2,11 +2,11 @@
 layout: single
 title: "Rehearsal dinner in Italy: ideas and how to plan it near Rome"
 date: 2026-11-28
-permalink: /en/blog/guide/rehearsal-dinner-in-italy-near-rome/
+permalink: /en/blog/weddings/rehearsal-dinner-in-italy-near-rome/
 ref: rehearsal-dinner-italy
 excerpt: "How to plan a rehearsal dinner in Italy: who to invite, venue ideas, menu and timing for the night before a wedding near Rome."
 categories:
-  - Guide
+  - Weddings
 header:
   teaser: "/assets/images/blog/blog-en-rehearsal-dinner-italy.webp"
   teaser_alt: "Rehearsal dinner in Italy: ideas and how to plan it near Rome"

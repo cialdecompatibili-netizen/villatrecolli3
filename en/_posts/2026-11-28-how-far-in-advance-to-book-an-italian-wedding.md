@@ -2,11 +2,11 @@
 layout: single
 title: "How far in advance should you book a wedding in Italy?"
 date: 2026-11-28
-permalink: /en/blog/guide/how-far-in-advance-to-book-an-italian-wedding/
+permalink: /en/blog/weddings/how-far-in-advance-to-book-an-italian-wedding/
 ref: book-italian-wedding-advance
 excerpt: "When should you book your wedding venue in Italy? Recommended timelines, busiest dates and what to do if your wedding is only months away."
 categories:
-  - Guide
+  - Weddings
 header:
   teaser: "/assets/images/blog/blog-en-book-italian-wedding-advance.webp"
   teaser_alt: "How far in advance should you book a wedding in Italy?"

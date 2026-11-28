@@ -2,11 +2,11 @@
 layout: single
 title: "Quanto tempo prima prenotare la location del matrimonio"
 date: 2026-11-28
-permalink: /blog/guide/quanto-tempo-prima-prenotare-location-matrimonio/
+permalink: /blog/matrimoni/quanto-tempo-prima-prenotare-location-matrimonio/
 ref: quando-prenotare-location
 excerpt: "Quanto tempo prima conviene prenotare la location per il matrimonio? Tempi consigliati, date più richieste e cosa fare se hai poco tempo."
 categories:
-  - Guide
+  - Matrimoni
 header:
   teaser: "/assets/images/blog/blog-quando-prenotare-location.webp"
   teaser_alt: "Quanto tempo prima prenotare la location del matrimonio"

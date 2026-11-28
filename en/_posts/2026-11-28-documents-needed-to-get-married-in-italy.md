@@ -2,11 +2,11 @@
 layout: single
 title: "Documents needed to get married in Italy: a simple checklist"
 date: 2026-11-28
-permalink: /en/blog/guide/documents-needed-to-get-married-in-italy/
+permalink: /en/blog/weddings/documents-needed-to-get-married-in-italy/
 ref: documents-marry-italy
 excerpt: "Marrying in Italy as a foreign couple: the kinds of documents usually needed, how to check requirements for your country and when to start."
 categories:
-  - Guide
+  - Weddings
 header:
   teaser: "/assets/images/blog/blog-en-documents-marry-italy.webp"
   teaser_alt: "Documents needed to get married in Italy: a simple checklist"

@@ -2,11 +2,11 @@
 layout: single
 title: "Festa di 18 anni e compleanni a tema: idee e consigli"
 date: 2026-11-27
-permalink: /blog/guide/festa-18-anni-compleanni-a-tema-idee-consigli/
+permalink: /blog/feste/festa-18-anni-compleanni-a-tema-idee-consigli/
 ref: festa-18-anni-compleanni-a-tema-idee-consigli
 excerpt: "Dal tema alla musica, dalla torta agli spazi all’aperto: come organizzare una festa di 18 anni o un compleanno che nessuno dimentica."
 categories:
-  - Guide
+  - Feste
 header:
   teaser: "/assets/images/blog/blog-festa-18-anni-compleanni.jpg"
   teaser_alt: "Festa di 18 anni e compleanni a tema: idee e consigli"

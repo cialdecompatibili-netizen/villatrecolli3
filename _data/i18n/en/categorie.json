@@ -1,0 +1,30 @@
+[
+  {
+    "nome": "Blog",
+    "descrizione": "News and insights"
+  },
+  {
+    "nome": "Guides",
+    "descrizione": "Practical guides, explained simply."
+  },
+  {
+    "nome": "News",
+    "descrizione": "Site news and updates."
+  },
+  {
+    "nome": "Weddings",
+    "descrizione": "How to choose a wedding villa near Rome: dates, documents and costs."
+  },
+  {
+    "nome": "Parties",
+    "descrizione": "Birthdays, graduations, bachelor and bachelorette parties and family celebrations."
+  },
+  {
+    "nome": "Corporate events",
+    "descrizione": "Company dinners, meetings and team building outside the city."
+  },
+  {
+    "nome": "Seasonal events",
+    "descrizione": "New Year's Eve, Christmas, Easter, Carnival, Valentine's Day and seasonal parties."
+  }
+]

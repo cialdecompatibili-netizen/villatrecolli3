@@ -2,11 +2,11 @@
 layout: single
 title: "Quanto costa un matrimonio: budget reale e consigli (Roma nord)"
 date: 2026-11-27
-permalink: /blog/guide/quanto-costa-un-matrimonio-budget-roma-nord/
+permalink: /blog/matrimoni/quanto-costa-un-matrimonio-budget-roma-nord/
 ref: quanto-costa-un-matrimonio-budget-roma-nord
 excerpt: "Quanto costa davvero sposarsi? Cifre aggiornate, come si divide il budget e sei consigli per tenere i costi sotto controllo."
 categories:
-  - Guide
+  - Matrimoni
 header:
   teaser: "/assets/images/blog/blog-quanto-costa-matrimonio.jpg"
   teaser_alt: "Quanto costa un matrimonio: budget reale e consigli (Roma nord)"

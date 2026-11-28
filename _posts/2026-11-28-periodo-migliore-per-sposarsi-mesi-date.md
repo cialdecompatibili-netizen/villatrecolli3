@@ -2,11 +2,11 @@
 layout: single
 title: "Qual è il periodo migliore per sposarsi? Mesi, date e costi"
 date: 2026-11-28
-permalink: /blog/guide/periodo-migliore-per-sposarsi-mesi-date/
+permalink: /blog/matrimoni/periodo-migliore-per-sposarsi-mesi-date/
 ref: periodo-migliore-sposarsi
 excerpt: "Quando sposarsi? Pro e contro di ogni stagione, mesi più richiesti, date più economiche e come scegliere in base a clima, invitati e budget."
 categories:
-  - Guide
+  - Matrimoni
 header:
   teaser: "/assets/images/blog/blog-periodo-migliore-sposarsi.webp"
   teaser_alt: "Qual è il periodo migliore per sposarsi? Mesi, date e costi"

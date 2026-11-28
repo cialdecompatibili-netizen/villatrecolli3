@@ -2,11 +2,11 @@
 layout: single
 title: "Getting married in Italy as a foreign couple: civil wedding near Rome"
 date: 2026-11-28
-permalink: /en/blog/guide/civil-wedding-italy-foreign-couples/
+permalink: /en/blog/weddings/civil-wedding-italy-foreign-couples/
 ref: civil-wedding-italy-foreign-couples
 excerpt: "A civil wedding in Italy is open to couples from abroad. What it involves, what to ask your venue and where to check the paperwork for your country."
 categories:
-  - Guide
+  - Weddings
 header:
   teaser: "/assets/images/blog/blog-en-civil-wedding-italy.webp"
   teaser_alt: "Civil wedding in Italy for foreign couples"

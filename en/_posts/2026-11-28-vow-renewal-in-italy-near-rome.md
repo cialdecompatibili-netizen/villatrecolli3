@@ -2,11 +2,11 @@
 layout: single
 title: "Vow renewal in Italy: how to plan a ceremony near Rome"
 date: 2026-11-28
-permalink: /en/blog/guide/vow-renewal-in-italy-near-rome/
+permalink: /en/blog/weddings/vow-renewal-in-italy-near-rome/
 ref: vow-renewal-italy
 excerpt: "Planning a vow renewal in Italy: what it is, how it differs from a legal wedding, guest ideas and how to plan one near Rome."
 categories:
-  - Guide
+  - Weddings
 header:
   teaser: "/assets/images/blog/blog-en-vow-renewal-italy.webp"
   teaser_alt: "Vow renewal in Italy: how to plan a ceremony near Rome"

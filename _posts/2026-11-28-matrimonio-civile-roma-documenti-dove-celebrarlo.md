@@ -2,11 +2,11 @@
 layout: single
 title: "Matrimonio civile a Roma: documenti, pubblicazioni e dove celebrarlo"
 date: 2026-11-28
-permalink: /blog/guide/matrimonio-civile-roma-documenti-dove-celebrarlo/
+permalink: /blog/matrimoni/matrimonio-civile-roma-documenti-dove-celebrarlo/
 ref: matrimonio-civile-roma
 excerpt: "Matrimonio civile a Roma e dintorni: pubblicazioni, documenti, tempi e come scegliere dove celebrare il rito, anche in una villa fuori città."
 categories:
-  - Guide
+  - Matrimoni
 header:
   teaser: "/assets/images/blog/blog-matrimonio-civile-roma.webp"
   teaser_alt: "Matrimonio civile a Roma: documenti, pubblicazioni e dove celebrarlo"

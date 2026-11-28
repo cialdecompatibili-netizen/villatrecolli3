@@ -2,11 +2,11 @@
 layout: single
 title: "New Year’s Eve near Rome: how to plan a party in a villa"
 date: 2026-11-28
-permalink: /en/blog/guide/new-years-eve-party-near-rome/
+permalink: /en/blog/seasonal-events/new-years-eve-party-near-rome/
 ref: new-years-eve-near-rome
 excerpt: "Planning a New Year’s Eve party near Rome: villa options, what to ask, menu ideas and how to book with friends or family."
 categories:
-  - Guide
+  - Seasonal events
 header:
   teaser: "/assets/images/blog/blog-en-new-years-eve-near-rome.webp"
   teaser_alt: "New Year’s Eve near Rome: how to plan a party in a villa"

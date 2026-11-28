@@ -2,11 +2,11 @@
 layout: single
 title: "Engagement party in Italy: how to plan one near Rome"
 date: 2026-11-28
-permalink: /en/blog/guide/engagement-party-in-italy-near-rome/
+permalink: /en/blog/weddings/engagement-party-in-italy-near-rome/
 ref: engagement-party-italy
 excerpt: "Planning an engagement party in Italy: guest list, venue ideas, food, and how a villa near Rome makes it simple."
 categories:
-  - Guide
+  - Weddings
 header:
   teaser: "/assets/images/blog/blog-en-engagement-party-italy.webp"
   teaser_alt: "Engagement party in Italy: how to plan one near Rome"

@@ -2,11 +2,11 @@
 layout: single
 title: "Meeting aziendali, convegni e team building fuori città: come scegliere la location"
 date: 2026-11-28
-permalink: /blog/guide/meeting-aziendali-convegni-team-building-fuori-citta/
+permalink: /blog/eventi-aziendali/meeting-aziendali-convegni-team-building-fuori-citta/
 ref: meeting-aziendali-team-building
 excerpt: "Come scegliere una location per meeting aziendali, convegni e team building: sala, pranzo, parcheggio e attività all’aperto."
 categories:
-  - Guide
+  - Eventi aziendali
 header:
   teaser: "/assets/images/blog/blog-meeting-aziendali-team-building.webp"
   teaser_alt: "Meeting aziendali, convegni e team building fuori città: come scegliere la location"

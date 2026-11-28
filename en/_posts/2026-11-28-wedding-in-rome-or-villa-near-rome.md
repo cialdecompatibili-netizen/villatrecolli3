@@ -2,11 +2,11 @@
 layout: single
 title: "Wedding in Rome or in a villa near Rome? How to choose"
 date: 2026-11-28
-permalink: /en/blog/guide/wedding-in-rome-or-villa-near-rome/
+permalink: /en/blog/weddings/wedding-in-rome-or-villa-near-rome/
 ref: rome-city-vs-villa-near-rome
 excerpt: "A wedding inside Rome or in the countryside at its gates? We compare space, parking, privacy, views and logistics to help you decide."
 categories:
-  - Guide
+  - Weddings
 header:
   teaser: "/assets/images/blog/blog-en-rome-vs-villa.webp"
   teaser_alt: "Wedding in Rome or in a villa near Rome"

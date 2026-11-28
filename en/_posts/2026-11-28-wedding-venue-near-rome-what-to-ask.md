@@ -2,11 +2,11 @@
 layout: single
 title: "Wedding venue near Rome: what to know before you book"
 date: 2026-11-28
-permalink: /en/blog/guide/wedding-venue-near-rome-what-to-ask/
+permalink: /en/blog/weddings/wedding-venue-near-rome-what-to-ask/
 ref: wedding-venue-near-rome-what-to-ask
 excerpt: "Dreaming of a wedding near Rome without the city traffic? Here is what to check about a countryside villa: views, parking, what is included and the best season."
 categories:
-  - Guide
+  - Weddings
 header:
   teaser: "/assets/images/blog/blog-en-wedding-venue-near-rome.webp"
   teaser_alt: "Wedding venue near Rome"

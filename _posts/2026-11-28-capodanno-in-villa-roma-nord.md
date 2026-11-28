@@ -2,11 +2,11 @@
 layout: single
 title: "Capodanno in villa a Roma nord: come organizzare cenone e festa"
 date: 2026-11-28
-permalink: /blog/guide/capodanno-in-villa-roma-nord/
+permalink: /blog/feste-di-stagione/capodanno-in-villa-roma-nord/
 ref: capodanno-in-villa
 excerpt: "Vuoi festeggiare il Capodanno in una villa a Roma nord? Cosa chiedere prima di prenotare, come organizzare cenone, musica e brindisi di mezzanotte."
 categories:
-  - Guide
+  - Feste di stagione
 header:
   teaser: "/assets/images/blog/blog-capodanno-in-villa.webp"
   teaser_alt: "Capodanno in villa a Roma nord: come organizzare cenone e festa"

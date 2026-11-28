@@ -2,11 +2,11 @@
 layout: single
 title: "Dove festeggiare l'addio al nubilato e al celibato a Monterotondo"
 date: 2026-11-28
-permalink: /blog/guide/dove-festeggiare-addio-al-nubilato-celibato-monterotondo/
+permalink: /blog/feste/addio-al-nubilato-celibato-festa-in-villa/
 ref: addio-nubilato-celibato
 excerpt: "Stai cercando dove festeggiare l'addio al nubilato o al celibato a Monterotondo, vicino a Roma? Una villa con sala per 250 persone, terrazze, giardino e cucina interna."
 categories:
-  - Guide
+  - Feste
 header:
   teaser: "/assets/images/blog/blog-addio-nubilato-celibato.webp"
   teaser_alt: "Dove festeggiare l'addio al nubilato e al celibato a Monterotondo"

@@ -2,11 +2,11 @@
 layout: single
 title: "Cena di Natale aziendale a Monterotondo e Roma nord: come organizzarla"
 date: 2026-11-28
-permalink: /blog/guide/cena-natale-aziendale-monterotondo/
+permalink: /blog/eventi-aziendali/cena-natale-aziendale-monterotondo/
 ref: cena-natale-aziendale-monterotondo
 excerpt: "Stai organizzando la cena o la festa di Natale per la tua azienda? Cosa controllare nella location: spazi, cucina, parcheggio, attrezzature e preventivo."
 categories:
-  - Guide
+  - Eventi aziendali
 header:
   teaser: "/assets/images/blog/blog-cena-natale-aziendale.webp"
   teaser_alt: "Cena di Natale aziendale a Monterotondo"

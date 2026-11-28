@@ -2,11 +2,11 @@
 layout: single
 title: "Destination wedding near Rome: how to plan it from abroad"
 date: 2026-11-28
-permalink: /en/blog/guide/destination-wedding-near-rome/
+permalink: /en/blog/weddings/destination-wedding-near-rome/
 ref: destination-wedding-near-rome
 excerpt: "Planning a destination wedding in Italy from another country? Practical steps for choosing a villa near Rome, organising the day and booking with confidence."
 categories:
-  - Guide
+  - Weddings
 header:
   teaser: "/assets/images/blog/blog-en-destination-wedding-rome.webp"
   teaser_alt: "Destination wedding near Rome"

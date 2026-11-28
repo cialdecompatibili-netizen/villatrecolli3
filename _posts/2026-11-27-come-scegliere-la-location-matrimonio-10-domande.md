@@ -2,11 +2,11 @@
 layout: single
 title: "Come scegliere la location per il matrimonio: 10 domande"
 date: 2026-11-27
-permalink: /blog/guide/come-scegliere-la-location-matrimonio-10-domande/
+permalink: /blog/matrimoni/come-scegliere-la-location-matrimonio-10-domande/
 ref: come-scegliere-la-location-matrimonio-10-domande
 excerpt: "Prima di prenotare un sopralluogo, ecco le 10 domande che ti evitano brutte sorprese: capienza, maltempo, servizi inclusi, orari e preventivo."
 categories:
-  - Guide
+  - Matrimoni
 header:
   teaser: "/assets/images/blog/blog-scegliere-location-matrimonio.jpg"
   teaser_alt: "Come scegliere la location per il matrimonio: 10 domande"

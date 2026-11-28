@@ -2,11 +2,11 @@
 layout: single
 title: "Matrimonio d’inverno: vantaggi e consigli per organizzarlo"
 date: 2026-11-28
-permalink: /blog/guide/matrimonio-invernale-consigli-vantaggi/
+permalink: /blog/matrimoni/matrimonio-invernale-consigli-vantaggi/
 ref: matrimonio-invernale
 excerpt: "Sposarsi d’inverno: più disponibilità di date, atmosfera speciale e costi più contenuti. I consigli per organizzare un matrimonio invernale."
 categories:
-  - Guide
+  - Matrimoni
 header:
   teaser: "/assets/images/blog/blog-matrimonio-invernale.webp"
   teaser_alt: "Matrimonio d’inverno: vantaggi e consigli per organizzarlo"

@@ -2,11 +2,11 @@
 layout: single
 title: "Corporate events and team retreats near Rome: choosing the venue"
 date: 2026-11-28
-permalink: /en/blog/guide/corporate-events-and-team-retreats-near-rome/
+permalink: /en/blog/corporate-events/corporate-events-and-team-retreats-near-rome/
 ref: corporate-events-near-rome
 excerpt: "How to choose a venue for a corporate event or team retreat near Rome: meeting space, catering, parking and activities."
 categories:
-  - Guide
+  - Corporate events
 header:
   teaser: "/assets/images/blog/blog-en-corporate-events-near-rome.webp"
   teaser_alt: "Corporate events and team retreats near Rome: choosing the venue"

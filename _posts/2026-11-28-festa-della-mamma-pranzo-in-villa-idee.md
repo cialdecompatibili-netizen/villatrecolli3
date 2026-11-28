@@ -2,11 +2,11 @@
 layout: single
 title: "Festa della mamma: pranzo in villa e idee per una giornata speciale"
 date: 2026-11-28
-permalink: /blog/guide/festa-della-mamma-pranzo-in-villa-idee/
+permalink: /blog/feste/festa-della-mamma-pranzo-in-villa-idee/
 ref: festa-della-mamma
 excerpt: "Festa della mamma in villa: pranzo di famiglia, bambini, menu e idee per una giornata speciale. Si festeggia la seconda domenica di maggio."
 categories:
-  - Guide
+  - Feste
 header:
   teaser: "/assets/images/blog/blog-festa-della-mamma.webp"
   teaser_alt: "Festa della mamma: pranzo in villa e idee per una giornata speciale"

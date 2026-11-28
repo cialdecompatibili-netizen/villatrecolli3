@@ -2,11 +2,11 @@
 layout: single
 title: "Renting a villa near Rome for a private event: a guide for visitors from abroad"
 date: 2026-11-28
-permalink: /en/blog/guide/villa-rental-near-rome-for-events/
+permalink: /en/blog/guides/villa-rental-near-rome-for-events/
 ref: villa-rental-near-rome-events-abroad
 excerpt: "Looking to rent a villa in or near Rome for a party, birthday or family celebration? What to check, what to ask and how to book from abroad."
 categories:
-  - Guide
+  - Guides
 header:
   teaser: "/assets/images/blog/blog-en-villa-rental-near-rome.webp"
   teaser_alt: "Villa rental near Rome for events"

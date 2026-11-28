@@ -2,11 +2,11 @@
 layout: single
 title: "Welcome party for wedding guests in Italy: ideas and planning tips"
 date: 2026-11-28
-permalink: /en/blog/guide/welcome-party-for-wedding-guests-in-italy/
+permalink: /en/blog/weddings/welcome-party-for-wedding-guests-in-italy/
 ref: welcome-party-italy
 excerpt: "How to plan a welcome party for wedding guests in Italy: timing, venue, food and ideas to help travelers relax before the big day."
 categories:
-  - Guide
+  - Weddings
 header:
   teaser: "/assets/images/blog/blog-en-welcome-party-italy.webp"
   teaser_alt: "Welcome party for wedding guests in Italy: ideas and planning tips"

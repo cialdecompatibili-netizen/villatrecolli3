@@ -2,11 +2,11 @@
 layout: single
 title: "Animazione per bambini a matrimoni e feste: idee per farli divertire"
 date: 2026-11-28
-permalink: /blog/guide/animazione-bambini-matrimoni-feste-idee/
+permalink: /blog/feste/animazione-bambini-matrimoni-feste-idee/
 ref: animazione-bambini-eventi
 excerpt: "Come intrattenere i bambini a matrimoni, battesimi e feste: idee di giochi, spazi dedicati e quando conviene un’animatrice."
 categories:
-  - Guide
+  - Feste
 header:
   teaser: "/assets/images/blog/blog-animazione-bambini-eventi.webp"
   teaser_alt: "Animazione per bambini a matrimoni e feste: idee per farli divertire"

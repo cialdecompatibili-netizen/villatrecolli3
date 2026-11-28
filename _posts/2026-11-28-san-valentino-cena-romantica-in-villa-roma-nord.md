@@ -2,11 +2,11 @@
 layout: single
 title: "San Valentino a Roma nord: cena romantica o festa in villa"
 date: 2026-11-28
-permalink: /blog/guide/san-valentino-cena-romantica-in-villa-roma-nord/
+permalink: /blog/feste-di-stagione/san-valentino-cena-romantica-in-villa-roma-nord/
 ref: san-valentino-cena
 excerpt: "Idee per San Valentino a Roma nord: cena romantica in villa, serata tra amici o festa di coppia. Cosa chiedere e come prenotare."
 categories:
-  - Guide
+  - Feste di stagione
 header:
   teaser: "/assets/images/blog/blog-san-valentino-cena.webp"
   teaser_alt: "San Valentino a Roma nord: cena romantica o festa in villa"

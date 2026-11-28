@@ -46,3 +46,6 @@ IT: festa-di-carnevale-bambini-in-villa, pasqua-e-pasquetta-in-villa, san-valent
 EN: vow-renewal, rehearsal-dinner, welcome-party, engagement-party, birthday-party-near-rome, corporate-events-retreats, christmas-party-lunch, new-years-eve, bridal-baby-shower, family-reunion.
 ANCORA SCOPERTI: Halloween, Ferragosto/estate, festa dei 40 anni, battesimo e comunione EN, 18 anni EN, festa di pensionamento, cena di classe/reunion, Black Friday non pertinente.
 Seconda passata: ordine = stagionali in scadenza prima (Capodanno, Natale, Carnevale 09/02/2027, San Valentino, Pasqua 28/03/2027, Festa della mamma 09/05/2027), poi evergreen.
+
+## CATEGORIE (28/11/2026)
+IT: Matrimoni, Feste, Eventi aziendali, Feste di stagione, Guide (generiche). EN: Weddings, Parties, Corporate events, Seasonal events, Guides. Articoli ricategorizzati, redirect dai vecchi indirizzi. Nuovi IT locali (Monterotondo/Roma nord): villa matrimonio, location matrimonio Roma nord, compleanno, sala per feste, eventi aziendali, 40 anni, pensionamento, feste d'estate. Mancano: foto copertina dei nuovi, equivalenti EN, Halloween, cena di classe.

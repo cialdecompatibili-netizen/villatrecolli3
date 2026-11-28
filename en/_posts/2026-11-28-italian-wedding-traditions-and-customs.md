@@ -2,11 +2,11 @@
 layout: single
 title: "Italian wedding traditions and customs: what to expect"
 date: 2026-11-28
-permalink: /en/blog/guide/italian-wedding-traditions-and-customs/
+permalink: /en/blog/weddings/italian-wedding-traditions-and-customs/
 ref: italian-wedding-traditions
 excerpt: "Italian wedding traditions: confetti, favors, the long meal, toasts and the cake. What to expect and how to include customs in your own day."
 categories:
-  - Guide
+  - Weddings
 header:
   teaser: "/assets/images/blog/blog-en-italian-wedding-traditions.webp"
   teaser_alt: "Italian wedding traditions and customs: what to expect"

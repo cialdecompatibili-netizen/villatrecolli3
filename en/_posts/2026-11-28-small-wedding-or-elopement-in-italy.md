@@ -2,11 +2,11 @@
 layout: single
 title: "Small wedding or elopement in Italy: how to plan an intimate celebration"
 date: 2026-11-28
-permalink: /en/blog/guide/small-wedding-or-elopement-in-italy/
+permalink: /en/blog/weddings/small-wedding-or-elopement-in-italy/
 ref: small-wedding-elopement-italy
 excerpt: "Planning an intimate wedding or elopement in Italy: how many guests, what to book and why a villa near Rome is a simple solution."
 categories:
-  - Guide
+  - Weddings
 header:
   teaser: "/assets/images/blog/blog-en-small-wedding-elopement-italy.webp"
   teaser_alt: "Small wedding or elopement in Italy: how to plan an intimate celebration"

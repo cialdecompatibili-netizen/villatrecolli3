@@ -2,11 +2,11 @@
 layout: single
 title: "Best time of year for a wedding in Italy: month by month"
 date: 2026-11-28
-permalink: /en/blog/guide/best-time-of-year-for-a-wedding-in-italy/
+permalink: /en/blog/weddings/best-time-of-year-for-a-wedding-in-italy/
 ref: best-time-wedding-italy
 excerpt: "When is the best time to marry in Italy? Pros and cons of each season, weather, crowds and prices, with tips for weddings near Rome."
 categories:
-  - Guide
+  - Weddings
 header:
   teaser: "/assets/images/blog/blog-en-best-time-wedding-italy.webp"
   teaser_alt: "Best time of year for a wedding in Italy: month by month"

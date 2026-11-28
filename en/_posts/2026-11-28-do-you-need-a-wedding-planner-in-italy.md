@@ -2,11 +2,11 @@
 layout: single
 title: "Do you need a wedding planner in Italy? What they do and when it helps"
 date: 2026-11-28
-permalink: /en/blog/guide/do-you-need-a-wedding-planner-in-italy/
+permalink: /en/blog/weddings/do-you-need-a-wedding-planner-in-italy/
 ref: wedding-planner-italy
 excerpt: "Is a wedding planner worth it for a wedding in Italy? What planners do, what venues already handle and how to decide."
 categories:
-  - Guide
+  - Weddings
 header:
   teaser: "/assets/images/blog/blog-en-wedding-planner-italy.webp"
   teaser_alt: "Do you need a wedding planner in Italy? What they do and when it helps"

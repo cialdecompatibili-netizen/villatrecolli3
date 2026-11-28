@@ -2,11 +2,11 @@
 layout: single
 title: "Compleanno bambini in villa: idee, giochi e organizzazione"
 date: 2026-11-28
-permalink: /blog/guide/compleanno-bambini-in-villa-idee-e-organizzazione/
+permalink: /blog/feste/compleanno-bambini-in-villa-idee-e-organizzazione/
 ref: compleanno-bambini-villa
 excerpt: "Festa di compleanno per bambini in villa: giochi, animazione, torta e consigli per organizzarla senza stress."
 categories:
-  - Guide
+  - Feste
 header:
   teaser: "/assets/images/blog/blog-compleanno-bambini-villa.webp"
   teaser_alt: "Compleanno bambini in villa: idee, giochi e organizzazione"

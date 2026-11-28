@@ -2,11 +2,11 @@
 layout: single
 title: "Baby shower, gender reveal e festa per la nascita: idee per organizzarli"
 date: 2026-11-28
-permalink: /blog/guide/baby-shower-gender-reveal-festa-nascita-in-villa/
+permalink: /blog/feste/baby-shower-gender-reveal-festa-nascita-in-villa/
 ref: baby-shower-gender-reveal
 excerpt: "Baby shower, gender reveal o festa di benvenuto al bebè: idee, giochi, menu e come scegliere la villa giusta."
 categories:
-  - Guide
+  - Feste
 header:
   teaser: "/assets/images/blog/blog-baby-shower-gender-reveal.webp"
   teaser_alt: "Baby shower, gender reveal e festa per la nascita: idee per organizzarli"

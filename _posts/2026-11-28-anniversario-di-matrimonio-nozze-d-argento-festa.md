@@ -2,11 +2,11 @@
 layout: single
 title: "Anniversario di matrimonio: come festeggiare le nozze d’argento e d’oro"
 date: 2026-11-28
-permalink: /blog/guide/anniversario-di-matrimonio-nozze-d-argento-festa/
+permalink: /blog/feste/anniversario-di-matrimonio-nozze-d-argento-festa/
 ref: anniversario-matrimonio
 excerpt: "Come festeggiare un anniversario di matrimonio: nozze d’argento, d’oro o rinnovo delle promesse. Idee per location, menu e serata."
 categories:
-  - Guide
+  - Feste
 header:
   teaser: "/assets/images/blog/blog-anniversario-matrimonio.webp"
   teaser_alt: "Anniversario di matrimonio: come festeggiare le nozze d’argento e d’oro"

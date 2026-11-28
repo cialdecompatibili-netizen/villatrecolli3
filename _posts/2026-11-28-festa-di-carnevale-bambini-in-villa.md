@@ -2,11 +2,11 @@
 layout: single
 title: "Festa di Carnevale per bambini in villa: idee, giochi e organizzazione"
 date: 2026-11-28
-permalink: /blog/guide/festa-di-carnevale-bambini-in-villa/
+permalink: /blog/feste-di-stagione/festa-di-carnevale-bambini-in-villa/
 ref: carnevale-bambini-villa
 excerpt: "Come organizzare una festa di Carnevale per bambini in villa: giochi, costumi, merenda, animazione e cosa chiedere prima di prenotare."
 categories:
-  - Guide
+  - Feste di stagione
 header:
   teaser: "/assets/images/blog/blog-carnevale-bambini-villa.webp"
   teaser_alt: "Festa di Carnevale per bambini in villa: idee, giochi e organizzazione"

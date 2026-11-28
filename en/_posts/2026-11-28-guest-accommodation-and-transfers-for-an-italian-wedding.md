@@ -2,11 +2,11 @@
 layout: single
 title: "Guest accommodation and transfers for a wedding near Rome"
 date: 2026-11-28
-permalink: /en/blog/guide/guest-accommodation-and-transfers-for-an-italian-wedding/
+permalink: /en/blog/weddings/guest-accommodation-and-transfers-for-an-italian-wedding/
 ref: guest-logistics-italy-wedding
 excerpt: "Hosting guests from abroad for a wedding near Rome: where they can stay, how to arrange transfers and what to put on the wedding website."
 categories:
-  - Guide
+  - Weddings
 header:
   teaser: "/assets/images/blog/blog-en-guest-logistics-italy-wedding.webp"
   teaser_alt: "Guest accommodation and transfers for a wedding near Rome"

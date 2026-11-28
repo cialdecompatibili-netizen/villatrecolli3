@@ -2,11 +2,11 @@
 layout: single
 title: "How much does a wedding in Italy cost? A realistic budget guide"
 date: 2026-11-28
-permalink: /en/blog/guide/how-much-does-a-wedding-in-italy-cost/
+permalink: /en/blog/weddings/how-much-does-a-wedding-in-italy-cost/
 ref: cost-wedding-italy
 excerpt: "What does a wedding in Italy really cost? Average budget, what drives the price and how to keep costs under control near Rome."
 categories:
-  - Guide
+  - Weddings
 header:
   teaser: "/assets/images/blog/blog-en-cost-wedding-italy.webp"
   teaser_alt: "How much does a wedding in Italy cost? A realistic budget guide"

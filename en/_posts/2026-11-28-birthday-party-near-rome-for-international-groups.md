@@ -2,11 +2,11 @@
 layout: single
 title: "Birthday party near Rome: a villa for friends and family from abroad"
 date: 2026-11-28
-permalink: /en/blog/guide/birthday-party-near-rome-for-international-groups/
+permalink: /en/blog/parties/birthday-party-near-rome-for-international-groups/
 ref: birthday-party-near-rome
 excerpt: "Planning a birthday party near Rome: why a villa works for international groups, menu ideas, music and what to ask before booking."
 categories:
-  - Guide
+  - Parties
 header:
   teaser: "/assets/images/blog/blog-en-birthday-party-near-rome.webp"
   teaser_alt: "Birthday party near Rome: a villa for friends and family from abroad"

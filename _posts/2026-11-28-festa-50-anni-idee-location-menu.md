@@ -2,11 +2,11 @@
 layout: single
 title: "Festa dei 50 anni: idee per location, menu e intrattenimento"
 date: 2026-11-28
-permalink: /blog/guide/festa-50-anni-idee-location-menu/
+permalink: /blog/feste/festa-50-anni-idee-location-menu/
 ref: festa-50-anni
 excerpt: "Organizzare la festa dei 50 anni: come scegliere la location, il menu e l’intrattenimento per una serata che gli ospiti ricorderanno."
 categories:
-  - Guide
+  - Feste
 header:
   teaser: "/assets/images/blog/blog-festa-50-anni.webp"
   teaser_alt: "Festa dei 50 anni: idee per location, menu e intrattenimento"

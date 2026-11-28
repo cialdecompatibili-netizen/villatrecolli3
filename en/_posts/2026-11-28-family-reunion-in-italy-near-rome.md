@@ -2,11 +2,11 @@
 layout: single
 title: "Family reunion in Italy: hosting a big gathering near Rome"
 date: 2026-11-28
-permalink: /en/blog/guide/family-reunion-in-italy-near-rome/
+permalink: /en/blog/parties/family-reunion-in-italy-near-rome/
 ref: family-reunion-italy
 excerpt: "Planning a family reunion in Italy: venue, menu, activities and logistics for a big group, with tips for a villa near Rome."
 categories:
-  - Guide
+  - Parties
 header:
   teaser: "/assets/images/blog/blog-en-family-reunion-italy.webp"
   teaser_alt: "Family reunion in Italy: hosting a big gathering near Rome"

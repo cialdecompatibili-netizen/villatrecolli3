@@ -10,5 +10,21 @@
   {
     "nome": "Novità",
     "descrizione": "Aggiornamenti e notizie dal sito."
+  },
+  {
+    "nome": "Matrimoni",
+    "descrizione": "Guide per scegliere villa, date, documenti e costi del matrimonio."
+  },
+  {
+    "nome": "Feste",
+    "descrizione": "Compleanni, lauree, addii al nubilato e feste di famiglia in villa."
+  },
+  {
+    "nome": "Eventi aziendali",
+    "descrizione": "Cene aziendali, meeting e team building fuori citta'."
+  },
+  {
+    "nome": "Feste di stagione",
+    "descrizione": "Capodanno, Natale, Pasqua, Carnevale, San Valentino e feste dell'anno."
   }
 ]

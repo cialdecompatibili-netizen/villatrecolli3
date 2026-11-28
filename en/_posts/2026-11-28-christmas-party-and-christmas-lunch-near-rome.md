@@ -2,11 +2,11 @@
 layout: single
 title: "Christmas party or Christmas lunch near Rome: how to book"
 date: 2026-11-28
-permalink: /en/blog/guide/christmas-party-and-christmas-lunch-near-rome/
+permalink: /en/blog/seasonal-events/christmas-party-and-christmas-lunch-near-rome/
 ref: christmas-party-near-rome
 excerpt: "Booking a Christmas party or Christmas lunch near Rome: what to ask, how to plan for groups, and why to book early."
 categories:
-  - Guide
+  - Seasonal events
 header:
   teaser: "/assets/images/blog/blog-en-christmas-party-near-rome.webp"
   teaser_alt: "Christmas party or Christmas lunch near Rome: how to book"

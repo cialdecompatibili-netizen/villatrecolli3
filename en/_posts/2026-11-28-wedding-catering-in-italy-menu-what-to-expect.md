@@ -2,11 +2,11 @@
 layout: single
 title: "Wedding catering in Italy: menus, courses and what to expect"
 date: 2026-11-28
-permalink: /en/blog/guide/wedding-catering-in-italy-menu-what-to-expect/
+permalink: /en/blog/weddings/wedding-catering-in-italy-menu-what-to-expect/
 ref: wedding-catering-italy
 excerpt: "What is served at an Italian wedding? Typical courses, how long the meal lasts, how to handle dietary needs and what to ask your caterer."
 categories:
-  - Guide
+  - Weddings
 header:
   teaser: "/assets/images/blog/blog-en-wedding-catering-italy.webp"
   teaser_alt: "Wedding catering in Italy: menus, courses and what to expect"

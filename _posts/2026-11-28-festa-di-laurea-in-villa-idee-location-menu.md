@@ -2,11 +2,11 @@
 layout: single
 title: "Festa di laurea in villa: idee, menu e organizzazione"
 date: 2026-11-28
-permalink: /blog/guide/festa-di-laurea-in-villa-idee-location-menu/
+permalink: /blog/feste/festa-di-laurea-in-villa-idee-location-menu/
 ref: festa-di-laurea
 excerpt: "Come organizzare una festa di laurea in villa: invitati, menu, brindisi, musica e consigli per una giornata da ricordare."
 categories:
-  - Guide
+  - Feste
 header:
   teaser: "/assets/images/blog/blog-festa-di-laurea.webp"
   teaser_alt: "Festa di laurea in villa: idee, menu e organizzazione"

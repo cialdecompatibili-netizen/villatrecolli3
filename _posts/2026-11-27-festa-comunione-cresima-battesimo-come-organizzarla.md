@@ -2,11 +2,11 @@
 layout: single
 title: "Festa di comunione, cresima o battesimo: come organizzarla"
 date: 2026-11-27
-permalink: /blog/guide/festa-comunione-cresima-battesimo-come-organizzarla/
+permalink: /blog/feste/festa-comunione-cresima-battesimo-come-organizzarla/
 ref: festa-comunione-cresima-battesimo-come-organizzarla
 excerpt: "Quando prenotare, come gestire invitati, menu per grandi e piccoli, animazione e budget: la guida per una festa serena."
 categories:
-  - Guide
+  - Feste
 header:
   teaser: "/assets/images/blog/blog-festa-comunione-cresima-battesimo.jpg"
   teaser_alt: "Festa di comunione, cresima o battesimo: come organizzarla"
