@@ -10,6 +10,9 @@ categories:
 header:
   teaser: "/assets/images/blog/blog-scegliere-location-matrimonio.jpg"
   teaser_alt: "Come scegliere la location per il matrimonio: 10 domande"
+seo_title: "Come scegliere la location matrimonio"
+redirect_from:
+  - /classifiche/come-scegliere-la-location-matrimonio-10-domande/
 ---
 
 <p>La location è la scelta che condiziona tutte le altre: budget, numero di invitati, stile, perfino la data. Prima di dire sì a un sopralluogo (e soprattutto a una caparra) ecco le <strong>dieci domande</strong> che conviene fare a qualunque struttura.</p>

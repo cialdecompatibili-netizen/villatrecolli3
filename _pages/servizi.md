@@ -4,7 +4,8 @@ title: "Servizi"
 permalink: /servizi/
 ref: servizi
 author_profile: true
-seo_description: "Servizi inclusi, catering e banqueting, animazione e musica a Villa Tre Colli, Monterotondo (Roma)."
+seo_description: "Servizi inclusi, catering e banqueting, animazione e musica a Villa Tre Colli, Monterotondo (Roma). Tutto per il tuo evento in un'unica location."
+seo_title: "Servizi per eventi a Villa Tre Colli"
 ---
 
 Per ogni evento Villa Tre Colli garantisce una serie di servizi inclusi nel pacchetto, che si concorda direttamente con il responsabile.

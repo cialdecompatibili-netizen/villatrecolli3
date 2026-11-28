@@ -10,6 +10,9 @@ categories:
 header:
   teaser: "/assets/images/blog/blog-festa-comunione-cresima-battesimo.jpg"
   teaser_alt: "Festa di comunione, cresima o battesimo: come organizzarla"
+seo_title: "Festa di comunione, cresima, battesimo"
+redirect_from:
+  - /classifiche/festa-comunione-cresima-battesimo-come-organizzarla/
 ---
 
 <p>Comunione, cresima e battesimo sono giornate in cui conta tanto la cerimonia quanto la festa che segue. Con un po’ di organizzazione il pranzo diventa un bel ricordo per tutta la famiglia, bambini compresi. Ecco da dove partire.</p>

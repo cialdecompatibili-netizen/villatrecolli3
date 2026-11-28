@@ -4,7 +4,8 @@ title: "Servizi Inclusi"
 permalink: /servizi-inclusi/
 ref: servizi-inclusi
 author_profile: true
-seo_description: "Scopri i servizi inclusi offerti da Villa Tre Colli. La location per i tuoi eventi a Monterotondo, Roma"
+seo_description: "I servizi inclusi di Villa Tre Colli: Wi-Fi gratuito, climatizzazione, parcheggio e piano B coperto per il tuo evento a Monterotondo, Roma."
+seo_title: "Servizi inclusi per il tuo evento"
 ---
 
 {% include pagina-foto.html top="villa-tre-colli-roma.jpg" %}

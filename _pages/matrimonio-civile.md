@@ -4,7 +4,8 @@ title: "Matrimonio Civile"
 permalink: /matrimonio-civile/
 ref: matrimonio-civile
 author_profile: true
-seo_description: "Un Matrimonio Civile a Villa Tre Colli. La location ideale per il Vostro Rito Civile Ufficiale a due passi da Roma, a Monterotondo"
+seo_description: "Matrimonio civile a Villa Tre Colli: la location ideale per il rito civile ufficiale a due passi da Roma, a Monterotondo. Scopri come organizzarlo."
+seo_title: "Matrimonio civile a Villa Tre Colli"
 ---
 
 {% include pagina-foto.html top="486220226-2666297070223550-7286773552908.jpg" %}
