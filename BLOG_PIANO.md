@@ -40,3 +40,9 @@ Poi: Carnevale 2027, Pasqua 2027, festa di laurea, cena aziendale (gia' fatta).
 - Controllare cosa offre davvero la villa (Capodanno, Natale, capienze, animazione) e non promettere altro.
 - Foto di copertina (header.teaser): ora mancano, vanno generate.
 - Dopo ogni modifica: python automation/permalink_articoli.py --apply
+
+## TRANCHE 2 (prima passata, feste ed eventi) - 28/11/2026
+IT: festa-di-carnevale-bambini-in-villa, pasqua-e-pasquetta-in-villa, san-valentino-cena-romantica, festa-della-mamma, festa-di-laurea, anniversario-nozze-d-argento, compleanno-bambini, baby-shower-gender-reveal, meeting-aziendali-team-building, addio-al-nubilato-celibato.
+EN: vow-renewal, rehearsal-dinner, welcome-party, engagement-party, birthday-party-near-rome, corporate-events-retreats, christmas-party-lunch, new-years-eve, bridal-baby-shower, family-reunion.
+ANCORA SCOPERTI: Halloween, Ferragosto/estate, festa dei 40 anni, battesimo e comunione EN, 18 anni EN, festa di pensionamento, cena di classe/reunion, Black Friday non pertinente.
+Seconda passata: ordine = stagionali in scadenza prima (Capodanno, Natale, Carnevale 09/02/2027, San Valentino, Pasqua 28/03/2027, Festa della mamma 09/05/2027), poi evergreen.
