@@ -68,7 +68,12 @@ PER CAMBIARE COSA COMPARE usa il front matter della pagina (header, share, relat
             <figure class="post-cover"><img src="{{ cover_src }}" alt="{{ page.header.teaser_alt | default: page.title | escape }}" decoding="async" fetchpriority="high"></figure>
           {% endunless %}
         {% endif %}
-        {{ content }}
+        {%- comment -%} BOX PREVENTIVO NEL BLOG: compare da solo negli articoli a circa 1/3 del testo. Testi in _data/cta_blog.yml (unico posto da modificare). Spegnere in un articolo: cta_blog: false nel front matter. Logica: _includes/cta-blog-inserisci.html {%- endcomment -%}
+        {% if page.collection == "posts" and site.data.cta_blog.enabled and page.cta_blog != false %}
+          {% include cta-blog-inserisci.html html=content %}
+        {% else %}
+          {{ content }}
+        {% endif %}
         {%- comment -%} Pagine servizio: FAQ + dati strutturati, poi blocco CTA finale (WhatsApp, telefono, modulo) {%- endcomment -%}
         {% if page.collection == "servizi" or page.collection == "progetti" %}
           {% assign ft = site.data.foto_temi[page.slug] | default: "team" %}

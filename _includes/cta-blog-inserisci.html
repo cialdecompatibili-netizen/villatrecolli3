@@ -1,0 +1,38 @@
+{%- comment -%}
+============================================================
+INSERIMENTO AUTOMATICO DEL BOX PREVENTIVO NEL TESTO
+------------------------------------------------------------
+Riceve il testo dell'articolo gia' trasformato in HTML (html=content),
+lo spezza dopo ogni </p>, e rimette il box dopo il paragrafo che sta
+a circa 1/3 (il divisore e' in _data/cta_blog.yml).
+
+Richiamato da: _layouts/single.html (solo per gli articoli del blog).
+Per cambiare TESTI o numeri:  _data/cta_blog.yml
+Per cambiare la GRAFICA:     _includes/cta-blog.html + assets/css/gaming.css
+
+PUNTI CRITICI
+ 1. Si taglia sui </p>: funziona con paragrafi normali. Se un articolo
+    ha il paragrafo di taglio dentro una lista o una citazione, il box
+    potrebbe finire li' dentro: in quel caso metti cta_blog: false
+    nell'articolo oppure sposta un paragrafo.
+ 2. forloop.index parte da 1, quindi "== at" = dopo il paragrafo numero "at".
+ 3. Se l'articolo ha meno paragrafi di min_paragrafi non si inserisce nulla.
+============================================================
+{%- endcomment -%}
+{%- assign cb_cfg = site.data.cta_blog -%}
+{%- assign cb_parts = include.html | split: "</p>" -%}
+{%- comment -%} L'ultimo pezzo dopo l'ultimo </p> non e' un paragrafo: per questo size - 1 {%- endcomment -%}
+{%- assign cb_par = cb_parts.size | minus: 1 -%}
+{%- assign cb_div = cb_cfg.divisore | default: 3 -%}
+{%- assign cb_min = cb_cfg.min_paragrafi | default: 6 -%}
+{%- assign cb_at = cb_par | divided_by: cb_div -%}
+{%- if cb_at < 1 -%}{%- assign cb_at = 1 -%}{%- endif -%}
+{%- if cb_par >= cb_min -%}
+  {%- for cb_p in cb_parts -%}
+    {{- cb_p -}}
+    {%- unless forloop.last -%}</p>{%- endunless -%}
+    {%- if forloop.index == cb_at -%}{%- include cta-blog.html -%}{%- endif -%}
+  {%- endfor -%}
+{%- else -%}
+  {{- include.html -}}
+{%- endif -%}

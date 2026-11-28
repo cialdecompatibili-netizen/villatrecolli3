@@ -1,0 +1,49 @@
+# ============================================================
+# BOX PUBBLICITARIO "RICHIEDI PREVENTIVO" NEGLI ARTICOLI DEL BLOG
+# ------------------------------------------------------------
+# QUESTO E' L'UNICO POSTO DA MODIFICARE: testi, pulsanti, numeri.
+# Il box compare da solo in tutti gli articoli (circa a 1/3 del testo)
+# tramite _includes/cta-blog-inserisci.html (richiamato da _layouts/single.html).
+#
+# - Per SPEGNERLO ovunque: enabled: false
+# - Per spegnerlo in UN SOLO articolo: nel front matter metti  cta_blog: false
+# - Per aggiungere una lingua: copia il blocco "en" con il codice lingua (es. de:)
+#   Se una lingua manca, il box usa i testi italiani ("it").
+# - Il telefono (tel) e' il numero con prefisso, senza spazi (per il link "tel:").
+#   Il numero di WhatsApp NON e' qui: viene da _config.yml > whatsapp.
+# ============================================================
+enabled: true
+
+# Posizione: il box va dopo il paragrafo che corrisponde a 1/divisore del testo.
+# 3 = a un terzo. Con 2 va a meta', con 4 a un quarto.
+divisore: 3
+
+# Se l'articolo ha meno paragrafi di questo numero, il box NON compare
+# (evita di spezzare articoli cortissimi).
+min_paragrafi: 6
+
+# Testi in italiano (lingua di base)
+it:
+  etichetta: "Per il tuo evento"
+  titolo: "Vuoi un preventivo senza impegno?"
+  testo: "Dicci la data e quanti invitati siete: ti rispondiamo con disponibilit? e preventivo."
+  pulsante: "Richiedi preventivo"
+  url: "/contatti/"
+  chiama: "Chiama ora"
+  whatsapp: "WhatsApp"
+  telefono: "333 849 5178"
+  tel: "+393338495178"
+  wa_testo: "Buongiorno, vorrei un preventivo per un evento."
+
+# Testi in inglese
+en:
+  etichetta: "For your event"
+  titolo: "Want a quote, no strings attached?"
+  testo: "Tell us your date and number of guests, and we will reply with availability and a quote."
+  pulsante: "Request a quote"
+  url: "/en/contact/"
+  chiama: "Call now"
+  whatsapp: "WhatsApp"
+  telefono: "+39 333 849 5178"
+  tel: "+393338495178"
+  wa_testo: "Hello, I would like a quote for an event."

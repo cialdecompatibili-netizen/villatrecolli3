@@ -1,0 +1,30 @@
+{%- comment -%}
+============================================================
+BOX "RICHIEDI PREVENTIVO" (la grafica del riquadro)
+------------------------------------------------------------
+Mostra UN riquadro elegante con titolo, testo e 3 pulsanti
+(preventivo, telefono, WhatsApp).
+
+NON modificare i testi qui: stanno tutti in _data/cta_blog.yml.
+Qui si cambia solo la struttura HTML. Lo stile e' in
+assets/css/gaming.css (cerca "CTA BLOG").
+
+Chi lo richiama: _includes/cta-blog-inserisci.html
+============================================================
+{%- endcomment -%}
+{%- comment -%} Lingua della pagina; se manca nei dati si usa l'italiano {%- endcomment -%}
+{%- assign cb_lang = page.lang | default: "it" -%}
+{%- assign cb = site.data.cta_blog[cb_lang] | default: site.data.cta_blog.it -%}
+<aside class="cta-blog" aria-label="{{ cb.titolo | escape }}">
+  <p class="cta-blog__label">{{ cb.etichetta }}</p>
+  <p class="cta-blog__title">{{ cb.titolo }}</p>
+  <p class="cta-blog__text">{{ cb.testo }}</p>
+  <p class="cta-blog__actions">
+    <a class="btn btn--primary" href="{{ cb.url | relative_url }}">{{ cb.pulsante }}</a>
+    <a class="cta-blog__link" href="tel:{{ cb.tel }}">{{ cb.chiama }} {{ cb.telefono }}</a>
+    {%- comment -%} WhatsApp: il numero viene da _config.yml (site.whatsapp). Se e' vuoto il link non compare. {%- endcomment -%}
+    {%- if site.whatsapp != "" -%}
+    <a class="cta-blog__link" href="https://wa.me/{{ site.whatsapp }}?text={{ cb.wa_testo | url_encode }}" target="_blank" rel="noopener">{{ cb.whatsapp }}</a>
+    {%- endif -%}
+  </p>
+</aside>
