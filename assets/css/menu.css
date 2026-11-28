@@ -222,3 +222,9 @@ a.nv__dd-item.active, a.nv__dd-item.active:visited, a.nv__dd-item.active:hover {
 
 /* Scritta del sito in corsivo calligrafico (Pinyon Script, simile al logo del vecchio sito) */
 .nv .nv__brand,a.nv__brand,a.nv__brand:visited{font-family:'Pinyon Script','Great Vibes',Georgia,serif;font-style:normal;font-weight:400;letter-spacing:0;text-transform:none;line-height:1}
+
+/* Logo e scritta piu' grandi, senza spazio sopra/sotto */
+.nv .nv__inner{padding-top:.1rem;padding-bottom:.1rem}
+.nv .nv__brand{font-size:1.7rem;padding:0;gap:.5rem}
+.nv .nv__logo{width:48px;height:48px}
+@media(max-width:899.98px){.nv .nv__brand{font-size:1.5rem;padding:0}.nv .nv__logo{width:42px;height:42px}.nv .nv__contact{margin:0 0 .15rem}}
