@@ -65,6 +65,10 @@ Chiedi alla location: dipende dalle regole del servizio.
 
 Pranzo nella Sala Grande (fino a 250 persone), poi giardino all'inglese e terrazze per Pasquetta. I bambini giocano con l'animazione nella Sala Piccola o all'aperto. Menu dalla cucina interna o dal catering di tua scelta, con opzioni per vegetariani, vegani e celiaci.
 
+## Ogni evento è su misura
+
+Non abbiamo un menu fisso né pacchetti preconfezionati: ogni evento viene costruito insieme a te. Contattaci con data e numero di ospiti e ti prepariamo una proposta personalizzata.
+
 ## Richiedi un preventivo
 
 Dicci data e numero di persone: ti diciamo se c’è posto e ti mandiamo un preventivo, senza impegno.

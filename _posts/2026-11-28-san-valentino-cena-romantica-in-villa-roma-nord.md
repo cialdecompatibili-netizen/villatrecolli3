@@ -63,6 +63,10 @@ Dipende dalla location: chiedi sempre se si tratta di un menu fisso e cosa compr
 
 Cena nella sala o aperitivo sulle terrazze, con la vista dalla collina e la piscina illuminata la sera. La cucina interna prepara il menu sul posto. Per i gruppi, la Sala Grande ospita fino a 250 persone.
 
+## Ogni evento è su misura
+
+Non abbiamo un menu fisso né pacchetti preconfezionati: ogni evento viene costruito insieme a te. Contattaci con data e numero di ospiti e ti prepariamo una proposta personalizzata.
+
 ## Richiedi un preventivo
 
 Dicci data e numero di persone: ti diciamo se c’è posto e ti mandiamo un preventivo, senza impegno.

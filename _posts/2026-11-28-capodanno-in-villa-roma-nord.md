@@ -80,6 +80,10 @@ Di solito sì, ma va segnalato con anticipo, al momento della prenotazione.
 
 La Sala Grande ospita fino a 250 persone: un cenone a tavolata unica anche per gruppi numerosi, con la Sala Piccola comunicante per i bambini o come angolo relax. Il menu può uscire dalla cucina interna o dal catering di fiducia (partner Pepe Catering & Banqueting), con opzioni vegetariane, vegane e per celiaci. Musica con DJ tramite i collaboratori della villa o artista scelto da te, impianto di amplificazione e microfoni inclusi, posteggiatore privato all'arrivo.
 
+## Ogni evento è su misura
+
+Non abbiamo un menu fisso né pacchetti preconfezionati: ogni evento viene costruito insieme a te. Contattaci con data e numero di ospiti e ti prepariamo una proposta personalizzata.
+
 ## Richiedi un preventivo
 
 Dicci data e numero di persone: ti rispondiamo con disponibilità e preventivo, senza impegno.

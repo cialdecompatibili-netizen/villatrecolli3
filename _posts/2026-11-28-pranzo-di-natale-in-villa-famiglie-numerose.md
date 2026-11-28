@@ -66,6 +66,10 @@ Chiedi alla location: alcune lo permettono, altre no.
 
 La Sala Grande ospita fino a 250 persone: tavolate lunghe per famiglie numerose, con la Sala Piccola per i bambini. Il menu esce dalla cucina interna o dal catering di tua scelta, con opzioni per vegetariani, vegani, celiaci e intolleranze. Posteggiatore privato per l'arrivo degli ospiti e pulizia della sala a fine evento.
 
+## Ogni evento è su misura
+
+Non abbiamo un menu fisso né pacchetti preconfezionati: ogni evento viene costruito insieme a te. Contattaci con data e numero di ospiti e ti prepariamo una proposta personalizzata.
+
 ## Richiedi un preventivo
 
 Dicci data e numero di persone: ti rispondiamo con disponibilità e preventivo, senza impegno.

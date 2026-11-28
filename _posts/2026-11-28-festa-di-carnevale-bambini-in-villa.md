@@ -67,6 +67,10 @@ Dipende dal meteo: prevedi sempre un’alternativa al coperto.
 
 La Sala Piccola è lo spazio giochi e il punto di partenza dell'animazione, la Sala Grande (fino a 250 persone) è la pista per sfilata e balli. Fuori ci sono ampi spazi per i giochi quando il tempo regge. Merenda e dolci dal catering partner o dalla cucina interna.
 
+## Ogni evento è su misura
+
+Non abbiamo un menu fisso né pacchetti preconfezionati: ogni evento viene costruito insieme a te. Contattaci con data e numero di ospiti e ti prepariamo una proposta personalizzata.
+
 ## Richiedi un preventivo
 
 Dicci data e numero di bambini: ti diciamo se la data è libera e ti mandiamo un preventivo, senza impegno.

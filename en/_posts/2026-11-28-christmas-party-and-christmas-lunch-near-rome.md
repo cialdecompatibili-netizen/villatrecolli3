@@ -62,6 +62,10 @@ Most venues can arrange it if you ask in advance.
 
 The Grand Hall hosts up to 250 guests. Meals come from the in-house kitchen or your own caterer, with vegetarian, vegan and gluten-free options. A private parking attendant is on duty for the whole event.
 
+## Every event is tailor-made
+
+We do not have a fixed menu or ready-made packages: each event is built together with you. Contact us with the date and number of guests and we will prepare a personalised proposal.
+
 ## Request a quote
 
 Send us your date and group size and we will reply with availability and a quote, no obligation.

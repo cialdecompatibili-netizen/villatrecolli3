@@ -60,6 +60,10 @@ Some venues allow it. Agree on this in advance, including timing and volume.
 
 The Grand Hall seats up to 250 guests for a long-table dinner, with the Small Hall next door for children. The in-house kitchen or your own caterer prepares the menu, and a DJ, sound system and microphones are available.
 
+## Every event is tailor-made
+
+We do not have a fixed menu or ready-made packages: each event is built together with you. Contact us with the date and number of guests and we will prepare a personalised proposal.
+
 ## Request a quote
 
 Send us your date and group size and we will reply with availability and a quote, no obligation.

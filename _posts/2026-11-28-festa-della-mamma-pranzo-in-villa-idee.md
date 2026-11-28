@@ -70,6 +70,10 @@ Dipende dalla location: va chiesto al momento della prenotazione.
 
 Pranzo nella Sala Grande con tavolata unica, giardino all'inglese e terrazze per il dopo pranzo. I bambini possono stare nella Sala Piccola con l'animazione, mentre i grandi restano a tavola. Menu dalla cucina interna, con opzioni per vegetariani e intolleranze.
 
+## Ogni evento è su misura
+
+Non abbiamo un menu fisso né pacchetti preconfezionati: ogni evento viene costruito insieme a te. Contattaci con data e numero di ospiti e ti prepariamo una proposta personalizzata.
+
 ## Richiedi un preventivo
 
 Dicci data e numero di persone: ti diciamo se è libera e ti mandiamo un preventivo, senza impegno.

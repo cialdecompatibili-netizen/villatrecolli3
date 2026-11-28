@@ -20,13 +20,13 @@ divisore: 3
 
 # Se l'articolo ha meno paragrafi di questo numero, il box NON compare
 # (evita di spezzare articoli cortissimi).
-min_paragrafi: 6
+min_paragrafi: 4
 
 # Testi in italiano (lingua di base)
 it:
   etichetta: "Per il tuo evento"
   titolo: "Vuoi un preventivo senza impegno?"
-  testo: "Dicci la data e quanti invitati siete: ti rispondiamo con disponibilità e preventivo."
+  testo: "Ogni evento è su misura, senza menu fisso. Dicci la data e quanti siete: ti rispondiamo con disponibilità e una proposta personalizzata."
   pulsante: "Richiedi preventivo"
   url: "/contatti/"
   chiama: "Chiama ora"
@@ -39,7 +39,7 @@ it:
 en:
   etichetta: "For your event"
   titolo: "Want a quote, no strings attached?"
-  testo: "Tell us your date and number of guests, and we will reply with availability and a quote."
+  testo: "Every event is tailor-made, with no fixed menu. Tell us your date and number of guests and we will reply with availability and a personalised proposal."
   pulsante: "Request a quote"
   url: "/en/contact/"
   chiama: "Call now"

@@ -51,3 +51,5 @@ Seconda passata: ordine = stagionali in scadenza prima (Capodanno, Natale, Carne
 IT: Matrimoni, Feste, Eventi aziendali, Feste di stagione, Guide (generiche). EN: Weddings, Parties, Corporate events, Seasonal events, Guides. Articoli ricategorizzati, redirect dai vecchi indirizzi. Nuovi IT locali (Monterotondo/Roma nord): villa matrimonio, location matrimonio Roma nord, compleanno, sala per feste, eventi aziendali, 40 anni, pensionamento, feste d'estate. Mancano: foto copertina dei nuovi, equivalenti EN, Halloween, cena di classe.
 
 Seconda passata parziale (28/11): FAQ + 4 passi + link interni su 13 articoli IT corti. Copertine fatte per gli 8 articoli locali. Restano: seconda passata sugli altri corti IT/EN, EN dei nuovi, Halloween, cena di classe.
+
+HOT TOPICS (28/11/2026, da ricerca web): matrimonio infrasettimanale/a pranzo/micro wedding/giardino, ceremony+reception in un solo luogo (trend 2027), Capodanno 2027 (ven 1/1), coppie straniere in crescita (oltre 15.000 nel 2024, +11,4%). Fatti IT+EN. Regola: eventi SU MISURA, nessun menu fisso, sempre invito a contattarci.
