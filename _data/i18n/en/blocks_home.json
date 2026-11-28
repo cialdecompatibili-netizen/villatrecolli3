@@ -1,0 +1,50 @@
+[
+  {
+    "id": "hero",
+    "nome": "Hero",
+    "enabled": true,
+    "html": "<div class=\"gc\"><a class=\"vt-hero\" href=\"__BASEURL__/en/the-villa/\"><img src=\"__BASEURL__/assets/images/home/home-hero-bg-sfilata-scaledx2.jpg\" alt=\"Villa Tre Colli, Monterotondo\"></a></div>"
+  },
+  {
+    "id": "benvenuti",
+    "nome": "Welcome",
+    "enabled": true,
+    "html": "<div class=\"gc\"><section class=\"vt-sec vt-intro\"><div class=\"gc-wrap\"><h1 class=\"vt-h2\">Welcome to <b>Villa Tre Colli</b></h1><p class=\"vt-p\">At the gates of Rome, in the prosperous and charming town of Monterotondo, considered by many to be one of the major historical realities of great artistic and cultural importance, near the capital, stands immersed in an Eden of serenity and nature, surrounded by a splendid hilly landscape, Villa Tre Colli.</p><p style=\"text-align:center\"><a class=\"vt-btn\" href=\"__BASEURL__/en/the-villa/\">Read all</a></p><div class=\"vt-video\"><iframe title=\"Villa Tre Colli\" src=\"https://www.youtube.com/embed/8NfyUCqPVxY\" loading=\"lazy\" allowfullscreen allow=\"fullscreen\"></iframe></div></div></section></div>"
+  },
+  {
+    "id": "contesto",
+    "nome": "The Villa",
+    "enabled": true,
+    "html": "<div class=\"gc\"><section class=\"vt-sec \" id=\"contesto\"><div class=\"gc-wrap\"><h2 class=\"vt-h2\">The <b>Villa</b></h2><div class=\"vt-grid\"><a class=\"vt-card\" href=\"__BASEURL__/en/the-villa/\" style=\"background-image:url(__BASEURL__/assets/images/home/Senza-titolo-1.jpg)\"><span class=\"vt-t\">The villa</span><span class=\"vt-m\">Find out more</span></a><a class=\"vt-card\" href=\"__BASEURL__/en/the-tunnel-of-love/\" style=\"background-image:url(__BASEURL__/assets/images/home/tunnel-amore-2-home.jpg)\"><span class=\"vt-t\">The Tunnel of Love</span><span class=\"vt-m\">Find out more</span></a><a class=\"vt-card\" href=\"__BASEURL__/en/villa-tre-collis-halls/\" style=\"background-image:url(__BASEURL__/assets/images/home/card-sale-hd.jpg)\"><span class=\"vt-t\">The rooms</span><span class=\"vt-m\">Find out more</span></a><a class=\"vt-card\" href=\"__BASEURL__/en/catering-banqueting/\" style=\"background-image:url(__BASEURL__/assets/images/home/card-catering.jpg)\"><span class=\"vt-t\">Catering &amp; Banqueting</span><span class=\"vt-m\">Find out more more</span></a><a class=\"vt-card\" href=\"__BASEURL__/en/outdoor-space/\" style=\"background-image:url(__BASEURL__/assets/images/home/spazio-esterno-villa-tre-colli.jpg)\"><span class=\"vt-t\">Outdoor space</span><span class=\"vt-m\">Find out more</span></a><a class=\"vt-card\" href=\"__BASEURL__/en/contact/\" style=\"background-image:url(__BASEURL__/assets/images/home/card-contatti.jpg)\"><span class=\"vt-t\">Contacts</span><span class=\"vt-m\">Find out more</span></a></div></div></section></div>"
+  },
+  {
+    "id": "servizi",
+    "nome": "Services",
+    "enabled": true,
+    "html": "<div class=\"gc\"><section class=\"vt-sec \" id=\"servizi\"><div class=\"gc-wrap\"><h2 class=\"vt-h2\"><b>Services</b></h2><div class=\"vt-grid\"><a class=\"vt-card\" href=\"__BASEURL__/en/included-services/\" style=\"background-image:url(__BASEURL__/assets/images/home/card-servizi.jpg)\"><span class=\"vt-t\">Services included</span><span class=\"vt-m\">Find out more</span></a><a class=\"vt-card\" href=\"__BASEURL__/en/the-kitchen/\" style=\"background-image:url(__BASEURL__/assets/images/home/card-cucina.jpg)\"><span class=\"vt-t\">Indoor kitchen</span><span class=\"vt-m\">Find out more</span></a><a class=\"vt-card\" href=\"__BASEURL__/en/animation-and-music/\" style=\"background-image:url(__BASEURL__/assets/images/home/card-animazione.jpg)\"><span class=\"vt-t\">Entertainment and music</span><span class=\"vt-m\">Find out more</span></a></div></div></section></div>"
+  },
+  {
+    "id": "perchi",
+    "nome": "Events",
+    "enabled": true,
+    "html": "<div class=\"gc\"><section class=\"vt-sec \" id=\"eventi\"><div class=\"gc-wrap\"><h2 class=\"vt-h2\"><b>Events</b></h2><div class=\"vt-grid\"><a class=\"vt-card\" href=\"__BASEURL__/en/wedding-at-villa-tre-colli/\" style=\"background-image:url(__BASEURL__/assets/images/home/tunnel-amore-home.jpg)\"><span class=\"vt-t\">Wedding</span><span class=\"vt-m\">Find out more</span></a><a class=\"vt-card\" href=\"__BASEURL__/en/civil-wedding-in-villa-tre-colli/\" style=\"background-image:url(__BASEURL__/assets/images/home/matrimonio-civile-home.jpg)\"><span class=\"vt-t\">Civil wedding</span><span class=\"vt-m\">Find out more</span></a><a class=\"vt-card\" href=\"__BASEURL__/en/baptisms-communions-and-confirmations-in-villa-tre-colli/\" style=\"background-image:url(__BASEURL__/assets/images/home/card-battesimo.jpg)\"><span class=\"vt-t\">Baptism, communion, confirmation</span><span class=\"vt-m\">Find out more</span></a><a class=\"vt-card\" href=\"__BASEURL__/en/birthdays-and-themed-parties/\" style=\"background-image:url(__BASEURL__/assets/images/home/card-compleanni.jpg)\"><span class=\"vt-t\">Birthdays and themed parties</span><span class=\"vt-m\">Find out more more</span></a><a class=\"vt-card\" href=\"__BASEURL__/en/corporate-meetings/\" style=\"background-image:url(__BASEURL__/assets/images/home/card-meeting.jpg)\"><span class=\"vt-t\">Corporate meetings</span><span class=\"vt-m\">Find out more</span></a></div></div></section></div>"
+  },
+  {
+    "id": "avvisi",
+    "nome": "Blog",
+    "enabled": false,
+    "html": "<div class=\"gc\"><section class=\"vt-sec \" id=\"blog\"><div class=\"gc-wrap\"><h2 class=\"vt-h2\">What's <b>new?</b></h2><div class=\"vt-grid\"><a class=\"vt-card\" href=\"__BASEURL__/blog/guide/festa-18-anni-compleanni-a-tema-idee-consigli/\" style=\"background-image:url(__BASEURL__/assets/images/blog/blog-festa-18-anni-compleanni.jpg)\"><span class=\"vt-t\">18th birthday party and themed birthdays: ideas and advice</span><span class=\"vt-m\">Read the article</span></a><a class=\"vt-card\" href=\"__BASEURL__/blog/guide/festa-comunione-cresima-battesimo-come-organizzarla/\" style=\"background-image:url(__BASEURL__/assets/images/blog/blog-festa-comunione-cresima-battesimo.jpg)\"><span class=\"vt-t\">Communion, confirmation or baptism party: how to organize it</span><span class=\"vt-m\">Read the article</span></a><a class=\"vt-card\" href=\"__BASEURL__/blog/guide/come-scegliere-la-location-matrimonio-10-domande/\" style=\"background-image:url(__BASEURL__/assets/images/blog/blog-scegliere-location-matrimonio.jpg)\"><span class=\"vt-t\">How to choose the location for the wedding: 10 questions</span><span class=\"vt-m\">Read the article</span></a><a class=\"vt-card\" href=\"__BASEURL__/blog/guide/quanto-costa-un-matrimonio-budget-roma-nord/\" style=\"background-image:url(__BASEURL__/assets/images/blog/blog-quanto-costa-matrimonio.jpg)\"><span class=\"vt-t\">How much does a wedding cost: real budget and advice (northern Rome)</span><span class=\"vt-m\">Read the article</span></a><a class=\"vt-card\" href=\"__BASEURL__/blog/guide/le-5-location-per-eventi-a-monterotondo/\" style=\"background-image:url(__BASEURL__/assets/images/blog/le-5-location-monterotondo.jpg)\"><span class=\"vt-t\">The 5 Most Beautiful Locations for Events in Monterotondo</span><span class=\"vt-m\">Read the article</span></a></div></div></section></div>"
+  },
+  {
+    "id": "metodo",
+    "nome": "How we work",
+    "enabled": false,
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"metodo\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">How it works</p><h2 class=\"gc-h2\">From the first request to the day of the event</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl\"><span class=\"n\">01</span><b>Write to us</b><p>Information, available dates and quote directly on WhatsApp.</p></div><div class=\"gc-pl\"><span class=\"n\">02</span><b>We agree on the package</b><p>You define it with the manager, based on your event.</p></div><div class=\"gc-pl\"><span class=\"n\">03</span><b>Services included</b><p>Cleaning of the room, valet, Wi-Fi, audio and video system.</p></div><div class=\"gc-pl\"><span class=\"n\">04</span><b>The day of the event</b><p>The villa is entirely at your disposal for the entire duration.</p></div></div></div></section></div>"
+  },
+  {
+    "id": "contatti",
+    "nome": "Contacts",
+    "enabled": true,
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-dark\" id=\"contatti\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Contacts</p><h2 class=\"gc-h2\">Villa Tre Colli</h2><p class=\"gc-lead\">Via Guerrazzi, 103, 00015 Monterotondo (Rome)<br>Telephone: <a href=\"tel:+393338495178\">333 849 5178</a> · Email: <a href=\"mailto:info@villatrecolli.com\">info@villatrecolli.com</a></p><a class=\"gc-btn\" href=\"__BASEURL__/en/contact/\">Write to us</a></div></section></div>"
+  }
+]

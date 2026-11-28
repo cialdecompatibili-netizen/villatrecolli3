@@ -1,0 +1,11 @@
+main:
+  - title: "Home"
+    url: /en/
+  - title: "The villa"
+    url: /en/the-villa/
+  - title: "Events"
+    url: /en/wedding-at-villa-tre-colli/
+  - title: "Services"
+    url: /en/services/
+  - title: "Contact"
+    url: /en/contact/

@@ -1,0 +1,33 @@
+The villa:
+  - title: "The villa"
+    url: /en/the-villa/
+  - title: "The halls"
+    url: /en/villa-tre-collis-halls/
+  - title: "Outdoor space"
+    url: /en/outdoor-space/
+  - title: "The Tunnel of Love"
+    url: /en/the-tunnel-of-love/
+  - title: "The kitchen"
+    url: /en/the-kitchen/
+  - title: "About us"
+    url: /en/about-us/
+Events:
+  - title: "Wedding"
+    url: /en/wedding-at-villa-tre-colli/
+  - title: "Civil wedding"
+    url: /en/civil-wedding-in-villa-tre-colli/
+  - title: "Baptisms, communions and confirmations"
+    url: /en/baptisms-communions-and-confirmations-in-villa-tre-colli/
+  - title: "Birthdays and themed parties"
+    url: /en/birthdays-and-themed-parties/
+  - title: "Corporate meetings"
+    url: /en/corporate-meetings/
+Services:
+  - title: "All services"
+    url: /en/services/
+  - title: "Included services"
+    url: /en/included-services/
+  - title: "Catering and banqueting"
+    url: /en/catering-banqueting/
+  - title: "Animation and music"
+    url: /en/animation-and-music/

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "chi",
+    "nome": "Who we are",
+    "enabled": true,
+    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"chi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Who we are</p><h2 class=\"gc-h2\">Villa Tre Colli, in Monterotondo</h2><p class=\"gc-lead\">An elegant villa on a green hill, on the outskirts of Rome, for weddings, ceremonies and events of all kinds.</p><p>From baptism to communion, from birthdays to themed parties, from meetings to business dinners: any event you want to make special, you can do it here, a stone's throw from the capital.</p><h2 class=\"gc-h2\">Where we are</h2><p>Via Guerrazzi, 103 · 00015 Monterotondo (Rome)</p></div></section></div>"
+  },
+  {
+    "id": "principi",
+    "nome": "Principles",
+    "enabled": true,
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"principi\"><div class=\"gc-wrap\"><h2 class=\"gc-h2\">What you find with us</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><span class=\"n\">1</span><b>The villa just for you</b><p>The structure remains at your exclusive disposal for the entire duration of the event.</p></div><div class=\"gc-pl\"><span class=\"n\">2</span><b>Services included</b><p>Cleaning of the room, private valet, free Wi-Fi, microphones and systems.</p></div><div class=\"gc-pl\"><span class=\"n\">3</span><b>Kitchen and trusted partners</b><p>In-house kitchen and recommended catering and banqueting, with freedom of choice.</p></div></div></div></section></div>"
+  }
+]
