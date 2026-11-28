@@ -214,3 +214,7 @@ a.nv__dd-item.active, a.nv__dd-item.active:visited, a.nv__dd-item.active:hover {
 .nv__wa:hover,.nv__ico-tel:hover{color:var(--t-accent,#b08d57);transform:none}
 .nv__ico-tel svg,.nv__wa svg{width:16px;height:16px;display:block}
 .nv__contact .nv__tel{margin-left:.15rem}
+
+/* Scritta del sito in corsivo calligrafico */
+.nv .nv__brand,a.nv__brand,a.nv__brand:visited{font-family:'Great Vibes','Playfair Display',Georgia,serif;font-style:italic;font-weight:400;font-size:1.85rem;letter-spacing:.01em;text-transform:none;line-height:1}
+@media(max-width:899.98px){.nv .nv__brand,a.nv__brand{font-size:1.6rem}}
