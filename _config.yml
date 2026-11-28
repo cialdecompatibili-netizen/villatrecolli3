@@ -34,7 +34,7 @@ related_posts: 3
 per_page: 20
 email: "info@villatrecolli.com"
 description: "Villa per matrimoni, cerimonie ed eventi a Monterotondo, alle porte di Roma"
-og_image: "/assets/images/hero.jpg"
+og_image: "/assets/images/og-villa.jpg"
 
 # --- TEMA (Minimal Mistakes, caricato da remoto) ----------------------------------------
 # I COLORI veri del sito NON stanno qui ma in _data/tema.json (accento, menu, testo).
