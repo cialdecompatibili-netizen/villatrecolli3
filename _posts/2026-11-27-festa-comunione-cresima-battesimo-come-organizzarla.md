@@ -10,7 +10,9 @@ categories:
 header:
   teaser: "/assets/images/blog/blog-festa-comunione-cresima-battesimo.jpg"
   teaser_alt: "Festa di comunione, cresima o battesimo: come organizzarla"
-seo_title: "Festa di comunione, cresima, battesimo"
+seo_title: "Festa di comunione, cresima o battesimo: come organizzarla - Villa Tre Colli ®"
+seo_title_exact: true
+seo_description: "Come organizzare la festa di comunione, cresima o battesimo a Roma nord: quando prenotare, invitati, menu bimbi, animazione, torta e budget."
 ---
 
 <p>Comunione, cresima e battesimo sono giornate in cui conta tanto la cerimonia quanto la festa che segue. Con un po’ di organizzazione il pranzo diventa un bel ricordo per tutta la famiglia, bambini compresi. Ecco da dove partire.</p>

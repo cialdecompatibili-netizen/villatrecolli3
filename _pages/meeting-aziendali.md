@@ -4,8 +4,9 @@ title: "Meeting Aziendali"
 permalink: /meeting-aziendali/
 ref: meeting-aziendali
 author_profile: true
-seo_description: "Villa Tre Colli, location per meeting ed eventi aziendali vicino Roma, a Monterotondo: sale attrezzate, Wi-Fi gratuito e catering."
-seo_title: "Meeting aziendali vicino Roma"
+seo_description: "Cerchi un luogo che soddisfi tutte le esigenze per il tuo meeting aziendale? Villa Tre Colli è il luogo perfetto per le tue conferenze!"
+seo_title: "Meeting Aziendali - Villa Tre Colli ®"
+seo_title_exact: true
 ---
 
 {% include pagina-foto.html top="tavolo.jpg" %}

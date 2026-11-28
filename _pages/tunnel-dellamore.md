@@ -4,8 +4,9 @@ title: "Il Tunnel dell'Amore"
 permalink: /tunnel-dellamore/
 ref: tunnel-dellamore
 author_profile: true
-seo_description: "Il Tunnel dell'Amore, un gioiello per il tuo matrimonio che rende unica Villa Tre Colli a Monterotondo, vicino Roma. Scopri le foto e prenota."
-seo_title: "Il Tunnel dell'Amore per il matrimonio"
+seo_description: "Rendi il tuo matrimonio un evento speciale e suggestivo con il nostro Tunnel dell'Amore: solo a Villa Tre Colli, a Monterotondo!"
+seo_title: "Il Tunnel dell'Amore - Villa Tre Colli ®"
+seo_title_exact: true
 ---
 
 {% include pagina-foto.html top="479251685-2631911450328779-6419799193491.jpg" %}

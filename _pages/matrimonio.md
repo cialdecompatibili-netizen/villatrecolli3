@@ -4,8 +4,9 @@ title: "Matrimonio a Villa Tre Colli"
 permalink: /matrimonio/
 ref: matrimonio
 author_profile: true
-seo_description: "Un matrimonio a Villa Tre Colli, location a due passi da Roma nella campagna di Monterotondo: sale, giardino, piscina e catering. Richiedi un preventivo."
-seo_title: "Matrimonio a Villa Tre Colli"
+seo_description: "Stai cercando una location per celebrare il tuo matrimonio a due passi da Roma? Vieni a scoprire la prestigiosa Villa Tre colli a Monterotondo"
+seo_title: "Matrimonio a Villa Tre Colli - Villa Tre Colli ®"
+seo_title_exact: true
 ---
 
 {% include pagina-foto.html top="480378654-2635388993314358-6863031252597.jpg" %}

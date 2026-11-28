@@ -10,7 +10,9 @@ categories:
 header:
   teaser: "/assets/images/blog/blog-festa-18-anni-compleanni.jpg"
   teaser_alt: "Festa di 18 anni e compleanni a tema: idee e consigli"
-seo_title: "Festa di 18 anni: idee e consigli"
+seo_title: "Festa di 18 anni e compleanni a tema: idee e consigli - Villa Tre Colli ®"
+seo_title_exact: true
+seo_description: "Idee e consigli per organizzare una festa di 18 anni o un compleanno a tema a Roma nord: musica, animazione, spazio esterno, torta e budget."
 ---
 
 <p>Il diciottesimo è una di quelle feste che si ricordano per sempre; un compleanno a tema, per grandi o piccoli, può diventare l’evento dell’anno. La differenza la fanno la scelta del luogo e qualche decisione presa per tempo.</p>

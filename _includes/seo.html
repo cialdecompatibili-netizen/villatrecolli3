@@ -40,7 +40,7 @@ Per trovare hreflang e sitemap: cerca 'hreflang' in _includes e il file sitemap.
 {% endif %}
 
 {% if seo_title %}
-  {% assign seo_title_full = seo_title | append: ' - ' | append: site_name %}
+  {% if page.seo_title_exact %}{% assign seo_title_full = seo_title %}{% else %}{% assign seo_title_full = seo_title | append: ' - ' | append: site_name %}{% endif %}
 {% else %}
   {% assign seo_title_full = site_name %}
 {% endif %}

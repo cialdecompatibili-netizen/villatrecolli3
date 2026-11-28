@@ -4,8 +4,9 @@ title: "Compleanni e Feste a Tema"
 permalink: /compleanni-feste-a-tema/
 ref: compleanni-feste-a-tema
 author_profile: true
-seo_description: "Compleanni, 18 anni e feste a tema a Villa Tre Colli, a Monterotondo (Roma): musica, animazione, catering e spazi per grandi e piccoli."
-seo_title: "Compleanni e feste a tema a Roma"
+seo_description: "Cerchi un luogo suggestivo e attrezzato per festeggiare il tuo compleanno? Vieni a scoprire Villa Tre Colli, a due passi da Roma!"
+seo_title: "Compleanni e Feste a Tema - Villa Tre Colli ®"
+seo_title_exact: true
 ---
 
 {% include pagina-foto.html top="sala-rosa.jpg" %}

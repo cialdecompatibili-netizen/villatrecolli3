@@ -4,8 +4,9 @@ title: "La Cucina Interna"
 permalink: /cucina-interna/
 ref: cucina-interna
 author_profile: true
-seo_description: "Villa Tre Colli ha una cucina interna professionale per un servizio di catering e banqueting su misura per matrimoni ed eventi vicino Roma."
-seo_title: "Cucina interna e catering"
+seo_description: "Vieni a scoprire tutti i vantaggi della cucina interna di Villa Tre Colli, per avere un rinfresco perfetto per tutti i tuoi eventi!"
+seo_title: "La cucina interna - Villa Tre Colli ®"
+seo_title_exact: true
 ---
 
 {% include pagina-foto.html top="cucina-interna.jpg" %}

@@ -10,7 +10,9 @@ categories:
 header:
   teaser: "/assets/images/blog/blog-scegliere-location-matrimonio.jpg"
   teaser_alt: "Come scegliere la location per il matrimonio: 10 domande"
-seo_title: "Come scegliere la location matrimonio"
+seo_title: "Come scegliere la location per il matrimonio: 10 domande - Villa Tre Colli ®"
+seo_title_exact: true
+seo_description: "10 domande da fare prima di prenotare la location per il matrimonio: capienza, piano B per la pioggia, cosa è incluso, orari, parcheggio e preventivo."
 ---
 
 <p>La location è la scelta che condiziona tutte le altre: budget, numero di invitati, stile, perfino la data. Prima di dire sì a un sopralluogo (e soprattutto a una caparra) ecco le <strong>dieci domande</strong> che conviene fare a qualunque struttura.</p>
