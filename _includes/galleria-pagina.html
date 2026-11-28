@@ -1,0 +1,25 @@
+{%- comment -%}
+GALLERIA PAGINA (foto originali da _data/galleria.yml). Parametro: lang="en" per la versione inglese (default italiano).
+Usa il lightbox e i filtri gia' presenti (assets/js/galleria.js + assets/css/galleria.css, classi exg-* e data-lb).
+Per aggiungere/togliere foto o cambiare didascalie: modifica solo _data/galleria.yml. Le etichette dei filtri stanno qui sotto.
+{%- endcomment -%}
+{%- assign en = false -%}{%- if include.lang == "en" -%}{%- assign en = true -%}{%- endif -%}
+{%- if en -%}
+  {%- assign tutti = "All" -%}{%- assign lab = "esterni:Outdoors,piscina:Pool,sale:Halls,cerimonie:Ceremonies,cucina:Kitchen and staff" | split: "," -%}
+{%- else -%}
+  {%- assign tutti = "Tutte" -%}{%- assign lab = "esterni:Esterni,piscina:Piscina,sale:Sale,cerimonie:Cerimonie,cucina:Cucina e staff" | split: "," -%}
+{%- endif -%}
+<section class="exg" id="galleria" aria-label="{% if en %}Photo gallery{% else %}Galleria foto{% endif %}">
+<div class="exg-f" role="group" aria-label="{% if en %}Filter photos{% else %}Filtra le foto{% endif %}">
+<button type="button" class="on" data-f="tutte">{{ tutti }}</button>
+{%- for l in lab %}{% assign kv = l | split: ":" %}
+<button type="button" data-f="{{ kv[0] }}">{{ kv[1] }}</button>
+{%- endfor %}
+</div>
+<div class="exg-g">
+{%- for f in site.data.galleria -%}
+{%- if en -%}{%- assign cap = f.en -%}{%- else -%}{%- assign cap = f.it -%}{%- endif -%}
+<figure class="exg-i" data-t="{{ f.t | join: ' ' }}"><a href="{{ '/assets/foto/' | append: f.f | append: '.jpg' | relative_url }}" data-lb="galleria" data-cap="{{ cap | escape }}" aria-label="{{ cap | escape }}"><img src="{{ '/assets/foto/t/' | append: f.f | append: '.jpg' | relative_url }}" alt="{{ cap | escape }} - Villa Tre Colli" width="480" height="360" loading="lazy" decoding="async"></a><figcaption>{{ cap }}</figcaption></figure>
+{%- endfor -%}
+</div>
+</section>

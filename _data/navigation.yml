@@ -16,6 +16,8 @@ main:
     url: /matrimonio/
   - title: "Servizi"
     url: /servizi/
+  - title: "Galleria"
+    url: /galleria/
   - title: "Blog"
     url: /blog/
   - title: "Contatti"

@@ -7,6 +7,8 @@ main:
     url: /en/wedding-at-villa-tre-colli/
   - title: "Services"
     url: /en/services/
+  - title: "Gallery"
+    url: /en/gallery/
   - title: "Blog"
     url: /en/blog/
   - title: "Contact"

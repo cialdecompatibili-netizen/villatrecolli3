@@ -1,0 +1,99 @@
+# Galleria foto ORIGINALI della villa (pagina /galleria/ e /en/gallery/). Ordine = ordine di visualizzazione.
+# f = nome file in assets/foto/ (grande) e assets/foto/t/ (miniatura). it/en = didascalia. t = filtri: esterni piscina sale cerimonie cucina.
+# Per aggiungere una foto: copia il .jpg in assets/foto/ e in assets/foto/t/ (480x360) e aggiungi una voce qui.
+- f: "galleria-01"
+  it: "La villa tra le colline"
+  en: "The villa among the hills"
+  t: [esterni]
+- f: "galleria-02"
+  it: "La villa e la piscina di sera"
+  en: "The villa and pool at night"
+  t: [esterni, piscina]
+- f: "galleria-03"
+  it: "Scalinata illuminata di sera"
+  en: "Staircase lit up at night"
+  t: [esterni]
+- f: "galleria-04"
+  it: "Scalinata e terrazza"
+  en: "Staircase and terrace"
+  t: [esterni]
+- f: "galleria-05"
+  it: "La villa e la piscina dall'alto"
+  en: "The villa and pool from above"
+  t: [esterni, piscina]
+- f: "galleria-06"
+  it: "Giardino e buffet all'aperto"
+  en: "Garden and outdoor buffet"
+  t: [esterni]
+- f: "galleria-07"
+  it: "Giardino con fontana"
+  en: "Garden with fountain"
+  t: [esterni]
+- f: "galleria-08"
+  it: "Terrazza al tramonto"
+  en: "Terrace at sunset"
+  t: [esterni]
+- f: "galleria-09"
+  it: "Piscina e ombrelloni"
+  en: "Pool and parasols"
+  t: [piscina]
+- f: "galleria-10"
+  it: "Piscina illuminata al tramonto"
+  en: "Illuminated pool at dusk"
+  t: [piscina]
+- f: "galleria-11"
+  it: "Piscina e terrazza"
+  en: "Pool and terrace"
+  t: [piscina]
+- f: "galleria-12"
+  it: "Sala allestita per il ricevimento"
+  en: "Hall set up for a reception"
+  t: [sale]
+- f: "galleria-13"
+  it: "Sala con luci rosa"
+  en: "Hall with pink lighting"
+  t: [sale]
+- f: "galleria-14"
+  it: "Tavolo lungo apparecchiato"
+  en: "Long table set for a meal"
+  t: [sale]
+- f: "galleria-15"
+  it: "Ingresso con allestimento floreale"
+  en: "Entrance with floral arrangement"
+  t: [sale]
+- f: "galleria-16"
+  it: "Galleria di fiori"
+  en: "Flower tunnel"
+  t: [cerimonie]
+- f: "galleria-17"
+  it: "Vialetto verde e fiori"
+  en: "Green path with flowers"
+  t: [cerimonie]
+- f: "galleria-18"
+  it: "Arco verde fiorito"
+  en: "Flowering green arch"
+  t: [cerimonie]
+- f: "galleria-19"
+  it: "Rito civile nel giardino all'inglese"
+  en: "Civil ceremony in the English garden"
+  t: [cerimonie]
+- f: "galleria-20"
+  it: "La sposa nel tunnel dell'amore"
+  en: "The bride in the tunnel of love"
+  t: [cerimonie]
+- f: "galleria-21"
+  it: "Gli sposi nel tunnel dell'amore"
+  en: "The couple in the tunnel of love"
+  t: [cerimonie]
+- f: "galleria-22"
+  it: "Buffet"
+  en: "Buffet"
+  t: [cucina]
+- f: "galleria-23"
+  it: "Cucina interna"
+  en: "Internal kitchen"
+  t: [cucina]
+- f: "galleria-24"
+  it: "Il nostro staff"
+  en: "Our staff"
+  t: [cucina]
