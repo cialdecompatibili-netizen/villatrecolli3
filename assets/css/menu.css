@@ -219,3 +219,8 @@ a.nv__dd-item.active, a.nv__dd-item.active:visited, a.nv__dd-item.active:hover {
 @media(max-width:899.98px){.nv .nv__inner .nv__panel{grid-column:1/-1;grid-row:3;width:100%;max-width:none;margin:0;justify-self:stretch}.nv .nv__inner .nv__panel .nv__list{width:100%}}
 .nv--compact .nv__inner .nv__panel{grid-column:1/-1;grid-row:3;width:100%;max-width:none;margin:0;justify-self:stretch}
 .nv--compact .nv__inner .nv__panel .nv__list{width:100%}
+
+/* Scritta del sito: stessa immagine script del vecchio sito (logo-3r.png); testo nascosto ma leggibile da Google/screen reader */
+.nv__sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.nv__wordmark{height:38px;width:auto;display:block}
+@media(max-width:899.98px){.nv__wordmark{height:34px}}
