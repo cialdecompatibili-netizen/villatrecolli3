@@ -207,3 +207,10 @@ a.nv__dd-item.active, a.nv__dd-item.active:visited, a.nv__dd-item.active:hover {
 .nv__wa:hover{transform:scale(1.1)}
 @media(max-width:899.98px){.nv__contact{margin:0 0 .35rem}}
 @media(prefers-reduced-motion:reduce){.nv__tel span{animation:none;background:none;color:#8a6a35;-webkit-text-fill-color:#8a6a35}}
+
+/* Icone contatto: stesso colore e misura, WhatsApp vicino alla cornetta */
+.nv__contact{gap:.45rem}
+.nv__ico-tel,.nv__wa{display:inline-flex;align-items:center;width:auto;height:auto;border-radius:0;background:none;color:#8a6a35;text-decoration:none;transform:none}
+.nv__wa:hover,.nv__ico-tel:hover{color:var(--t-accent,#b08d57);transform:none}
+.nv__ico-tel svg,.nv__wa svg{width:16px;height:16px;display:block}
+.nv__contact .nv__tel{margin-left:.15rem}
