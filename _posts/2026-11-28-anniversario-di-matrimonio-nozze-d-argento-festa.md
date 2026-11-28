@@ -1,0 +1,31 @@
+---
+layout: single
+title: "Anniversario di matrimonio: come festeggiare le nozze d’argento e d’oro"
+date: 2026-11-28
+permalink: /blog/guide/anniversario-di-matrimonio-nozze-d-argento-festa/
+ref: anniversario-matrimonio
+excerpt: "Come festeggiare un anniversario di matrimonio: nozze d’argento, d’oro o rinnovo delle promesse. Idee per location, menu e serata."
+categories:
+  - Guide
+seo_title: "Anniversario di matrimonio: festa in villa - Villa Tre Colli"
+seo_title_exact: true
+seo_description: "Come festeggiare un anniversario di matrimonio: nozze d’argento, d’oro o rinnovo delle promesse. Idee per location, menu e serata."
+---
+
+Festeggiare un anniversario di matrimonio è un modo per ringraziare chi è stato accanto a voi. Argento a 25 anni, oro a 50: tappe che meritano una festa vera.
+
+## Una festa di famiglia
+
+Figli, nipoti e amici di una vita. Una villa con giardino accoglie tutti, anche gli ospiti più anziani, con spazi comodi e un servizio curato.
+
+## Il rinnovo delle promesse
+
+Molte coppie scelgono di rinnovare le promesse in una piccola cerimonia, con familiari e testimoni. Si può fare in giardino, seguita dal pranzo.
+
+## Idee per la giornata
+
+Un menu di qualità, un brindisi, un video o una proiezione di foto, una torta, un discorso dei figli.
+
+## Come organizzare
+
+Fissa data e numero di invitati, scegli menu e musica. Scrivici: ti diciamo se la data è libera e ti mandiamo un preventivo.
