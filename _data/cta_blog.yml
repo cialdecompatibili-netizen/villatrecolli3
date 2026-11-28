@@ -26,7 +26,7 @@ min_paragrafi: 6
 it:
   etichetta: "Per il tuo evento"
   titolo: "Vuoi un preventivo senza impegno?"
-  testo: "Dicci la data e quanti invitati siete: ti rispondiamo con disponibilit? e preventivo."
+  testo: "Dicci la data e quanti invitati siete: ti rispondiamo con disponibilità e preventivo."
   pulsante: "Richiedi preventivo"
   url: "/contatti/"
   chiama: "Chiama ora"

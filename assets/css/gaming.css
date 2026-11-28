@@ -102,13 +102,12 @@
 /* ===== CTA BLOG: box "Richiedi preventivo" negli articoli =====
    Struttura: _includes/cta-blog.html. Testi: _data/cta_blog.yml.
    Colori: SOLO variabili del tema (--gc-acc accento, --gc-acc-s sfondo tenue, --gc-ink testo): niente hex qui. */
-.cta-blog{box-sizing:border-box;max-width:520px;margin:2.2em auto;padding:1.6em 1.5em;text-align:center;background:var(--gc-acc-s);border:1px solid var(--gc-acc);border-radius:14px;box-shadow:0 6px 22px rgba(0,0,0,.07);position:relative;clear:both}
-.cta-blog::before{content:"";position:absolute;left:50%;top:-1px;width:56px;height:3px;margin-left:-28px;background:var(--gc-acc);border-radius:0 0 3px 3px}
+.cta-blog{box-sizing:border-box;max-width:none;margin:1.4em 0;padding:.8em 1.1em;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5em 1.2em;background:var(--gc-acc-s);border:1px solid var(--gc-acc);border-left-width:4px;border-radius:10px;position:relative;clear:both}
 .cta-blog p{margin:0}
-.cta-blog__label{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gc-acc);font-weight:700;margin-bottom:.5em!important}
-.cta-blog__title{font-size:1.35rem;line-height:1.25;font-weight:700;color:var(--gc-ink);margin-bottom:.5em!important}
-.cta-blog__text{color:var(--gc-mut);font-size:.95rem;line-height:1.5;margin-bottom:1.1em!important}
-.cta-blog__actions{display:flex;flex-wrap:wrap;gap:.6em 1.1em;justify-content:center;align-items:center}
-.cta-blog__link{color:var(--gc-ink);font-weight:600;font-size:.9rem;text-decoration:none;border-bottom:1px solid var(--gc-acc)}
+.cta-blog__label,.cta-blog__text{display:none}
+.cta-blog__title{font-size:1.02rem;line-height:1.3;font-weight:700;color:var(--gc-ink)}
+.cta-blog__actions{display:flex;flex-wrap:wrap;gap:.4em 1em;align-items:center}
+.cta-blog .btn{padding:.45em 1em;font-size:.88rem}
+.cta-blog__link{color:var(--gc-ink);font-weight:600;font-size:.88rem;text-decoration:none;border-bottom:1px solid var(--gc-acc);white-space:nowrap}
 .cta-blog__link:hover{color:var(--gc-acc)}
 /* ===== fine CTA BLOG ===== */
