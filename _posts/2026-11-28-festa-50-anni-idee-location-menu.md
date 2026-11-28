@@ -26,6 +26,10 @@ Un menu a più portate in stile convivio piace a tutti: antipasti, un primo e un
 
 Per la musica, scegli in base agli invitati: un dj, una band dal vivo o una playlist con le canzoni degli anni del festeggiato.
 
+## A Villa Tre Colli
+
+Cocktail a bordo piscina o sulle terrazze, cena nella Sala Grande (fino a 250 persone), DJ e musica. Proiettore e TV per il video della vita del festeggiato, microfoni per i discorsi, Wi-Fi gratuito. Menu dalla cucina interna o dal catering di tua scelta.
+
 ## Un tocco personale
 
 Una proiezione di foto, un biglietto per ogni invitato, un discorso a sorpresa dei figli o degli amici più cari: sono dettagli semplici che rendono la serata unica.

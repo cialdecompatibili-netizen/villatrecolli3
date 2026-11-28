@@ -26,6 +26,10 @@ Settembre e ottobre sono molto ambiti per luce e clima mite. Bisogna prenotare i
 
 Date più libere e un’atmosfera intima. Richiede spazi riscaldati e orari anticipati per la luce.
 
+## A Villa Tre Colli
+
+In villa si sceglie in base alla stagione: giardino all'inglese, terrazze e piscina illuminata la sera nei mesi caldi, sale al coperto (Sala Grande fino a 250 persone) quando fa fresco. Il tramonto sulla collina è il momento più suggestivo.
+
 ## Come scegliere
 
 Parti da cosa conta di più: il clima, il numero di invitati, il budget o la disponibilità di un giorno infrasettimanale, che spesso costa meno.

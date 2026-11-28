@@ -26,6 +26,10 @@ Caccia al tesoro, giochi a squadre, truccabimbi, bolle e musica. Un’animatrice
 
 Pizzette, panini, dolci e torta con candeline. Segnala per tempo allergie e intolleranze.
 
+## A Villa Tre Colli
+
+Giochi all'aperto negli ampi spazi esterni e giochi più tranquilli nella Sala Piccola, con l'animazione dei collaboratori della villa. Menu pensati per i bambini dal catering partner, torta e festa in un solo posto, senza pulizie a casa.
+
 ## Cosa chiedere
 
 Capienza, durata, cosa comprende il noleggio, parcheggio e sicurezza degli spazi. Scrivici data e numero di bambini: ti diciamo se è libera e ti mandiamo un preventivo.

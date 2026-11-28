@@ -24,6 +24,10 @@ Un angolo giochi con tavoli, colori e fogli da disegnare, il truccabimbi, bolle 
 
 Per i più grandi, giochi di squadra e un piccolo laboratorio creativo. Per i piccolissimi, uno spazio sicuro e tranquillo.
 
+## A Villa Tre Colli
+
+L'animazione è affidata a collaboratori di fiducia della villa: giochi all'aperto, giochi di gruppo e numeri di spettacolo. La Sala Piccola, comunicante con la Sala Grande, è lo spazio dei bambini: i grandi restano a tavola nella sala accanto mentre i piccoli giocano con lo staff. Puoi anche scegliere un animatore tuo.
+
 ## Quando serve un’animatrice
 
 Se i bambini sono più di cinque o sei, un’animatrice organizza giochi e tiene d’occhio il gruppo. Chiedi alla location se è inclusa o se puoi portare la tua.

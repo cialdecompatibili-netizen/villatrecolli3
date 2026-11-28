@@ -30,6 +30,10 @@ September and October offer warm light, comfortable temperatures and harvest foo
 
 Fewer weddings, more available dates, and a cozy atmosphere indoors. Daylight is short, so plan an earlier ceremony.
 
+## At Villa Tre Colli
+
+The villa has a garden, terraces on two levels and a pool lit at night for the warm months, and an indoor Grand Hall for up to 250 guests when it's cooler. Sunset over the hills is the most striking moment.
+
 ## How to choose
 
 Think about what matters most: weather, guest travel, budget or availability. Flexible couples can often find good value on weekdays or off-peak months.

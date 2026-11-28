@@ -26,6 +26,10 @@ Pranzo seduto con la famiglia, aperitivo o buffet con gli amici, oppure cena con
 
 Il tradizionale brindisi, la torta, la corona d’alloro per le foto, una proiezione di immagini del percorso di studi.
 
+## A Villa Tre Colli
+
+Sala Grande per la cena e il brindisi, terrazze per l'aperitivo. Proiettore e TV per foto e video del percorso di studi, microfoni per i discorsi, Wi-Fi gratuito, DJ per la serata. Cucina interna o catering a scelta.
+
 ## Cosa chiedere
 
 Capienza, orari, menu, spazio per la musica e parcheggio. Scrivici data e numero di invitati: ti diciamo se è libera e ti mandiamo un preventivo.

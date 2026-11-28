@@ -18,6 +18,10 @@ Planning a wedding from abroad is a lot to manage. Many couples wonder whether a
 
 A planner coordinates vendors, handles language and local customs, manages the timeline and is your person on the ground when you cannot be there.
 
+## At Villa Tre Colli
+
+At Villa Tre Colli the package is agreed directly with the manager and covers hall cleaning, a private parking attendant, Wi-Fi and technical equipment. The villa also works with trusted entertainers and DJs, and you're free to bring your own.
+
 ## What your venue may already handle
 
 Some venues take care of the ceremony setup, catering, tables, music and timing for the day. If yours does, you may need less outside help.

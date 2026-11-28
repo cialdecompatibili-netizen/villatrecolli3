@@ -30,6 +30,10 @@ Rustic and relaxed, set among olive groves or vineyards. Great for a casual, foo
 
 Convenient, with rooms for guests on site. Check what is included and how much flexibility you have.
 
+## At Villa Tre Colli
+
+Villa Tre Colli is a hilltop villa with an in-house kitchen, a pool, terraces on two levels and an English garden. The Grand Hall seats up to 250 guests and the villa is yours exclusively for the whole event.
+
 ## How to choose
 
 Think about guest count, budget, style and travel. Visit or ask for photos and a clear list of what is included.

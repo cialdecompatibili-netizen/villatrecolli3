@@ -30,6 +30,10 @@ Keep it casual: family-style plates, local wine, a toast. Italian meals are long
 
 Dinner the night before the ceremony, not too late. Remember guests who need to travel the next morning.
 
+## At Villa Tre Colli
+
+Dinner on the terraces or in the Small Hall for a smaller group, with the in-house kitchen preparing the menu and the pool lit up in the evening.
+
 ## Next step
 
 Tell us your dates and group size and we will send availability and a quote.

@@ -12,20 +12,54 @@ seo_title_exact: true
 seo_description: "Idee per San Valentino a Roma nord: cena romantica in villa, serata tra amici o festa di coppia. Cosa chiedere e come prenotare."
 ---
 
-San Valentino cade il 14 febbraio e i ristoranti si riempiono presto. Una villa fuori città è un’alternativa più tranquilla, per due o per un gruppo.
+San Valentino cade il 14 febbraio, e a Roma i ristoranti si riempiono presto. Una villa fuori città è un’alternativa più tranquilla: tavoli distanziati, luci soffuse, cucina curata e nessun turno. Può essere una cena a due o una serata tra coppie e amici.
 
-## Una serata fuori dal solito
+## Perché festeggiare San Valentino in villa
 
-Niente tavoli stretti né turni: un ambiente curato, luci soffuse, cucina e musica. Una villa dà un’atmosfera più intima e senza fretta.
+- **Atmosfera intima**: niente rumore di fondo e tavoli stretti.
+- **Nessun turno**: si cena con calma, senza guardare l’orologio.
+- **Luogo curato**: allestimenti, musica e ambiente pensati per la serata.
+- **Più libertà**: si può unire una proposta, un anniversario o una sorpresa.
 
-## Per due o per un gruppo
+## Cena a due o serata per coppie
 
-Per le coppie può essere una cena a due. Per amici e coppie insieme, una serata a tavola con musica, pensata anche per chi è single e vuole festeggiare l’amicizia.
+Se siete in due, chiedi un tavolo riservato e un menu a più portate. Se siete tra amici o in più coppie, una tavolata unica rende la serata più viva. Anche chi è single può festeggiare in compagnia: sempre più persone scelgono una serata di San Valentino tra amici.
 
-## Idee per renderla speciale
+## Idee per una serata speciale
 
-Un menu a più portate, un brindisi, fiori, musica dal vivo o una playlist, un piccolo dono sul tavolo.
+1. **Fiori e candele** al tavolo.
+2. **Un menu a più portate** con un brindisi iniziale.
+3. **Musica dal vivo** o una playlist romantica.
+4. **Una sorpresa**: un dolce speciale, una foto ricordo, un biglietto.
+5. **Un momento per la proposta**, se c’è, concordato con la location.
+
+## Cosa chiedere prima di prenotare
+
+- cosa comprende il menu e se è a prezzo fisso;
+- se si può scegliere il tavolo o riservare uno spazio privato;
+- fino a che ora dura la serata;
+- come si gestiscono vegetariani e intolleranze;
+- parcheggio e come si torna a casa.
 
 ## Come prenotare
 
-Chiedi cosa comprende il menu, se si può scegliere il tavolo e fino a che ora dura la serata. Scrivici data e numero di persone: ti diciamo se c’è posto e ti mandiamo un preventivo.
+Prenota con anticipo: San Valentino è una data molto richiesta. Comunica numero di persone, orario preferito e se c’è una sorpresa da preparare.
+
+## Domande frequenti
+
+**Quanto prima conviene prenotare?**
+Il prima possibile, già a gennaio per un tavolo riservato.
+
+**Si può organizzare una proposta di matrimonio?**
+Sì, basta concordarla con la location: orari, fiori, musica e un momento riservato.
+
+**Il menu è per due persone?**
+Dipende dalla location: chiedi sempre se si tratta di un menu fisso e cosa comprende.
+
+## A Villa Tre Colli
+
+Cena nella sala o aperitivo sulle terrazze, con la vista dalla collina e la piscina illuminata la sera. La cucina interna prepara il menu sul posto. Per i gruppi, la Sala Grande ospita fino a 250 persone.
+
+## Richiedi un preventivo
+
+Dicci data e numero di persone: ti diciamo se c’è posto e ti mandiamo un preventivo, senza impegno.

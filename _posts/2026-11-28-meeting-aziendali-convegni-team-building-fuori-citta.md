@@ -26,6 +26,10 @@ Sala con spazio per il numero di partecipanti, wifi, schermo o proiettore, prese
 
 Un pranzo conviviale, attività all’aperto, giochi di squadra o una cena finale aiutano il gruppo a lavorare insieme.
 
+## A Villa Tre Colli
+
+Sala con buona acustica allestibile come serve, Wi-Fi gratuito, microfoni, amplificazione, proiettore digitale, TV e lettore DVD. Coffee break e buffet su terrazze, giardino o nella Sala Piccola, cucina interna per il pranzo di lavoro e parcheggio interno recintato. Monterotondo è ben collegata a Roma, anche con i mezzi pubblici.
+
 ## Come richiedere un preventivo
 
 Indica data, numero di persone, durata e servizi necessari. Scrivici: ti diciamo se la data è libera e ti mandiamo un preventivo.

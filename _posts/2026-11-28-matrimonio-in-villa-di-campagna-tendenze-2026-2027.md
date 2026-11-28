@@ -26,6 +26,10 @@ Cresce la voglia di personalizzazione: matrimoni che somiglino davvero alla copp
 
 Contano anche la comodità per gli invitati e un piano B in caso di maltempo.
 
+## A Villa Tre Colli
+
+Villa Tre Colli sorge su una collina con vista a 360 gradi: viale d'ingresso, ampio piazzale per l'arrivo degli sposi, piscina illuminata la sera, terrazze su due livelli e giardino all'inglese. C'è anche il tunnel dell'amore, un'esclusiva della villa, e la struttura è a disposizione in esclusiva per tutto l'evento.
+
 ## Come scegliere
 
 Visita la villa all’ora in cui si terrà il ricevimento e chiedi cosa è incluso: allestimenti, musica, parcheggio, spazi al coperto.

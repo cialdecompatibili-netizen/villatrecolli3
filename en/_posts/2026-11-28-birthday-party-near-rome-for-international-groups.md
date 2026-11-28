@@ -30,6 +30,10 @@ A DJ, a playlist or live music. A photo wall and a video of memories make it per
 
 Share travel and hotel tips, parking details and a contact person. Plan a safe return at the end of the night.
 
+## At Villa Tre Colli
+
+The Grand Hall seats up to 250 guests, with cocktails by the pool or on the terraces, a DJ and sound system, and an in-house kitchen. Kids can play with the villa's entertainers in the Small Hall next door.
+
 ## Next step
 
 Tell us your date and guest count and we will send availability and a quote.

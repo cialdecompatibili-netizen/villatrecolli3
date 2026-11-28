@@ -30,6 +30,10 @@ Light Italian dishes, desserts and a pretty table. Choose a color theme and a ph
 
 Simple games, a guest book or advice cards, and small gifts for guests.
 
+## At Villa Tre Colli
+
+The Small Hall suits a small group and the Grand Hall (up to 250 guests) a large one. Aperitivo and photos on the terraces or in the English garden, with an in-house kitchen and menus for dietary needs.
+
 ## Planning
 
 Send us your date and guest count and we will reply with availability and a quote.

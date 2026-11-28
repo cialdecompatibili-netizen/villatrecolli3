@@ -30,6 +30,10 @@ A villa can host the ceremony, the lunch or dinner and the photos in one place. 
 
 Choose a menu you love, add a few personal touches, and keep the schedule relaxed. With fewer guests you can spend more per person on food and details.
 
+## At Villa Tre Colli
+
+The villa hosts the official civil rite with a municipal officer in its English garden, with the arch, flowers and chairs prepared for you, even for a small group.
+
 ## Ask about minimums
 
 Some venues have minimum guest counts or minimum spend. Ask before you fall in love with a place.

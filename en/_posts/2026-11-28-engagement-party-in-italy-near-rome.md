@@ -30,6 +30,10 @@ Italian food does the work: appetizers, a main course, dessert and a toast. Ask 
 
 Pick a date well before the wedding, keep it relaxed and make sure there is parking and an easy way home.
 
+## At Villa Tre Colli
+
+The terraces and English garden are ideal for an aperitivo, with the Grand Hall (up to 250 guests) for dinner. The in-house kitchen handles the menu, and a DJ and sound system are available.
+
 ## Planning
 
 Send us your date and guest count and we will reply with availability and a quote.

@@ -45,6 +45,10 @@ Your venue can tell you how the booking and the municipal officer work, and what
 4. Can the reception, dinner and party take place in the same place?
 5. What do the [included services]({{ '/en/included-services/' | relative_url }}) cover?
 
+## At Villa Tre Colli
+
+Villa Tre Colli hosts the official civil rite with a municipal officer in the English garden, for couples living in Italy or abroad. The villa sets up the ceremonial arch, flowers, the ceremony table, seating for the couple and witnesses, two rows of decorated chairs and music, with the pool in the background.
+
 ## Check the date with us
 
 Send us your date and your number of guests, and we will tell you if it is available and send a quote.

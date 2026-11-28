@@ -30,6 +30,10 @@ Fresh vows, readings from family, a toast, a special menu and a photo with every
 
 Invite those closest to you. Children and grandchildren can be part of the moment.
 
+## At Villa Tre Colli
+
+Walk the Tunnel of Love, the villa's flower-covered path, then celebrate in the English garden or on the terraces, with dinner in the Grand Hall.
+
 ## Planning
 
 Pick a date, guest count and style. Send us your plans and we will reply with availability and a quote.

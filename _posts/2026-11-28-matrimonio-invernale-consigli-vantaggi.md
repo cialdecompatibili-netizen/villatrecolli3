@@ -26,6 +26,10 @@ Il freddo: servono spazi riscaldati e, se c’è una parte all’aperto, un pian
 
 Gli orari: il buio arriva presto, quindi la cerimonia va in anticipo rispetto a un matrimonio estivo.
 
+## A Villa Tre Colli
+
+Pranzo o cena si svolgono nelle sale al coperto: Sala Grande fino a 250 persone e Sala Piccola comunicante. La cucina interna prepara il menu sul posto e la villa è a disposizione in esclusiva per tutta la durata dell'evento. Anche d'inverno, la collina regala viste e tramonti per le foto.
+
 ## Come organizzarlo
 
 Scegli una location con grandi sale interne e chiedi come sono riscaldate. Anche menu e allestimenti possono giocare con colori e sapori della stagione.

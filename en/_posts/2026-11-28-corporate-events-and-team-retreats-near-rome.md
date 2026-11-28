@@ -30,6 +30,10 @@ Outdoor games, a shared lunch or a cooking-style experience can help a team bond
 
 Share date, group size, schedule and technical needs. Ask what is included and what is extra.
 
+## At Villa Tre Colli
+
+The hall has good acoustics and can be arranged as needed. Free Wi-Fi, microphones, sound system, digital projector and TV are available, along with coffee breaks on the terraces, an in-house kitchen and a fenced private car park. Monterotondo is well connected to Rome.
+
 ## Next step
 
 Send us your plans and we will reply with availability and a quote.

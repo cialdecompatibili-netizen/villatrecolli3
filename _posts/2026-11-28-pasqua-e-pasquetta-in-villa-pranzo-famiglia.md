@@ -12,20 +12,56 @@ seo_title_exact: true
 seo_description: "Pranzo di Pasqua o Pasquetta in villa: perché conviene, cosa chiedere, come gestire bambini e gruppi numerosi. Nel 2027 Pasqua cade il 28 marzo."
 ---
 
-Pasqua e Pasquetta sono giorni di famiglia e di tavola. Nel 2027 Pasqua cade il 28 marzo e Pasquetta il 29: per gruppi numerosi, prenotare una villa con largo anticipo è la scelta più tranquilla.
+Pasqua e Pasquetta sono giorni di tavola e di famiglia. Nel 2027 Pasqua cade il 28 marzo e Pasquetta il 29: per chi vuole festeggiare in una villa con un gruppo numeroso, prenotare con largo anticipo è la scelta più tranquilla.
 
-## Perché scegliere una villa
+## Perché festeggiare in villa
 
-Si mangia insieme senza stare ai fornelli, con posto per tutti, anche per nonni e bambini. Se il tempo lo permette, si può passare all’aperto.
+Si mangia insieme senza che qualcuno resti ai fornelli, con posto per tutti, anche per nonni e bambini. Se il tempo lo permette, il giardino diventa parte della giornata: giochi, caccia alle uova, chiacchiere dopo pranzo.
 
-## Pranzo di Pasqua
+## Pranzo di Pasqua: il menu
 
-Un menu di tradizione, con antipasti, primo, agnello o altro secondo, dolci pasquali e brindisi finale. Chiedi come si gestiscono vegetariani e intolleranze.
+Il menu di Pasqua cambia da regione a regione, ma in genere prevede antipasti, un primo, l’agnello o un altro secondo, contorni e dolci pasquali come la colomba.
+
+Chiedi alla location:
+
+1. se il menu è fisso o si può personalizzare;
+2. se sono previste porzioni per i bambini;
+3. come si gestiscono vegetariani e intolleranze;
+4. cosa comprendono bevande, caffè e brindisi.
 
 ## Pasquetta all’aperto
 
-È la giornata della gita: grande tavolata in giardino, giochi per i bambini, caccia alle uova e musica leggera. Prevedi un piano B in caso di pioggia.
+È la giornata della gita fuori porta: una grande tavolata in giardino, giochi per i bambini, caccia alle uova e musica leggera. È la scelta perfetta per chi vuole stare all’aperto senza dover organizzare il picnic.
 
-## Prima di prenotare
+Prevedi sempre un piano B in caso di pioggia: chiedi se ci sono sale al coperto e quanti posti hanno.
 
-Verifica posti, orari, menu, parcheggio e spazi al coperto. Scrivici data e numero di persone: ti diciamo se c’è posto e ti mandiamo un preventivo.
+## Bambini e caccia alle uova
+
+La caccia alle uova è il momento più atteso dai piccoli. Si può organizzare in giardino, con uova colorate nascoste in luoghi sicuri. Chiedi alla location se è possibile e quali aree usare.
+
+## Cosa controllare prima di prenotare
+
+- capienza al coperto e all’aperto;
+- orari e durata del pranzo;
+- parcheggio e accessibilità;
+- caparra e condizioni di cancellazione;
+- numero minimo di ospiti, se previsto.
+
+## Domande frequenti
+
+**Quando prenotare Pasqua o Pasquetta?**
+Con largo anticipo: gruppi e famiglie numerose scelgono presto.
+
+**Si può organizzare solo Pasquetta?**
+Sì, spesso è la giornata più richiesta per i gruppi.
+
+**Si può portare una colomba o un dolce da casa?**
+Chiedi alla location: dipende dalle regole del servizio.
+
+## A Villa Tre Colli
+
+Pranzo nella Sala Grande (fino a 250 persone), poi giardino all'inglese e terrazze per Pasquetta. I bambini giocano con l'animazione nella Sala Piccola o all'aperto. Menu dalla cucina interna o dal catering di tua scelta, con opzioni per vegetariani, vegani e celiaci.
+
+## Richiedi un preventivo
+
+Dicci data e numero di persone: ti diciamo se c’è posto e ti mandiamo un preventivo, senza impegno.

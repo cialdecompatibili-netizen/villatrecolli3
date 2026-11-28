@@ -30,6 +30,10 @@ Ask your venue about parking and how late the party runs. Arrange a safe way for
 
 Put the essentials on your wedding website or invitation: address, parking, hotel suggestions, transfer times and a contact for questions.
 
+## At Villa Tre Colli
+
+The villa is in Monterotondo, just outside Rome, and has a fenced private car park with an attendant for the whole event. Ask us about the best way to organise arrivals and transfers for your guests.
+
 ## Book early
 
 Rooms near the venue can fill up in peak months, so share options as soon as you set the date.

@@ -12,24 +12,58 @@ seo_title_exact: true
 seo_description: "Come organizzare una festa di Carnevale per bambini in villa: giochi, costumi, merenda, animazione e cosa chiedere prima di prenotare."
 ---
 
-Il Carnevale è la festa preferita dei bambini: costumi, coriandoli e dolci. In una villa c’è spazio per correre, giocare e anche per i genitori. Nel 2027 il martedì grasso cade il 9 febbraio, quindi conviene muoversi presto.
+Il Carnevale è la festa preferita dei bambini: costumi, coriandoli, stelle filanti e dolci fritti. Organizzarla in casa significa però coriandoli ovunque e poco spazio per giocare. In una villa si può correre, ballare e sfilare con tutta calma. Nel 2027 il martedì grasso cade il 9 febbraio: se vuoi una data per il fine settimana prima o dopo, conviene muoversi già in questi mesi.
 
-## Perché farla in villa
+## Perché una festa di Carnevale in villa
 
-Lo spazio è ampio e sicuro, al coperto se fa freddo e all’aperto se c’è il sole. Nessuno deve pulire casa dopo i coriandoli.
+- **Più spazio**: sala al coperto se fa freddo, giardino se il tempo regge.
+- **Niente pulizie**: a fine festa non c’è nulla da sistemare a casa.
+- **Genitori sereni**: possono fermarsi, chiacchierare e godersi la festa.
+- **Tutto in un posto solo**: giochi, musica, merenda e torta.
 
-I genitori possono fermarsi, chiacchierare e godersi la festa insieme ai bambini.
+## Giochi e attività
 
-## Giochi e animazione
+Un buon programma alterna momenti di movimento e momenti più tranquilli:
 
-Sfilata in maschera con premio per tutti, giochi di squadra, musica, truccabimbi, bolle e palloncini. Per i più piccoli, un angolo calmo con colori e fogli da disegnare.
+1. **Sfilata in maschera** con premio per tutti, così nessuno resta deluso.
+2. **Balli di gruppo** con musica adatta all’età.
+3. **Giochi a squadre**: staffette, caccia al tesoro, giochi con i palloncini.
+4. **Truccabimbi** e laboratorio di maschere.
+5. **Angolo calmo** per i più piccoli, con fogli e colori.
 
-Un’animatrice aiuta a tenere insieme il gruppo, soprattutto sopra i dieci bambini.
+Sopra i dieci bambini conviene un’animatrice o un adulto che coordini: tiene insieme il gruppo e dà respiro ai genitori.
 
-## Merenda e dolci
+## Merenda di Carnevale
 
-Chiacchiere, frittelle e castagnole sono tradizione. Chiedi se c’è un menu per bambini e come gestire allergie e intolleranze.
+Chiacchiere, frittelle e castagnole sono i dolci della tradizione. Accanto, pizzette, panini e succhi. Segnala per tempo allergie e intolleranze: arachidi, glutine, lattosio e uova sono i casi più frequenti.
 
-## Cosa chiedere
+## Costumi e sicurezza
 
-Capienza, orari, riscaldamento, parcheggio e cosa è incluso. Scrivici data e numero di bambini: ti diciamo se è libera e ti mandiamo un preventivo.
+Consiglia ai genitori costumi comodi, che permettano di correre, e maschere che non coprano troppo il viso. Chiedi alla location come sono protetti gli spazi esterni e se ci sono zone da evitare.
+
+## Cosa chiedere alla location
+
+1. Capienza, durata e orari.
+2. Riscaldamento degli spazi interni.
+3. Cosa comprende il noleggio: tavoli, sedie, tovagliato, pulizia.
+4. Se è possibile portare torta e dolci da fuori.
+5. Parcheggio e accessibilità.
+
+## Domande frequenti
+
+**Quanti bambini si possono invitare?**
+La Sala Grande ospita fino a 250 persone, quindi anche feste con molti bambini: dipende dal budget e dal programma.
+
+**Serve un’animatrice?**
+Non sempre, ma sopra una decina di bambini è molto utile.
+
+**Si può fare all’aperto?**
+Dipende dal meteo: prevedi sempre un’alternativa al coperto.
+
+## A Villa Tre Colli
+
+La Sala Piccola è lo spazio giochi e il punto di partenza dell'animazione, la Sala Grande (fino a 250 persone) è la pista per sfilata e balli. Fuori ci sono ampi spazi per i giochi quando il tempo regge. Merenda e dolci dal catering partner o dalla cucina interna.
+
+## Richiedi un preventivo
+
+Dicci data e numero di bambini: ti diciamo se la data è libera e ti mandiamo un preventivo, senza impegno.

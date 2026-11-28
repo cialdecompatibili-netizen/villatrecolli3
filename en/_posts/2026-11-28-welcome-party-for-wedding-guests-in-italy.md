@@ -30,6 +30,10 @@ An aperitivo in a villa garden, with finger food, drinks and music. Easy to host
 
 Local appetizers, regional wine and a few non-alcoholic options. Mention dietary needs to the venue in advance.
 
+## At Villa Tre Colli
+
+Cocktails on the terraces or by the pool, with dinner in the Grand Hall (up to 250 guests) and a DJ and sound system for the evening.
+
 ## Planning
 
 Share the details with guests on your wedding website. Tell us your date and group size and we will reply with availability and a quote.

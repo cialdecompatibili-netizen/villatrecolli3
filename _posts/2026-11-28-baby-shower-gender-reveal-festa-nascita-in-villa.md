@@ -26,6 +26,10 @@ Giardino per il momento della rivelazione, sala per il rinfresco e spazio per gi
 
 Allestimento a tema, torta o palloncini per la rivelazione, giochi tra le ospiti, una parete per le foto, piccoli regali ricordo.
 
+## A Villa Tre Colli
+
+Per un gruppo ristretto c'è la Sala Piccola, per tanti ospiti la Sala Grande (fino a 250 persone). Aperitivo e foto sulle terrazze o nel giardino all'inglese, cucina interna con menu anche per intolleranze e, se invitate bambini, l'animazione dei collaboratori della villa.
+
 ## Come organizzare
 
 Scegli la data, il numero di invitati e se serve un buffet o un pranzo seduto. Scrivici: ti diciamo se la data è libera e ti mandiamo un preventivo.

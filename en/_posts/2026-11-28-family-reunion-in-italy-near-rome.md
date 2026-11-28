@@ -30,6 +30,10 @@ A group photo, a toast, a slideshow of family history or small games for the chi
 
 Share travel and hotel tips with relatives, including transfers from the airport. Give them one contact person for questions.
 
+## At Villa Tre Colli
+
+The Grand Hall seats up to 250 guests at long shared tables, with the Small Hall for children and the garden and terraces for the afternoon. The in-house kitchen can cater for vegetarian, vegan and gluten-free guests.
+
 ## Planning
 
 Send us your date and group size and we will reply with availability and a quote.

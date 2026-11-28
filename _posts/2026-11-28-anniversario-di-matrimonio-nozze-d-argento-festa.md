@@ -26,6 +26,10 @@ Molte coppie scelgono di rinnovare le promesse in una piccola cerimonia, con fam
 
 Un menu di qualità, un brindisi, un video o una proiezione di foto, una torta, un discorso dei figli.
 
+## A Villa Tre Colli
+
+La Sala Grande ospita fino a 250 persone: figli, nipoti e amici stanno nella stessa tavolata, con la Sala Piccola comunicante per i più piccoli. Dopo il pranzo o la cena, brindisi sulle terrazze e foto nel giardino all'inglese o nel tunnel dell'amore, il viale di piante e fiori della villa. Menu dalla cucina interna o dal catering di tua scelta.
+
 ## Come organizzare
 
 Fissa data e numero di invitati, scegli menu e musica. Scrivici: ti diciamo se la data è libera e ti mandiamo un preventivo.

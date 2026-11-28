@@ -30,6 +30,10 @@ Start with the venue: it sets the date, guest capacity and often the catering. T
 
 Do not panic. Ask venues for their free dates and be flexible on the day of the week. A smaller guest list also widens your options.
 
+## At Villa Tre Colli
+
+Send us your date and guest count and we'll tell you whether it's free. The villa is available exclusively to you for the whole event.
+
 ## Your first message
 
 Include date or season, estimated guests and whether you want a civil ceremony. With this information a venue can reply with availability and a quote.

@@ -30,6 +30,10 @@ Toasts, speeches and the cutting of the cake are key moments. Many couples choos
 
 If you come from another country, you can blend traditions: keep what means something to you and let your venue know what you want.
 
+## At Villa Tre Colli
+
+The villa's Tunnel of Love, a flower-covered path the couple walks hand in hand, has become a tradition of its own at Villa Tre Colli.
+
 ## Ask your venue
 
 A venue that hosts many weddings can explain local customs and suggest how to include yours.

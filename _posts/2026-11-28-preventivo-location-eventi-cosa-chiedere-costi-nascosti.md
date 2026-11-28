@@ -14,6 +14,10 @@ seo_description: "Come leggere il preventivo di una location per eventi: cosa de
 
 Due preventivi con lo stesso importo possono comprendere cose molto diverse. Prima di firmare conviene capire cosa è incluso e cosa no.
 
+## A Villa Tre Colli
+
+Il pacchetto si concorda direttamente con il responsabile e include la pulizia e il riordino della sala, il posteggiatore privato, il Wi-Fi gratuito e le attrezzature (microfoni, amplificazione, proiettore, TV, lettore DVD). Il catering è libero: puoi scegliere il tuo oppure il partner della villa. Chiedi sempre di mettere tutto per iscritto.
+
 ## Cosa deve comprendere un preventivo
 
 Affitto degli spazi, menu e bevande, servizio, tovagliato e allestimenti di base. Controlla anche per quante ore è valido il noleggio e cosa succede se la festa si prolunga.

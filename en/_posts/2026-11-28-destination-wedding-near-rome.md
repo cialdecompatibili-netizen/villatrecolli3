@@ -37,6 +37,10 @@ Ask for a written list. Here the [included services]({{ '/en/included-services/'
 
 If you cannot visit before booking, ask for photos and details of the spaces, and get the quote in writing before you pay a deposit.
 
+## At Villa Tre Colli
+
+The villa stands on a hill with 360-degree views, a tree-lined driveway, a large forecourt for the couple's arrival, a pool lit at night, terraces on two levels and an English garden. The Tunnel of Love, a feature unique to the villa, is a flower-covered path for wedding photos. The villa is yours exclusively for the whole event.
+
 ## Start with your date
 
 Send us your date, the number of guests and what you have in mind. We will tell you if the date is free and send a quote.

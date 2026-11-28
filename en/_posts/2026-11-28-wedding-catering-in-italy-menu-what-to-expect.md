@@ -30,6 +30,10 @@ Tell your venue early about vegetarian, vegan, gluten-free and allergy needs. A 
 
 Ask about tastings, price per person, drinks, service staff, children’s portions and what happens if the guest count changes.
 
+## At Villa Tre Colli
+
+The villa has a professional in-house kitchen, and you're free to pick your own caterer. The villa's partner is Pepe Catering & Banqueting, with vegetarian, vegan and gluten-free menus and allergy-friendly options.
+
 ## Local flavor
 
 Seasonal and regional dishes make a menu memorable. Ask the kitchen what is best at the time of your wedding.
