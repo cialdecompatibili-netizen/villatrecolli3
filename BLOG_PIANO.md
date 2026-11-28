@@ -53,3 +53,5 @@ IT: Matrimoni, Feste, Eventi aziendali, Feste di stagione, Guide (generiche). EN
 Seconda passata parziale (28/11): FAQ + 4 passi + link interni su 13 articoli IT corti. Copertine fatte per gli 8 articoli locali. Restano: seconda passata sugli altri corti IT/EN, EN dei nuovi, Halloween, cena di classe.
 
 HOT TOPICS (28/11/2026, da ricerca web): matrimonio infrasettimanale/a pranzo/micro wedding/giardino, ceremony+reception in un solo luogo (trend 2027), Capodanno 2027 (ven 1/1), coppie straniere in crescita (oltre 15.000 nel 2024, +11,4%). Fatti IT+EN. Regola: eventi SU MISURA, nessun menu fisso, sempre invito a contattarci.
+
+TRANCHE 3 (28/11/2026, da ricerca forum/guide): IT quanto-costa-matrimonio-a-persona, affittare-villa-festa-privata, festa-18-anni-quanto-costa, festa-checklist-30-giorni (copertine gia' generate). EN wedding-in-italy-or-at-home-which-costs-less, what-does-an-italian-wedding-venue-price-include. Domande reali: costo a persona e cosa e' compreso (IT), costo per ospite e viaggio ospiti (EN). Dati usati: Rapporto Settore Nuziale 2026 (media 25.970 euro, 238 euro a persona), guide EN 20-35k euro.
