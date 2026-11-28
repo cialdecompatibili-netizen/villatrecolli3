@@ -3,6 +3,7 @@ layout: single
 title: "Galleria"
 permalink: /galleria/
 ref: galleria
+author_profile: true
 seo_title: "Galleria foto - Villa Tre Colli, Monterotondo (Roma)"
 seo_title_exact: true
 seo_description: "Le foto di Villa Tre Colli a Monterotondo: giardino, piscina, sale, tunnel dell'amore, cucina e cerimonie. Foto originali della villa."
