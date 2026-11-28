@@ -36,3 +36,23 @@ Sala Grande per la cena e il brindisi, terrazze per l'aperitivo. Proiettore e TV
 ## Cosa chiedere
 
 Capienza, orari, menu, spazio per la musica e parcheggio. Scrivici data e numero di invitati: ti diciamo se è libera e ti mandiamo un preventivo.
+
+## Come organizzarla in 4 passi
+
+1. Fissa la data dopo la proclamazione.
+2. Scegli pranzo, cena o aperitivo.
+3. Prepara brindisi e proiezione di foto.
+4. Chiedi il preventivo.
+
+## Domande frequenti
+
+**Si può proiettare un video?**
+Sì, proiettore e TV.
+
+**E per i discorsi?**
+Microfoni disponibili.
+
+**Il menu?**
+Cucina interna o catering. Orari di chiusura e regole sulla musica dipendono dall'evento: li confermiamo per iscritto nel preventivo.
+
+Vedi anche: <a href="{% include url-ref.html ref="compleanni-feste-a-tema" %}">Feste e compleanni</a> e <a href="{% include url-ref.html ref="contatti" %}">richiedi un preventivo</a>.

@@ -36,3 +36,23 @@ La Sala Grande ospita fino a 250 persone: figli, nipoti e amici stanno nella ste
 ## Come organizzare
 
 Fissa data e numero di invitati, scegli menu e musica. Scrivici: ti diciamo se la data è libera e ti mandiamo un preventivo.
+
+## Come organizzarla in 4 passi
+
+1. Scegli la data dell'anniversario.
+2. Decidi formato e ospiti.
+3. Prepara foto e brindisi.
+4. Chiedi il preventivo.
+
+## Domande frequenti
+
+**Si possono proiettare foto?**
+Sì.
+
+**Posso rinnovare le promesse?**
+Parlane con noi in fase di preventivo.
+
+**Il menu?**
+Cucina interna o catering. Orari di chiusura e regole sulla musica dipendono dall'evento: li confermiamo per iscritto nel preventivo.
+
+Vedi anche: <a href="{% include url-ref.html ref="compleanni-feste-a-tema" %}">Feste e compleanni</a> e <a href="{% include url-ref.html ref="contatti" %}">richiedi un preventivo</a>.

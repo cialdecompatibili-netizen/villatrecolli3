@@ -7,6 +7,9 @@ ref: location-eventi-aziendali-monterotondo
 excerpt: "Location per eventi aziendali a Monterotondo vicino a Roma: meeting, cene e team building con Wi-Fi, proiettore, microfoni e parcheggio interno recintato."
 categories:
   - Eventi aziendali
+header:
+  teaser: "/assets/images/blog/blog-location-eventi-aziendali-monterotondo.webp"
+  teaser_alt: "Location per eventi aziendali a Monterotondo: cene, meeting e team building"
 seo_title: "Location eventi aziendali a Monterotondo e Roma nord - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Location per eventi aziendali a Monterotondo vicino a Roma: meeting, cene e team building con Wi-Fi, proiettore, microfoni e parcheggio interno recintato."
@@ -29,3 +32,23 @@ Villa Tre Colli sorge su una collina a Monterotondo, vicino a Roma, con vista a 
 ## Richiedi un preventivo
 
 Scrivici la data, il numero di invitati e il tipo di evento: ti diciamo se la villa è libera e ti mandiamo un preventivo senza impegno.
+
+## Come organizzarla in 4 passi
+
+1. Definisci obiettivo e numero di partecipanti.
+2. Scegli lo spazio: Sala Piccola per il meeting, Sala Grande per cena o premiazione.
+3. Elenca le dotazioni che servono: Wi-Fi, proiettore, microfoni.
+4. Chiedi il preventivo con buffet o cena inclusi.
+
+## Domande frequenti
+
+**C'è il Wi-Fi?**
+Sì, gratuito.
+
+**Si parcheggia?**
+Sì, c'è un parcheggio interno recintato con posteggiatore.
+
+**Si può fare anche la cena?**
+Sì, con cucina interna o catering. Orari di chiusura e regole sulla musica dipendono dall'evento: li confermiamo per iscritto nel preventivo.
+
+Vedi anche: <a href="{% include url-ref.html ref="meeting-aziendali" %}">Meeting aziendali</a> e <a href="{% include url-ref.html ref="contatti" %}">richiedi un preventivo</a>.

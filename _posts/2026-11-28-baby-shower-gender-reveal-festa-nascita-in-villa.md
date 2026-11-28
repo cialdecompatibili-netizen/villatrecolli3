@@ -36,3 +36,23 @@ Per un gruppo ristretto c'è la Sala Piccola, per tanti ospiti la Sala Grande (f
 ## Come organizzare
 
 Scegli la data, il numero di invitati e se serve un buffet o un pranzo seduto. Scrivici: ti diciamo se la data è libera e ti mandiamo un preventivo.
+
+## Come organizzarla in 4 passi
+
+1. Scegli data e numero di invitati.
+2. Decidi tema, decorazioni e menu.
+3. Pensa al momento della rivelazione.
+4. Chiedi il preventivo.
+
+## Domande frequenti
+
+**Ci sono spazi adatti?**
+Sala Piccola e giardino.
+
+**Il menu?**
+Cucina interna o catering.
+
+**Posso decorare?**
+Chiedilo nel preventivo: lo concordiamo per iscritto.
+
+Vedi anche: <a href="{% include url-ref.html ref="compleanni-feste-a-tema" %}">Feste e compleanni</a> e <a href="{% include url-ref.html ref="contatti" %}">richiedi un preventivo</a>.

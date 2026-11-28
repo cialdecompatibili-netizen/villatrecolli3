@@ -36,3 +36,23 @@ Giochi all'aperto negli ampi spazi esterni e giochi più tranquilli nella Sala P
 ## Cosa chiedere
 
 Capienza, durata, cosa comprende il noleggio, parcheggio e sicurezza degli spazi. Scrivici data e numero di bambini: ti diciamo se è libera e ti mandiamo un preventivo.
+
+## Come organizzarla in 4 passi
+
+1. Scegli data e orario in base all'età dei bambini.
+2. Decidi tra animazione, giochi liberi o laboratori.
+3. Organizza torta, merenda e menu per gli adulti.
+4. Chiedi il preventivo scritto.
+
+## Domande frequenti
+
+**Ci sono spazi per i bambini?**
+La Sala Piccola è pensata per i più piccoli, e c'è il giardino.
+
+**Il menu?**
+Cucina interna o catering a scelta.
+
+**Posso portare la torta?**
+Chiedilo in fase di preventivo: lo mettiamo per iscritto.
+
+Vedi anche: <a href="{% include url-ref.html ref="compleanni-feste-a-tema" %}">Feste e compleanni</a> e <a href="{% include url-ref.html ref="contatti" %}">richiedi un preventivo</a>.

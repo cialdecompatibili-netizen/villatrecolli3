@@ -7,6 +7,9 @@ ref: festa-40-anni-in-villa
 excerpt: "Festa dei 40 anni in villa a Monterotondo: cena, musica, brindisi e foto in terrazza. Come organizzarla e cosa chiedere alla location."
 categories:
   - Feste
+header:
+  teaser: "/assets/images/blog/blog-festa-40-anni.webp"
+  teaser_alt: "Festa dei 40 anni in villa: idee, formati e cosa chiedere"
 seo_title: "Festa dei 40 anni in villa vicino a Roma - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Festa dei 40 anni in villa a Monterotondo: cena, musica, brindisi e foto in terrazza. Come organizzarla e cosa chiedere alla location."
@@ -29,3 +32,23 @@ Villa Tre Colli sorge su una collina a Monterotondo, vicino a Roma, con vista a 
 ## Richiedi un preventivo
 
 Scrivici la data, il numero di invitati e il tipo di evento: ti diciamo se la villa è libera e ti mandiamo un preventivo senza impegno.
+
+## Come organizzarla in 4 passi
+
+1. Scegli data e numero di invitati.
+2. Decidi tra cena seduta, buffet o aperitivo lungo.
+3. Prepara musica, brindisi e una proiezione di foto.
+4. Richiedi il preventivo scritto.
+
+## Domande frequenti
+
+**Quante persone ospita la villa?**
+La Sala Grande fino a 250 persone, con la Sala Piccola comunicante.
+
+**C'è il DJ?**
+Sì, il servizio DJ è disponibile.
+
+**Si può usare il giardino?**
+Sì, ci sono terrazze su due livelli e il giardino all'inglese. Orari di chiusura e regole sulla musica dipendono dall'evento: li confermiamo per iscritto nel preventivo.
+
+Vedi anche: <a href="{% include url-ref.html ref="compleanni-feste-a-tema" %}">Feste e compleanni</a> e <a href="{% include url-ref.html ref="contatti" %}">richiedi un preventivo</a>.

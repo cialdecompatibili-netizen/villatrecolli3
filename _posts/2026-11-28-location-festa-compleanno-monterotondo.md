@@ -7,6 +7,9 @@ ref: location-festa-compleanno-monterotondo
 excerpt: "Cerchi una location per una festa di compleanno a Monterotondo? Sala Grande fino a 250 persone, giardino, piscina illuminata, DJ e cucina interna. Preventivo gratuito."
 categories:
   - Feste
+header:
+  teaser: "/assets/images/blog/blog-location-compleanno-monterotondo.webp"
+  teaser_alt: "Location per festa di compleanno a Monterotondo: sala, giardino e cucina interna"
 seo_title: "Location festa di compleanno a Monterotondo - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Cerchi una location per una festa di compleanno a Monterotondo? Sala Grande fino a 250 persone, giardino, piscina illuminata, DJ e cucina interna. Preventivo gratuito."
@@ -29,3 +32,23 @@ Villa Tre Colli sorge su una collina a Monterotondo, vicino a Roma, con vista a 
 ## Richiedi un preventivo
 
 Scrivici la data, il numero di invitati e il tipo di evento: ti diciamo se la villa è libera e ti mandiamo un preventivo senza impegno.
+
+## Come organizzarla in 4 passi
+
+1. Scegli data e invitati.
+2. Decidi il formato: cena, aperitivo o pranzo lungo.
+3. Prepara musica, torta e brindisi.
+4. Chiedi il preventivo.
+
+## Domande frequenti
+
+**C'è la musica?**
+DJ e impianto audio sono disponibili.
+
+**Si possono proiettare foto?**
+Sì, c'è il proiettore.
+
+**Quanti invitati?**
+Fino a 250 nella Sala Grande. Orari di chiusura e regole sulla musica dipendono dall'evento: li confermiamo per iscritto nel preventivo.
+
+Vedi anche: <a href="{% include url-ref.html ref="compleanni-feste-a-tema" %}">Feste e compleanni</a> e <a href="{% include url-ref.html ref="contatti" %}">richiedi un preventivo</a>.

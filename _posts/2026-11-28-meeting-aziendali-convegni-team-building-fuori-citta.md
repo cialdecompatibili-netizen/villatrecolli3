@@ -36,3 +36,23 @@ Sala con buona acustica allestibile come serve, Wi-Fi gratuito, microfoni, ampli
 ## Come richiedere un preventivo
 
 Indica data, numero di persone, durata e servizi necessari. Scrivici: ti diciamo se la data è libera e ti mandiamo un preventivo.
+
+## Come organizzarla in 4 passi
+
+1. Definisci obiettivo e partecipanti.
+2. Scegli lo spazio e le dotazioni.
+3. Pianifica pausa pranzo o buffet.
+4. Chiedi il preventivo.
+
+## Domande frequenti
+
+**C'è il Wi-Fi?**
+Sì, gratuito.
+
+**Si parcheggia?**
+Parcheggio interno recintato con posteggiatore.
+
+**C'è il buffet?**
+Sì, nella Sala Piccola. Orari di chiusura e regole sulla musica dipendono dall'evento: li confermiamo per iscritto nel preventivo.
+
+Vedi anche: <a href="{% include url-ref.html ref="meeting-aziendali" %}">Meeting aziendali</a> e <a href="{% include url-ref.html ref="contatti" %}">richiedi un preventivo</a>.
