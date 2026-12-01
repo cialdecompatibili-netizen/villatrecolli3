@@ -37,7 +37,7 @@ Sala Piccola e Sala Grande, Wi-Fi gratuito, proiettore e microfoni, buffet, cuci
 
 ## Richiedi un preventivo
 
-Indica data, numero di partecipanti, programma di massima e servizi di ristorazione. Ti diciamo se la villa è libera e ti inviamo un preventivo senza impegno.
+Indica data, numero di partecipanti, programma di massima e servizi di ristorazione. Ti diciamo se la villa è libera e ti inviamo un preventivo senza impegno. I prezzi dipendono da data, numero di ospiti e formula: per un preventivo preciso contatta direttamente Riccardo, il proprietario, al <a href="tel:+393338495178">333 849 5178</a> o scrivi a <a href="mailto:info@villatrecolli.com">info@villatrecolli.com</a>.
 
 ## Come organizzarla in 4 passi
 

@@ -35,7 +35,7 @@ Cucina interna o catering, Sala Grande per il pranzo, giardino per l’aperitivo
 
 ## Richiedi un preventivo
 
-Scrivici data della cresima e numero di invitati: ti diciamo se la villa è libera e ti mandiamo un preventivo senza impegno.
+Scrivici data della cresima e numero di invitati: ti diciamo se la villa è libera e ti mandiamo un preventivo senza impegno. I prezzi dipendono da data, numero di ospiti e formula: per un preventivo preciso contatta direttamente Riccardo, il proprietario, al <a href="tel:+393338495178">333 849 5178</a> o scrivi a <a href="mailto:info@villatrecolli.com">info@villatrecolli.com</a>.
 
 ## Come organizzarla in 4 passi
 

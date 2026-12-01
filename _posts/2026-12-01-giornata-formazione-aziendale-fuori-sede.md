@@ -35,7 +35,7 @@ Sala Piccola con Wi-Fi gratuito, proiettore e microfoni per la formazione, Sala 
 
 ## Richiedi un preventivo
 
-Scrivici data, numero di partecipanti, orari e dotazioni richieste. Ti diciamo se la sala è libera e ti inviamo un preventivo.
+Scrivici data, numero di partecipanti, orari e dotazioni richieste. Ti diciamo se la sala è libera e ti inviamo un preventivo. I prezzi dipendono da data, numero di ospiti e formula: per un preventivo preciso contatta direttamente Riccardo, il proprietario, al <a href="tel:+393338495178">333 849 5178</a> o scrivi a <a href="mailto:info@villatrecolli.com">info@villatrecolli.com</a>.
 
 ## Come organizzarla in 4 passi
 

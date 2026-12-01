@@ -39,7 +39,7 @@ Giardino e terrazze con vista sulla vallata per giocare, sale interne per il mal
 
 ## Richiedi un preventivo
 
-Scrivici data, età dei bambini, numero di invitati e cosa ti serve (buffet, torta, animazione): ti rispondiamo con disponibilità e preventivo.
+Scrivici data, età dei bambini, numero di invitati e cosa ti serve (buffet, torta, animazione): ti rispondiamo con disponibilità e preventivo. I prezzi dipendono da data, numero di ospiti e formula: per un preventivo preciso contatta direttamente Riccardo, il proprietario, al <a href="tel:+393338495178">333 849 5178</a> o scrivi a <a href="mailto:info@villatrecolli.com">info@villatrecolli.com</a>.
 
 ## Come organizzarla in 4 passi
 

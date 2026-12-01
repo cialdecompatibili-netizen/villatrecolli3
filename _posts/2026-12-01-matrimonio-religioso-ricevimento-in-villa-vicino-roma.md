@@ -35,7 +35,7 @@ Giardino e terrazze con vista per l’aperitivo, Sala Grande per il ricevimento,
 
 ## Richiedi un preventivo
 
-Scrivici data, orario della cerimonia e numero di invitati: ti diciamo se la villa è libera e ti mandiamo un preventivo senza impegno.
+Scrivici data, orario della cerimonia e numero di invitati: ti diciamo se la villa è libera e ti mandiamo un preventivo senza impegno. I prezzi dipendono da data, numero di ospiti e formula: per un preventivo preciso contatta direttamente Riccardo, il proprietario, al <a href="tel:+393338495178">333 849 5178</a> o scrivi a <a href="mailto:info@villatrecolli.com">info@villatrecolli.com</a>.
 
 ## Come organizzarla in 4 passi
 

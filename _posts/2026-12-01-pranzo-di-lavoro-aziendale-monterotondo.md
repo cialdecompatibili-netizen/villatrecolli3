@@ -35,7 +35,7 @@ Cucina interna o catering a scelta, Sala Piccola e Sala Grande per mangiare con 
 
 ## Richiedi un preventivo
 
-Scrivici data, numero di persone e formula preferita (buffet o servito). Ti rispondiamo con disponibilità e preventivo senza impegno.
+Scrivici data, numero di persone e formula preferita (buffet o servito). Ti rispondiamo con disponibilità e preventivo senza impegno. I prezzi dipendono da data, numero di ospiti e formula: per un preventivo preciso contatta direttamente Riccardo, il proprietario, al <a href="tel:+393338495178">333 849 5178</a> o scrivi a <a href="mailto:info@villatrecolli.com">info@villatrecolli.com</a>.
 
 ## Come organizzarlo in 4 passi
 

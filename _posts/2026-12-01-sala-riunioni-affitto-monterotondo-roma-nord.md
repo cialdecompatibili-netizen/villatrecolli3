@@ -35,7 +35,7 @@ Due sale a disposizione: la Sala Piccola, pensata per riunioni e meeting con Wi-
 
 ## Richiedi un preventivo
 
-Scrivici data, numero di persone, orari e servizi richiesti. Ti rispondiamo con la disponibilità e un preventivo chiaro.
+Scrivici data, numero di persone, orari e servizi richiesti. Ti rispondiamo con la disponibilità e un preventivo chiaro. I prezzi dipendono da data, numero di ospiti e formula: per un preventivo preciso contatta direttamente Riccardo, il proprietario, al <a href="tel:+393338495178">333 849 5178</a> o scrivi a <a href="mailto:info@villatrecolli.com">info@villatrecolli.com</a>.
 
 ## Come organizzarlo in 4 passi
 

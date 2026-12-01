@@ -38,7 +38,7 @@ Giardino, terrazze e spazio esterno con vista a 360 gradi sulla vallata per le a
 
 ## Richiedi un preventivo
 
-Scrivici data, numero di persone e tipo di giornata che hai in mente: ti rispondiamo con disponibilità e preventivo.
+Scrivici data, numero di persone e tipo di giornata che hai in mente: ti rispondiamo con disponibilità e preventivo. I prezzi dipendono da data, numero di ospiti e formula: per un preventivo preciso contatta direttamente Riccardo, il proprietario, al <a href="tel:+393338495178">333 849 5178</a> o scrivi a <a href="mailto:info@villatrecolli.com">info@villatrecolli.com</a>.
 
 ## Come organizzarlo in 4 passi
 

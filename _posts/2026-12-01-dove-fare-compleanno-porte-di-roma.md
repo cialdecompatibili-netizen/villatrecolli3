@@ -37,7 +37,7 @@ Giardino e terrazze con vista sulla vallata, sale interne, cucina interna o cate
 
 ## Richiedi un preventivo
 
-Scrivici data, età del festeggiato, numero di invitati e formula desiderata: ti rispondiamo con disponibilità e preventivo senza impegno.
+Scrivici data, età del festeggiato, numero di invitati e formula desiderata: ti rispondiamo con disponibilità e preventivo senza impegno. I prezzi dipendono da data, numero di ospiti e formula: per un preventivo preciso contatta direttamente Riccardo, il proprietario, al <a href="tel:+393338495178">333 849 5178</a> o scrivi a <a href="mailto:info@villatrecolli.com">info@villatrecolli.com</a>.
 
 ## Come organizzarla in 4 passi
 

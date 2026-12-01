@@ -34,7 +34,7 @@ La villa sorge su una collina a Monterotondo, vicino a Roma, con vista a 360 gra
 
 ## Richiedi un preventivo
 
-Scrivici la data, il numero di partecipanti, la durata e i servizi che ti servono: ti diciamo se la villa è libera e ti mandiamo un preventivo senza impegno.
+Scrivici la data, il numero di partecipanti, la durata e i servizi che ti servono: ti diciamo se la villa è libera e ti mandiamo un preventivo senza impegno. I prezzi dipendono da data, numero di ospiti e formula: per un preventivo preciso contatta direttamente Riccardo, il proprietario, al <a href="tel:+393338495178">333 849 5178</a> o scrivi a <a href="mailto:info@villatrecolli.com">info@villatrecolli.com</a>.
 
 ## Come organizzarlo in 4 passi
 

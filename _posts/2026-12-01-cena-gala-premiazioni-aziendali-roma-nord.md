@@ -35,7 +35,7 @@ Sala Grande per la cena e le premiazioni, con microfoni e proiettore, terrazze e
 
 ## Richiedi un preventivo
 
-Scrivici data, numero di invitati e programma della serata. Ti diciamo se la villa è libera e ti mandiamo un preventivo. Orari di chiusura e regole sulla musica dipendono dall’evento: li confermiamo per iscritto.
+Scrivici data, numero di invitati e programma della serata. Ti diciamo se la villa è libera e ti mandiamo un preventivo. Orari di chiusura e regole sulla musica dipendono dall’evento: li confermiamo per iscritto. I prezzi dipendono da data, numero di ospiti e formula: per un preventivo preciso contatta direttamente Riccardo, il proprietario, al <a href="tel:+393338495178">333 849 5178</a> o scrivi a <a href="mailto:info@villatrecolli.com">info@villatrecolli.com</a>.
 
 ## Come organizzarla in 4 passi
 
