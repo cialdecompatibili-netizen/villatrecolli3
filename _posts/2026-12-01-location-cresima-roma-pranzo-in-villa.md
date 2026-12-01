@@ -8,8 +8,8 @@ excerpt: "Pranzo dopo la cresima vicino Roma: villa con giardino, menu, tempi e 
 categories:
   - Feste
 header:
-  teaser: "/assets/images/pagine/cucina-interna.jpg"
-  teaser_alt: "Cucina interna di Villa Tre Colli per il pranzo della cresima"
+  teaser: "/assets/images/pagine/486220226-2666297070223550-7286773552908.jpg"
+  teaser_alt: "Tavolo allestito a Villa Tre Colli per il pranzo della cresima"
 seo_title: "Location per cresima a Roma: pranzo in villa con la famiglia - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Location per cresima a Roma e Monterotondo: pranzo in villa con la famiglia, menu, tempi e spazi. Villa alle porte di Roma, preventivo gratuito."

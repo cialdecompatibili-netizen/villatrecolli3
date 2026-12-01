@@ -8,8 +8,8 @@ excerpt: "Una sala privata per feste tra adulti vicino Roma: compleanni, cene tr
 categories:
   - Feste
 header:
-  teaser: "/assets/images/home/card-animazione.jpg"
-  teaser_alt: "Animazione e musica per una festa tra adulti a Villa Tre Colli"
+  teaser: "/assets/images/pagine/480378654-2635388993314358-6863031252597.jpg"
+  teaser_alt: "Piscina illuminata di Villa Tre Colli per feste private"
 seo_title: "Sala per feste privata per adulti vicino Roma - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Sala per feste privata per adulti vicino Roma e a Monterotondo: compleanni, cene tra amici e serate con musica, cucina interna e parcheggio. Preventivo gratuito."

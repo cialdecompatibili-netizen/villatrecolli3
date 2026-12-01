@@ -8,8 +8,8 @@ excerpt: "Apericena per la festa di laurea vicino Roma: menu, orari, spazio e mu
 categories:
   - Feste
 header:
-  teaser: "/assets/images/home/spazio-esterno-villa-tre-colli.jpg"
-  teaser_alt: "Spazio esterno di Villa Tre Colli per un apericena di laurea"
+  teaser: "/assets/images/pagine/476897935-2631911333662124-8472293081700.jpg"
+  teaser_alt: "Terrazza al tramonto di Villa Tre Colli per l'apericena di laurea"
 seo_title: "Apericena per la festa di laurea a Roma nord: idee e organizzazione - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Apericena per festa di laurea a Roma nord e Monterotondo: menu, orari, spazi all’aperto e musica. Villa vicino Roma, preventivo senza impegno."

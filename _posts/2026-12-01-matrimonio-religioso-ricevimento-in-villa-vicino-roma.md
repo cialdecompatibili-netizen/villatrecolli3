@@ -8,8 +8,8 @@ excerpt: "Cerimonia in chiesa e ricevimento in villa vicino Roma: tempi, distanz
 categories:
   - Matrimoni
 header:
-  teaser: "/assets/images/home/card-battesimo.jpg"
-  teaser_alt: "Villa Tre Colli per il ricevimento dopo il matrimonio religioso"
+  teaser: "/assets/images/pagine/479251685-2631911450328779-6419799193491.jpg"
+  teaser_alt: "Tunnel di fiori di Villa Tre Colli per il ricevimento di matrimonio"
 seo_title: "Matrimonio in chiesa e ricevimento in villa vicino Roma: come organizzarsi - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Matrimonio in chiesa e ricevimento in villa vicino Roma e a Monterotondo: tempi, distanze, trasferimenti e cosa chiedere alla location. Preventivo gratuito."

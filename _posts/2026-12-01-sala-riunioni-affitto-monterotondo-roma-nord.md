@@ -8,8 +8,8 @@ excerpt: "Cerchi una sala riunioni in affitto vicino a Roma? Cosa guardare prima
 categories:
   - Eventi aziendali
 header:
-  teaser: "/assets/images/home/card-sale-hd.jpg"
-  teaser_alt: "Sale di Villa Tre Colli per riunioni e meeting a Monterotondo"
+  teaser: "/assets/images/pagine/495654578-2716124255240831-3603234743885.jpg"
+  teaser_alt: "Sala di Villa Tre Colli allestita per riunioni ed eventi"
 seo_title: "Sala riunioni in affitto a Monterotondo e Roma nord - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Sala riunioni in affitto a Monterotondo e Roma nord: cosa controllare prima di prenotare, dotazioni tecniche, pranzo di lavoro e parcheggio. Richiedi un preventivo."

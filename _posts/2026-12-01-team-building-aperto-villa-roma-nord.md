@@ -8,8 +8,8 @@ excerpt: "Idee per un team building all’aperto in villa vicino a Roma: giochi 
 categories:
   - Eventi aziendali
 header:
-  teaser: "/assets/images/home/spazio-esterno-villa-tre-colli.jpg"
-  teaser_alt: "Spazio esterno di Villa Tre Colli per team building aziendali"
+  teaser: "/assets/images/pagine/480268121-2634771646709426-3833008680700.jpg"
+  teaser_alt: "Prato con fontana di Villa Tre Colli per il team building"
 seo_title: "Team building all’aperto in villa vicino a Roma - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Team building all’aperto in villa vicino a Roma: spazi verdi, giochi di squadra, pranzo conviviale e sala meeting a Monterotondo. Chiedi un preventivo."

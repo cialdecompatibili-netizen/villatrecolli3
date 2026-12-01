@@ -8,8 +8,8 @@ excerpt: "Una festa di laurea a Roma senza spendere troppo: formula buffet, gior
 categories:
   - Guide
 header:
-  teaser: "/assets/images/home/card-catering.jpg"
-  teaser_alt: "Buffet per una festa di laurea a Villa Tre Colli"
+  teaser: "/assets/images/pagine/477447275-2631911530328771-4250267049258.jpg"
+  teaser_alt: "Terrazza di Villa Tre Colli per la festa di laurea"
 seo_title: "Festa di laurea economica a Roma: come organizzarla spendendo il giusto - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Festa di laurea economica a Roma e a Monterotondo: buffet, giorno giusto e servizi essenziali per spendere il giusto. Villa alle porte di Roma, preventivo gratuito."

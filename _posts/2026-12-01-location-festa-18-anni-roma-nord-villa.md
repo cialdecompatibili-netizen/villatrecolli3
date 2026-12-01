@@ -8,8 +8,8 @@ excerpt: "Cerchi una location per i 18 anni a Roma nord? Villa con giardino, sal
 categories:
   - Feste
 header:
-  teaser: "/assets/images/home/card-compleanni.jpg"
-  teaser_alt: "Villa Tre Colli, location per feste di 18 anni a Roma nord"
+  teaser: "/assets/images/pagine/477310562-2631911166995474-1283758038195.jpg"
+  teaser_alt: "Piscina di Villa Tre Colli per la festa di 18 anni"
 seo_title: "Location per festa di 18 anni a Roma nord: villa con giardino e musica - Villa Tre Colli"
 seo_title_exact: true
 seo_description: "Location per festa di 18 anni a Roma nord e Monterotondo: villa con giardino, sale, buffet, musica e parcheggio. Preventivo gratuito, alle porte di Roma."
