@@ -8,7 +8,7 @@ excerpt: "Quanto costa davvero sposarsi? Cifre aggiornate, come si divide il bud
 categories:
   - Matrimoni
 header:
-  teaser: "/assets/images/blog/blog-quanto-costa-matrimonio.jpg"
+  teaser: "/assets/images/blog/cover-quanto-costa-un-matrimonio-budget-roma-nord.webp"
   teaser_alt: "Quanto costa un matrimonio: budget reale e consigli (Roma nord)"
 seo_title: "Quanto costa un matrimonio: budget reale e consigli (Roma nord) - Villa Tre Colli ®"
 seo_title_exact: true

@@ -8,7 +8,7 @@ excerpt: "Prima di prenotare un sopralluogo, ecco le 10 domande che ti evitano b
 categories:
   - Matrimoni
 header:
-  teaser: "/assets/images/blog/blog-scegliere-location-matrimonio.jpg"
+  teaser: "/assets/images/blog/cover-come-scegliere-la-location-matrimonio-10-domande.webp"
   teaser_alt: "Come scegliere la location per il matrimonio: 10 domande"
 seo_title: "Come scegliere la location per il matrimonio: 10 domande - Villa Tre Colli ®"
 seo_title_exact: true

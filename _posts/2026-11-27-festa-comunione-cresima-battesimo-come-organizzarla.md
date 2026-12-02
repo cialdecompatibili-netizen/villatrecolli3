@@ -8,7 +8,7 @@ excerpt: "Quando prenotare, come gestire invitati, menu per grandi e piccoli, an
 categories:
   - Feste
 header:
-  teaser: "/assets/images/blog/blog-festa-comunione-cresima-battesimo.jpg"
+  teaser: "/assets/images/blog/cover-festa-comunione-cresima-battesimo-come-organizzarla.webp"
   teaser_alt: "Festa di comunione, cresima o battesimo: come organizzarla"
 seo_title: "Festa di comunione, cresima o battesimo: come organizzarla - Villa Tre Colli ®"
 seo_title_exact: true

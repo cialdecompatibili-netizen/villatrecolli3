@@ -8,7 +8,7 @@ excerpt: "Vuoi affittare una villa per una festa privata vicino a Roma? Cosa chi
 categories:
   - Feste
 header:
-  teaser: "/assets/images/blog/blog-affittare-villa-festa-privata.webp"
+  teaser: "/assets/images/blog/cover-affittare-villa-per-festa-privata-vicino-roma.webp"
   teaser_alt: "Affittare una villa per una festa privata vicino a Roma"
 seo_title: "Affittare una villa per una festa privata vicino a Roma - Villa Tre Colli"
 seo_title_exact: true

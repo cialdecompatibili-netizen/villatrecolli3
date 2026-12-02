@@ -8,7 +8,7 @@ excerpt: "Dal tema alla musica, dalla torta agli spazi all’aperto: come organi
 categories:
   - Feste
 header:
-  teaser: "/assets/images/blog/blog-festa-18-anni-compleanni.jpg"
+  teaser: "/assets/images/blog/cover-festa-18-anni-compleanni-a-tema-idee-consigli.webp"
   teaser_alt: "Festa di 18 anni e compleanni a tema: idee e consigli"
 seo_title: "Festa di 18 anni e compleanni a tema: idee e consigli - Villa Tre Colli ®"
 seo_title_exact: true

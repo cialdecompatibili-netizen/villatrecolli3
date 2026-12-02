@@ -8,7 +8,7 @@ excerpt: "Stai cercando dove festeggiare l'addio al nubilato o al celibato a Mon
 categories:
   - Feste
 header:
-  teaser: "/assets/images/blog/blog-addio-nubilato-celibato.webp"
+  teaser: "/assets/images/blog/cover-addio-al-nubilato-celibato-festa-in-villa.webp"
   teaser_alt: "Dove festeggiare l'addio al nubilato e al celibato a Monterotondo"
 seo_title: "Addio al nubilato a Monterotondo: festa in villa vicino a Roma"
 seo_title_exact: true
