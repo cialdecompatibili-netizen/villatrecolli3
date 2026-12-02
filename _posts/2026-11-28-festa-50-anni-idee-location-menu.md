@@ -8,7 +8,7 @@ excerpt: "Organizzare la festa dei 50 anni: come scegliere la location, il menu 
 categories:
   - Feste
 header:
-  teaser: "/assets/images/blog/blog-festa-50-anni.webp"
+  teaser: "/assets/images/blog/cover-festa-50-anni-idee-location-menu.webp"
   teaser_alt: "Festa dei 50 anni: idee per location, menu e intrattenimento"
 seo_title: "Festa dei 50 anni: idee location e menu - Villa Tre Colli"
 seo_title_exact: true

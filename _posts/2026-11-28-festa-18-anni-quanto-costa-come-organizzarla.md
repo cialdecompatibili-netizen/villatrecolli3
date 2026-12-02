@@ -8,7 +8,7 @@ excerpt: "Quanto costa una festa dei 18 anni? Le voci di spesa, come fare un bud
 categories:
   - Feste
 header:
-  teaser: "/assets/images/blog/blog-festa-18-anni-quanto-costa.webp"
+  teaser: "/assets/images/blog/cover-festa-18-anni-quanto-costa-come-organizzarla.webp"
   teaser_alt: "Festa dei 18 anni: quanto costa e come organizzarla"
 seo_title: "Festa dei 18 anni: quanto costa e come organizzarla - Villa Tre Colli"
 seo_title_exact: true

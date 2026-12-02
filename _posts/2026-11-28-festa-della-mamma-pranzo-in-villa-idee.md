@@ -8,7 +8,7 @@ excerpt: "Festa della mamma in villa: pranzo di famiglia, bambini, menu e idee p
 categories:
   - Feste
 header:
-  teaser: "/assets/images/blog/blog-festa-della-mamma.webp"
+  teaser: "/assets/images/blog/cover-festa-della-mamma-pranzo-in-villa-idee.webp"
   teaser_alt: "Festa della mamma: pranzo in villa e idee per una giornata speciale"
 seo_title: "Festa della mamma: pranzo in villa - Villa Tre Colli"
 seo_title_exact: true

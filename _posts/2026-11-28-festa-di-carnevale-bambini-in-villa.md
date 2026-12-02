@@ -8,7 +8,7 @@ excerpt: "Come organizzare una festa di Carnevale per bambini in villa: giochi, 
 categories:
   - Feste di stagione
 header:
-  teaser: "/assets/images/blog/blog-carnevale-bambini-villa.webp"
+  teaser: "/assets/images/blog/cover-festa-di-carnevale-bambini-in-villa.webp"
   teaser_alt: "Festa di Carnevale per bambini in villa: idee, giochi e organizzazione"
 seo_title: "Festa di Carnevale per bambini in villa - Villa Tre Colli"
 seo_title_exact: true

@@ -8,7 +8,7 @@ excerpt: "Festa dei 40 anni in villa a Monterotondo: cena, musica, brindisi e fo
 categories:
   - Feste
 header:
-  teaser: "/assets/images/blog/blog-festa-40-anni.webp"
+  teaser: "/assets/images/blog/cover-festa-40-anni-in-villa.webp"
   teaser_alt: "Festa dei 40 anni in villa: idee, formati e cosa chiedere"
 seo_title: "Festa dei 40 anni in villa vicino a Roma - Villa Tre Colli"
 seo_title_exact: true
