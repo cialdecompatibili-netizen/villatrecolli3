@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "The Dirty"
+title: "The Halls"
 permalink: /en/villa-tre-collis-halls/
 ref: le-sale
 author_profile: true

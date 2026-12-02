@@ -136,6 +136,8 @@ defaults:
     values:
       lang: en
       locale: en
+      # Barra destra in inglese: scheda autore da _data/authors.yml (chiave riccardo_en); il tema la legge da page.author
+      author: riccardo_en
   - scope:
       path: "en"
       type: pages

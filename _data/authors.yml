@@ -1,0 +1,18 @@
+# Schede autore (barra destra). Chiave = valore di page.author. riccardo_en e' assegnato a tutte le pagine in en/ da _config.yml (defaults).
+riccardo_en:
+  name: "Riccardo"
+  avatar: "/assets/images/riccardo.jpg"
+  bio: "I'm Riccardo, the owner of Villa Tre Colli in Monterotondo (Rome). I help you organise weddings, ceremonies and parties: write or call me for a quote."
+  links:
+    - label: "Contact"
+      icon: "fas fa-fw fa-envelope"
+      url: "/en/contact/"
+    - label: "+39 333 849 5178"
+      icon: "fas fa-fw fa-phone"
+      url: "tel:+393338495178"
+    - label: "WhatsApp"
+      icon: "fab fa-fw fa-whatsapp"
+      url: "https://wa.me/393338495178"
+    - label: "Facebook"
+      icon: "fab fa-fw fa-facebook"
+      url: "#"
