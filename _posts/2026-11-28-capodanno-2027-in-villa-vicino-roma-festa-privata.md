@@ -8,7 +8,7 @@ excerpt: "Capodanno 2027 in villa a Monterotondo: cenone e festa privata per gru
 categories:
   - Feste di stagione
 header:
-  teaser: "/assets/images/blog/blog-capodanno-in-villa.webp"
+  teaser: "/assets/images/blog/blog-capodanno-2027-in-villa.webp"
   teaser_alt: "Capodanno 2027 in villa vicino a Roma: festa privata per gruppi e famiglie"
 seo_title: "Capodanno 2027 in villa vicino a Roma: festa privata per gruppi e famiglie"
 seo_title_exact: true
