@@ -8,7 +8,7 @@ excerpt: "Una convention aziendale fuori Roma funziona se tutto è pronto prima:
 categories:
   - Eventi aziendali
 header:
-  teaser: "/assets/images/pagine/sala-rosa.jpg"
+  teaser: "/assets/images/blog/blog-meeting-aziendali-team-building.webp"
   teaser_alt: "Sala di Villa Tre Colli per convention aziendali vicino a Roma"
 seo_title: "Convention aziendale fuori Roma: checklist e location - Villa Tre Colli"
 seo_title_exact: true

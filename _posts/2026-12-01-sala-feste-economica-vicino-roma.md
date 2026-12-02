@@ -8,7 +8,7 @@ excerpt: "Cerchi una sala per feste economica vicino Roma? Consigli per spendere
 categories:
   - Guide
 header:
-  teaser: "/assets/images/pagine/catering.jpg"
+  teaser: "/assets/images/blog/blog-sala-per-feste-monterotondo.webp"
   teaser_alt: "Buffet e catering per una festa a Villa Tre Colli vicino Roma"
 seo_title: "Sala per feste economica vicino Roma: come risparmiare - Villa Tre Colli"
 seo_title_exact: true

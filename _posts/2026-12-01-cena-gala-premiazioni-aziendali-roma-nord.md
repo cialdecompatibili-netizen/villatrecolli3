@@ -8,7 +8,7 @@ excerpt: "Cena di gala o premiazione aziendale vicino a Roma: sala elegante, men
 categories:
   - Eventi aziendali
 header:
-  teaser: "/assets/images/pagine/tavolo.jpg"
+  teaser: "/assets/images/blog/blog-cena-natale-aziendale.webp"
   teaser_alt: "Tavolo allestito per una cena di gala aziendale a Villa Tre Colli"
 seo_title: "Cena di gala e premiazioni aziendali vicino a Roma - Villa Tre Colli"
 seo_title_exact: true

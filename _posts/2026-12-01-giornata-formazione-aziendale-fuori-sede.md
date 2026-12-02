@@ -8,7 +8,7 @@ excerpt: "Corso o giornata di formazione per il tuo team fuori sede: sala, dotaz
 categories:
   - Eventi aziendali
 header:
-  teaser: "/assets/images/pagine/villa-tre-colli-roma.jpg"
+  teaser: "/assets/images/blog/blog-location-eventi-aziendali-monterotondo.webp"
   teaser_alt: "Villa Tre Colli a Monterotondo, sede per giornate di formazione aziendale"
 seo_title: "Giornata di formazione aziendale fuori sede vicino a Roma - Villa Tre Colli"
 seo_title_exact: true

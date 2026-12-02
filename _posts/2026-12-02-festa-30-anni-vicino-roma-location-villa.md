@@ -8,7 +8,7 @@ excerpt: "Festa di 30 anni vicino Roma: aperitivo in giardino, cena, musica e pi
 categories:
   - Feste
 header:
-  teaser: "/assets/images/pagine/480268121-2634771646709426-3833008680700.jpg"
+  teaser: "/assets/images/blog/blog-location-compleanno-monterotondo.webp"
   teaser_alt: "Terrazze e giardino di Villa Tre Colli per una festa di compleanno"
 seo_title: "Festa di 30 anni vicino Roma: idee e location in villa - Villa Tre Colli"
 seo_title_exact: true

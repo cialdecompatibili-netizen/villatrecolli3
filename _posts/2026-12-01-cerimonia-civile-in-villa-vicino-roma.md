@@ -8,7 +8,7 @@ excerpt: "Rito civile e ricevimento nello stesso posto: vantaggi, cosa verificar
 categories:
   - Matrimoni
 header:
-  teaser: "/assets/images/pagine/matrimonio-civile-home.jpg"
+  teaser: "/assets/images/blog/blog-matrimonio-civile-roma.webp"
   teaser_alt: "Allestimento per una cerimonia civile a Villa Tre Colli"
 seo_title: "Cerimonia civile in villa vicino Roma: come organizzarla - Villa Tre Colli"
 seo_title_exact: true

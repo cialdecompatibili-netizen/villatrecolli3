@@ -8,7 +8,7 @@ excerpt: "Cerimonia in chiesa e ricevimento in villa vicino Roma: tempi, distanz
 categories:
   - Matrimoni
 header:
-  teaser: "/assets/images/pagine/479251685-2631911450328779-6419799193491.jpg"
+  teaser: "/assets/images/blog/blog-matrimonio-villa-tendenze.webp"
   teaser_alt: "Tunnel di fiori di Villa Tre Colli per il ricevimento di matrimonio"
 seo_title: "Matrimonio in chiesa e ricevimento in villa vicino Roma: come organizzarsi - Villa Tre Colli"
 seo_title_exact: true

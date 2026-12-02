@@ -8,7 +8,7 @@ excerpt: "Cerchi una villa con piscina vicino Roma per una festa o un evento? Co
 categories:
   - Guide
 header:
-  teaser: "/assets/images/pagine/504885294-2744204625766127-5484321502614.jpg"
+  teaser: "/assets/images/blog/blog-festa-estate-ferragosto-piscina.webp"
   teaser_alt: "Piscina di Villa Tre Colli con ombrelloni e vista sulla campagna"
 seo_title: "Villa con piscina vicino Roma: feste ed eventi nel verde - Villa Tre Colli"
 seo_title_exact: true
