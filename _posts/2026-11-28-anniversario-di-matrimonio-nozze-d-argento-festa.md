@@ -8,7 +8,7 @@ excerpt: "Come festeggiare un anniversario di matrimonio: nozze d’argento, d�
 categories:
   - Feste
 header:
-  teaser: "/assets/images/blog/blog-anniversario-matrimonio.webp"
+  teaser: "/assets/images/blog/cover-anniversario-di-matrimonio-nozze-d-argento-festa.webp"
   teaser_alt: "Anniversario di matrimonio: come festeggiare le nozze d’argento e d’oro"
 seo_title: "Anniversario di matrimonio: festa in villa - Villa Tre Colli"
 seo_title_exact: true

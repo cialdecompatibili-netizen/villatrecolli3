@@ -8,7 +8,7 @@ excerpt: "Come intrattenere i bambini a matrimoni, battesimi e feste: idee di gi
 categories:
   - Feste
 header:
-  teaser: "/assets/images/blog/blog-animazione-bambini-eventi.webp"
+  teaser: "/assets/images/blog/cover-animazione-bambini-matrimoni-feste-idee.webp"
   teaser_alt: "Animazione per bambini a matrimoni e feste: idee per farli divertire"
 seo_title: "Animazione per bambini a matrimoni e feste - Villa Tre Colli"
 seo_title_exact: true

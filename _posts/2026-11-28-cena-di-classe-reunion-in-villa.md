@@ -8,7 +8,7 @@ excerpt: "Cena di classe o reunion tra amici a Monterotondo: tavolata lunga, mus
 categories:
   - Feste
 header:
-  teaser: "/assets/images/blog/blog-cena-di-classe-reunion.webp"
+  teaser: "/assets/images/blog/cover-cena-di-classe-reunion-in-villa.webp"
   teaser_alt: "Cena di classe e reunion in villa: dove farla vicino a Roma"
 seo_title: "Cena di classe e reunion in villa: dove farla vicino a Roma"
 seo_title_exact: true

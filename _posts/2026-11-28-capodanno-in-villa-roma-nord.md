@@ -8,7 +8,7 @@ excerpt: "Vuoi festeggiare il Capodanno in una villa a Roma nord? Cosa chiedere 
 categories:
   - Feste di stagione
 header:
-  teaser: "/assets/images/blog/blog-capodanno-in-villa.webp"
+  teaser: "/assets/images/blog/cover-capodanno-in-villa-roma-nord.webp"
   teaser_alt: "Capodanno in villa a Roma nord: come organizzare cenone e festa"
 seo_title: "Capodanno in villa a Roma nord: cenone e festa - Villa Tre Colli"
 seo_title_exact: true

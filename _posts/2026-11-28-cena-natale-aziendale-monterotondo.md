@@ -8,7 +8,7 @@ excerpt: "Stai organizzando la cena o la festa di Natale per la tua azienda? Cos
 categories:
   - Eventi aziendali
 header:
-  teaser: "/assets/images/blog/blog-cena-natale-aziendale.webp"
+  teaser: "/assets/images/blog/cover-cena-natale-aziendale-monterotondo.webp"
   teaser_alt: "Cena di Natale aziendale a Monterotondo"
 seo_title: "Cena di Natale aziendale a Monterotondo e Roma nord - Villa Tre Colli ®"
 seo_title_exact: true
