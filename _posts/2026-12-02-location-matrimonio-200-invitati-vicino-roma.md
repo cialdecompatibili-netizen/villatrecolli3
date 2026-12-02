@@ -8,7 +8,7 @@ excerpt: "Matrimonio con 200 invitati o più: come scegliere una location capien
 categories:
   - Matrimoni
 header:
-  teaser: "/assets/images/pagine/480268121-2634771646709426-3833008680700.jpg"
+  teaser: "/assets/images/blog/blog-location-matrimonio-200-invitati-vicino-roma.webp"
   teaser_alt: "Sala Grande di Villa Tre Colli per un matrimonio numeroso"
 seo_title: "Location matrimonio 200 invitati vicino Roma - Villa Tre Colli"
 seo_title_exact: true

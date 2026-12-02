@@ -8,7 +8,7 @@ excerpt: "Cosa deve contenere il contratto di una location per matrimonio: capar
 categories:
   - Matrimoni
 header:
-  teaser: "/assets/images/pagine/480268121-2634771646709426-3833008680700.jpg"
+  teaser: "/assets/images/blog/blog-contratto-affitto-location-matrimonio-cosa-controllare.webp"
   teaser_alt: "Giardino di Villa Tre Colli per un matrimonio"
 seo_title: "Contratto affitto location matrimonio: cosa controllare - Villa Tre Colli"
 seo_title_exact: true

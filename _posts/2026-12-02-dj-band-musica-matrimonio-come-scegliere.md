@@ -8,7 +8,7 @@ excerpt: "DJ, band o duo acustico per il matrimonio? Come scegliere musica e ani
 categories:
   - Matrimoni
 header:
-  teaser: "/assets/images/pagine/480268121-2634771646709426-3833008680700.jpg"
+  teaser: "/assets/images/blog/blog-dj-band-musica-matrimonio-come-scegliere.webp"
   teaser_alt: "Sala di Villa Tre Colli allestita per musica e ballo"
 seo_title: "DJ, band o musica dal vivo al matrimonio: come scegliere - Villa Tre Colli"
 seo_title_exact: true

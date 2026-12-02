@@ -8,7 +8,7 @@ excerpt: "Cosa indossare a un matrimonio civile da invitato: dress code di giorn
 categories:
   - Matrimoni
 header:
-  teaser: "/assets/images/pagine/480268121-2634771646709426-3833008680700.jpg"
+  teaser: "/assets/images/blog/blog-come-vestirsi-matrimonio-civile-ospiti.webp"
   teaser_alt: "Ospiti in giardino a Villa Tre Colli"
 seo_title: "Come vestirsi a un matrimonio civile: guida per ospiti - Villa Tre Colli"
 seo_title_exact: true

@@ -8,7 +8,7 @@ excerpt: "Matrimonio in una villa con piscina vicino Roma: aperitivo a bordo vas
 categories:
   - Matrimoni
 header:
-  teaser: "/assets/images/pagine/480268121-2634771646709426-3833008680700.jpg"
+  teaser: "/assets/images/blog/blog-matrimonio-villa-con-piscina-vicino-roma.webp"
   teaser_alt: "Piscina di Villa Tre Colli illuminata la sera"
 seo_title: "Matrimonio in villa con piscina vicino Roma - Villa Tre Colli"
 seo_title_exact: true

@@ -8,7 +8,7 @@ excerpt: "Idee di allestimento per il matrimonio in villa: tavoli, fiori, luci e
 categories:
   - Matrimoni
 header:
-  teaser: "/assets/images/pagine/480268121-2634771646709426-3833008680700.jpg"
+  teaser: "/assets/images/blog/blog-idee-allestimento-location-matrimonio-giardino-sala.webp"
   teaser_alt: "Prato con fontana di Villa Tre Colli allestito per il matrimonio"
 seo_title: "Idee allestimento location matrimonio: giardino e sala - Villa Tre Colli"
 seo_title_exact: true

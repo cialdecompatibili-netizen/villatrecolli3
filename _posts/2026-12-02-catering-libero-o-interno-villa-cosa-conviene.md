@@ -8,7 +8,7 @@ excerpt: "Catering di fiducia, cucina interna o partner della location: pro e co
 categories:
   - Guide
 header:
-  teaser: "/assets/images/pagine/480268121-2634771646709426-3833008680700.jpg"
+  teaser: "/assets/images/blog/blog-catering-libero-o-interno-villa-cosa-conviene.webp"
   teaser_alt: "Tavola apparecchiata a Villa Tre Colli"
 seo_title: "Catering libero o interno in villa: cosa conviene - Villa Tre Colli"
 seo_title_exact: true
