@@ -1,4 +1,4 @@
-﻿---
+---
 layout: single
 title: "Come animare una festa di 18 anni: idee che funzionano"
 date: 2026-12-02
@@ -8,7 +8,7 @@ excerpt: "Idee per animare una festa di 18 anni: musica, giochi, angolo foto, mo
 categories:
   - Feste
 header:
-  teaser: "/assets/images/blog/blog-animare-festa-18-anni.webp"
+  teaser: "/assets/images/pagine/480268121-2634771646709426-3833008680700.jpg"
   teaser_alt: "Giardino di Villa Tre Colli per la festa dei 18 anni"
 seo_title: "Come animare una festa di 18 anni: idee - Villa Tre Colli"
 seo_title_exact: true

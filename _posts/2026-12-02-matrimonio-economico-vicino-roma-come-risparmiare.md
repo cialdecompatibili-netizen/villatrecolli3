@@ -1,4 +1,4 @@
-﻿---
+---
 layout: single
 title: "Matrimonio economico vicino Roma: come risparmiare senza rinunciare alla villa"
 date: 2026-12-02
@@ -8,7 +8,7 @@ excerpt: "Come organizzare un matrimonio economico vicino Roma in una villa: dat
 categories:
   - Matrimoni
 header:
-  teaser: "/assets/images/blog/blog-matrimonio-economico-risparmiare.webp"
+  teaser: "/assets/images/pagine/480268121-2634771646709426-3833008680700.jpg"
   teaser_alt: "Giardino di Villa Tre Colli per un matrimonio"
 seo_title: "Matrimonio economico vicino Roma: come risparmiare - Villa Tre Colli"
 seo_title_exact: true

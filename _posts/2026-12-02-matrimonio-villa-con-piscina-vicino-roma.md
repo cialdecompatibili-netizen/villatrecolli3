@@ -1,4 +1,4 @@
-﻿---
+---
 layout: single
 title: "Matrimonio in villa con piscina vicino Roma: come organizzarlo"
 date: 2026-12-02
@@ -8,7 +8,7 @@ excerpt: "Matrimonio in una villa con piscina vicino Roma: aperitivo a bordo vas
 categories:
   - Matrimoni
 header:
-  teaser: "/assets/images/blog/blog-matrimonio-villa-piscina.webp"
+  teaser: "/assets/images/pagine/480268121-2634771646709426-3833008680700.jpg"
   teaser_alt: "Piscina di Villa Tre Colli illuminata la sera"
 seo_title: "Matrimonio in villa con piscina vicino Roma - Villa Tre Colli"
 seo_title_exact: true
