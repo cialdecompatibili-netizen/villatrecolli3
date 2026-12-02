@@ -8,7 +8,7 @@ excerpt: "Matrimonio in settimana vicino a Roma: più scelta di date, ritmi più
 categories:
   - Matrimoni
 header:
-  teaser: "/assets/images/blog/blog-location-matrimonio-roma-nord.webp"
+  teaser: "/assets/images/blog/blog-matrimonio-infrasettimanale.webp"
   teaser_alt: "Matrimonio infrasettimanale in villa: vantaggi, date e cosa sapere"
 seo_title: "Matrimonio infrasettimanale in villa: vantaggi, date e cosa sapere"
 seo_title_exact: true
