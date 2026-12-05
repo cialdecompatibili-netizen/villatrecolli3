@@ -24,3 +24,6 @@ automation/tmp/
 
 # cache Python
 __pycache__/
+
+# note private di lavoro, non pubblicare
+BLOG_RICERCA_PRIVATO.md

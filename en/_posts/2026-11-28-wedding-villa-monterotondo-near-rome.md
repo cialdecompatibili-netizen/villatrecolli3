@@ -13,6 +13,8 @@ header:
 seo_title: "Wedding villa in Monterotondo near Rome: what to look at before choosing"
 seo_title_exact: true
 seo_description: "Wedding villa in Monterotondo near Rome: civil ceremony in the garden, Great Hall for up to 250 guests, internal kitchen and illuminated pool."
+tr: tradotto
+tr_hash: n4mqbr
 ---
 
 Couples looking for a wedding villa near Rome usually want three things: ceremony and reception in one place, room for everyone, and a view that makes the photos.

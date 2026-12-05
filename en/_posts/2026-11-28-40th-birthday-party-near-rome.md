@@ -13,6 +13,8 @@ header:
 seo_title: "40th birthday party in a villa near Rome: ideas and what to ask"
 seo_title_exact: true
 seo_description: "40th birthday party in a villa near Rome: dinner, music, toasts and photos on the terrace. How to organise it and what to ask the venue."
+tr: tradotto
+tr_hash: jkoksn
 ---
 
 A 40th is a party of friends and family together, so you need a venue that works for different generations: comfortable tables, music for everyone and a place to chat.

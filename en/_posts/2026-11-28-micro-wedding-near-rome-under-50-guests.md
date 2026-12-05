@@ -13,6 +13,8 @@ header:
 seo_title: "Micro wedding near Rome: an intimate Italian wedding with under 50 guests"
 seo_title_exact: true
 seo_description: "Micro wedding near Rome: an intimate wedding with under 50 guests, a civil ceremony in the garden and a reception in a villa in Monterotondo."
+tr: tradotto
+tr_hash: welvt3
 ---
 
 A micro wedding is a celebration with a small guest list, usually under 50, for couples who want an intimate day with every detail looked after. It is one of the most searched wedding formats for 2026 and 2027.

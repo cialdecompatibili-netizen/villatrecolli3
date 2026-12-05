@@ -13,6 +13,8 @@ header:
 seo_title: "Party venue near Rome: how to choose a hall for your celebration"
 seo_title_exact: true
 seo_description: "Looking for a party venue near Rome? A hall for up to 250 guests with a connecting second room, terraces, garden and internal kitchen in Monterotondo."
+tr: tradotto
+tr_hash: 1wixug4
 ---
 
 A party venue should be chosen starting from how many guests you have and what you want to do: a seated dinner, dancing, games for children, a toast.

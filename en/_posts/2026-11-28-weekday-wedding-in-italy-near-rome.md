@@ -13,6 +13,8 @@ header:
 seo_title: "Weekday wedding in Italy: benefits and how it works near Rome"
 seo_title_exact: true
 seo_description: "Weekday wedding near Rome: more date choice, calmer pace and more attention. How it works in a villa in Monterotondo."
+tr: tradotto
+tr_hash: 1wqfbq8
 ---
 
 Weddings are no longer only a weekend affair. Many couples now choose a weekday for more freedom with dates and a calmer day.

@@ -13,6 +13,8 @@ header:
 seo_title: "Retirement party in a villa near Rome: how to organise it"
 seo_title_exact: true
 seo_description: "Retirement party in a villa near Rome: lunch or dinner with colleagues and family, speeches, toasts and photos. Ideas and what to ask."
+tr: tradotto
+tr_hash: 1skxalr
 ---
 
 A retirement party gathers colleagues, friends and family. You need a place where people can talk, make a toast and show a few photos from a working life.

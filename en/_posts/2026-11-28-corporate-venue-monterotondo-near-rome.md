@@ -13,6 +13,8 @@ header:
 seo_title: "Corporate event venue near Rome: meetings, dinners and team building in Monterotondo"
 seo_title_exact: true
 seo_description: "Corporate event venue near Rome: meetings, dinners and team building with Wi-Fi, projector, microphones and fenced parking in Monterotondo."
+tr: tradotto
+tr_hash: td6cd3
 ---
 
 A corporate event outside Rome works when logistics are simple: easy arrival, parking, uninterrupted work and dinner in the same place.
