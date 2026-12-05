@@ -58,7 +58,7 @@ Chi festeggia ha spesso ospiti di età molto diverse. Prima di visitare una loca
 
 ## A Villa Tre Colli
 
-Villa Tre Colli è a Monterotondo, a nord di Roma. La Sala Grande ospita fino a 250 persone e la Sala Piccola completa gli spazi: figli, nipoti e amici possono stare nella stessa tavolata. Dopo il pranzo o la cena ci sono le terrazze per il brindisi, il giardino all’inglese e il Tunnel dell’amore, il viale di piante e fiori esclusivo della villa, per le foto. Il menu può essere della cucina interna o del catering di tua scelta. Per un rinnovo delle promesse, parlane con noi in fase di preventivo.
+Villa Tre Colli è a Monterotondo, a nord di Roma. La Sala Grande ospita fino a 250 persone e la Sala Piccola completa gli spazi: figli, nipoti e amici possono stare nella stessa tavolata. Dopo il pranzo o la cena ci sono le terrazze per il brindisi, il giardino all’inglese e il Tunnel dell’amore, il viale di piante e fiori esclusivo della villa, per le foto. Il menu può essere della cucina interna o del catering di tua scelta. Se vuoi affiancare un rinnovo delle promesse alla festa, parlane con noi in fase di preventivo: troviamo insieme il momento e lo spazio più adatti.
 
 I prezzi dipendono da data, numero di ospiti e formula. Per un preventivo preciso contatta direttamente Riccardo, il proprietario, al <a href="tel:+393338495178">333 849 5178</a> o scrivi a <a href="mailto:info@villatrecolli.com">info@villatrecolli.com</a>.
 
