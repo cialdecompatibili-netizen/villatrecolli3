@@ -50,4 +50,7 @@ Non obbligatoriamente: può farlo un amico, un familiare o la coppia stessa.
 **Si può fare lo stesso giorno della festa di anniversario?**
 Sì, di solito si organizza prima del pranzo o della cena.
 
+**Posso rinnovare le promesse anche se non mi sono sposato qui?**
+Sì: non serve essersi sposati nella stessa location. Il rinnovo si organizza indipendentemente da dove si sono celebrate le nozze originali. Parlane con noi in fase di preventivo per capire insieme tempi, spazi e formula più adatti.
+
 Vedi anche: <a href="{{ '/blog/feste/nozze-d-oro-d-argento-di-diamante-dove-festeggiarle-roma-nord/' | relative_url }}">nozze d'oro, d'argento e di diamante: dove festeggiarle</a> e <a href="{% include url-ref.html ref="contatti" %}">richiedi un preventivo</a>.
