@@ -132,3 +132,9 @@ Tutto da Desktop Commander sul PC di Mirco, con Python. Il connettore GitHub non
 
 ## Blog: ricerca domande
 La procedura per trovare le domande reali da cui partire e' nel file locale non pubblicato BLOG_RICERCA_PRIVATO.md (in .gitignore). Leggerlo prima di scegliere i nuovi articoli.
+
+
+## Nuovo articolo blog al volo (05/12/2026)
+`python automation/nuovo_articolo.py --titolo "..." --categoria <nome> --corpo file.md --immagine <file.webp> [--alt "..."] [--prova] [--pubblica]`
+- Vedi la guida completa in cima a `automation/nuovo_articolo.py` e in `mistraltemplate1/CLAUDE.md` (script condiviso con il template). `--immagini <parola>` cerca le foto gia' nel sito; `--prova` controlla senza scrivere; `--pubblica` crea E pubblica (permalink, hash lingue, commit, push) in un solo comando.
+- Usato per: nozze-d-oro-d-argento-di-diamante-dove-festeggiarle-roma-nord e rinnovo-delle-promesse-per-nozze-d-oro-e-d-argento-come-organizzarlo.
