@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Galleria"
-permalink: /galleria/
+permalink: /foto/
 ref: galleria
 author_profile: true
 seo_title: "Galleria foto - Villa Tre Colli, Monterotondo (Roma)"
